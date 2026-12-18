@@ -21,7 +21,7 @@
       #bspm-holiday-chase.is-playing { opacity:1; }
       #bspm-holiday-chase video {
         position:fixed; left:0; top:0;
-        width:48px; height:48px; max-width:48px; max-height:48px;
+        width:26px; height:26px; max-width:26px; max-height:26px;
         object-fit:contain; display:block;
         border:0; border-radius:0; outline:0; box-shadow:none;
         background:transparent; mix-blend-mode:screen;
@@ -30,17 +30,17 @@
         will-change:transform;
       }
       @keyframes bspmHolidayChaseRun {
-        0%   { transform:translate3d(-60px, 10vh, 0) rotate(-8deg); }
+        0%   { transform:translate3d(-32px, 10vh, 0) rotate(-8deg); }
         17%  { transform:translate3d(calc(100vw + 12px), 10vh, 0) rotate(5deg); }
-        20%  { transform:translate3d(calc(100vw - 48px), 10vh, 0) rotate(80deg); }
-        37%  { transform:translate3d(calc(100vw - 48px), 78vh, 0) rotate(92deg); }
-        40%  { transform:translate3d(calc(100vw - 48px), 78vh, 0) rotate(175deg); }
-        57%  { transform:translate3d(-60px, 78vh, 0) rotate(185deg); }
-        60%  { transform:translate3d(-60px, 78vh, 0) rotate(265deg); }
-        77%  { transform:translate3d(-60px, 10vh, 0) rotate(275deg); }
+        20%  { transform:translate3d(calc(100vw - 26px), 10vh, 0) rotate(80deg); }
+        37%  { transform:translate3d(calc(100vw - 26px), 78vh, 0) rotate(92deg); }
+        40%  { transform:translate3d(calc(100vw - 26px), 78vh, 0) rotate(175deg); }
+        57%  { transform:translate3d(-32px, 78vh, 0) rotate(185deg); }
+        60%  { transform:translate3d(-32px, 78vh, 0) rotate(265deg); }
+        77%  { transform:translate3d(-32px, 10vh, 0) rotate(275deg); }
         82%  { transform:translate3d(18vw, 42vh, 0) rotate(350deg) scale(1.08); }
         91%  { transform:translate3d(78vw, 54vh, 0) rotate(370deg) scale(.94); }
-        100% { transform:translate3d(-60px, 10vh, 0) rotate(352deg); }
+        100% { transform:translate3d(-32px, 10vh, 0) rotate(352deg); }
       }
       @media(prefers-reduced-motion:reduce) {
         #bspm-holiday-chase, #bspm-holiday-snow { display:none!important; }
