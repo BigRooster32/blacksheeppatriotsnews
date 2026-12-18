@@ -11,7 +11,8 @@ import os
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,20 +37,39 @@ def source_result(url: str, fetch):
 
 
 def get_rss(url: str):
+    """Return only dated, recent stories; never let old feed items look current."""
     request = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (compatible; BlackSheepPatriotsNews/1.0)",
         "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml",
     })
     with urllib.request.urlopen(request, timeout=25) as response:
         root = ET.fromstring(response.read())
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(days=30)
     entries = []
     for item in root.findall(".//item"):
         title = item.findtext("title", default="").strip()
         link = item.findtext("link", default="").strip()
         source = item.findtext("source", default="").strip()
-        published = item.findtext("pubDate", default="").strip()
-        if title and link:
-            entries.append({"title": title, "url": link, "source": source or "Publisher", "published": published})
+        published_raw = item.findtext("pubDate", default="").strip()
+        if not title or not link or not published_raw:
+            continue
+        try:
+            published_dt = parsedate_to_datetime(published_raw)
+            if published_dt.tzinfo is None:
+                published_dt = published_dt.replace(tzinfo=timezone.utc)
+            published_dt = published_dt.astimezone(timezone.utc)
+        except (TypeError, ValueError, OverflowError):
+            continue
+        if published_dt < cutoff or published_dt > now + timedelta(days=1):
+            continue
+        entries.append({
+            "title": title,
+            "url": link,
+            "source": source or "Publisher",
+            "published": published_dt.isoformat(timespec="seconds").replace("+00:00", "Z"),
+        })
+    entries.sort(key=lambda entry: entry["published"], reverse=True)
     return entries[:8]
 
 
