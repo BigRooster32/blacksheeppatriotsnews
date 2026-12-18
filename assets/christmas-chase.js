@@ -17,50 +17,35 @@
         pointer-events:none; overflow:hidden;
       }
       #bspm-holiday-snow { z-index:9995; opacity:.78; }
-      #bspm-holiday-frame {
-        z-index:9997; inset:12px; width:auto; height:auto; border-radius:14px;
-        border:1px solid rgba(224,245,255,.34);
-        box-shadow:inset 0 0 22px rgba(145,210,255,.08), 0 0 18px rgba(145,210,255,.10);
-      }
-      #bspm-holiday-frame::before {
-        content:""; position:absolute; inset:0; border-radius:14px;
-        background:
-          linear-gradient(90deg,#d7f4ff 0 2px,transparent 2px) left top/34px 2px no-repeat,
-          linear-gradient(180deg,#d7f4ff 0 2px,transparent 2px) left top/2px 34px no-repeat,
-          linear-gradient(270deg,#d7f4ff 0 2px,transparent 2px) right top/34px 2px no-repeat,
-          linear-gradient(180deg,#d7f4ff 0 2px,transparent 2px) right top/2px 34px no-repeat,
-          linear-gradient(90deg,#d7f4ff 0 2px,transparent 2px) left bottom/34px 2px no-repeat,
-          linear-gradient(0deg,#d7f4ff 0 2px,transparent 2px) left bottom/2px 34px no-repeat,
-          linear-gradient(270deg,#d7f4ff 0 2px,transparent 2px) right bottom/34px 2px no-repeat,
-          linear-gradient(0deg,#d7f4ff 0 2px,transparent 2px) right bottom/2px 34px no-repeat;
-        filter:drop-shadow(0 0 5px rgba(210,242,255,.55));
-      }
+      #bspm-holiday-frame { display:none!important; }
+      
       #bspm-holiday-chase { z-index:9996; opacity:0; transition:opacity .45s ease; }
       #bspm-holiday-chase.is-playing { opacity:1; }
       #bspm-holiday-chase video {
-        position:absolute; left:50%; top:50%;
-        width:min(78vw,1100px); max-height:72vh; height:auto; aspect-ratio:16/9;
+        position:absolute; left:3vw; top:18vh;
+        width:clamp(150px,22vw,290px); max-height:30vh; height:auto; aspect-ratio:16/9;
         object-fit:contain; display:block; border:0; border-radius:0;
-        box-shadow:none; background:transparent; mix-blend-mode:screen;
-        transform:translate(-50%,-50%);
-        animation:bspmHolidayOrbit 5.04s cubic-bezier(.35,.02,.25,1) both;
+        outline:0; box-shadow:none; background:transparent; mix-blend-mode:screen;
+        transform:translate(0,0);
+        animation:bspmHolidayFloat 42s ease-in-out infinite;
+        filter:drop-shadow(0 5px 10px rgba(0,0,0,.35));
       }
-      @keyframes bspmHolidayOrbit {
-        0% { transform:translate(-50%,-50%) translate(-36vw,-30vh) scale(.62); }
-        24% { transform:translate(-50%,-50%) translate(34vw,-30vh) scale(.62); }
-        49% { transform:translate(-50%,-50%) translate(34vw,27vh) scale(.62); }
-        74% { transform:translate(-50%,-50%) translate(-34vw,27vh) scale(.62); }
-        100% { transform:translate(-50%,-50%) scale(.82); }
+      @keyframes bspmHolidayFloat {
+        0%,100% { left:3vw; top:18vh; transform:rotate(-4deg) scale(.92); }
+        24% { left:72vw; top:7vh; transform:rotate(5deg) scale(.86); }
+        49% { left:76vw; top:69vh; transform:rotate(-3deg) scale(.94); }
+        74% { left:4vw; top:70vh; transform:rotate(4deg) scale(.88); }
       }
       @media(max-width:700px) {
-        #bspm-holiday-frame { inset:8px; border-radius:10px; }
-        #bspm-holiday-chase video { width:96vw; max-height:54vh; }
-        @keyframes bspmHolidayOrbit {
-          0% { transform:translate(-50%,-50%) translate(-12vw,-28vh) scale(.62); }
-          24% { transform:translate(-50%,-50%) translate(12vw,-28vh) scale(.62); }
-          49% { transform:translate(-50%,-50%) translate(12vw,25vh) scale(.62); }
-          74% { transform:translate(-50%,-50%) translate(-12vw,25vh) scale(.62); }
-          100% { transform:translate(-50%,-50%) scale(.92); }
+        #bspm-holiday-chase video {
+          width:clamp(118px,36vw,190px); max-height:22vh;
+          animation-duration:34s;
+        }
+        @keyframes bspmHolidayFloat {
+          0%,100% { left:2vw; top:16vh; transform:rotate(-4deg) scale(.9); }
+          24% { left:60vw; top:8vh; transform:rotate(5deg) scale(.84); }
+          49% { left:62vw; top:72vh; transform:rotate(-3deg) scale(.92); }
+          74% { left:2vw; top:72vh; transform:rotate(4deg) scale(.86); }
         }
       }
       @media(prefers-reduced-motion:reduce) {
@@ -108,11 +93,6 @@
     window.addEventListener("resize", resize, {passive:true});
     drawSnow();
 
-    const frame = document.createElement("div");
-    frame.id = "bspm-holiday-frame";
-    frame.setAttribute("aria-hidden", "true");
-    document.body.appendChild(frame);
-
     const layer = document.createElement("div");
     layer.id = "bspm-holiday-chase";
     layer.setAttribute("aria-hidden", "true");
@@ -120,6 +100,7 @@
     video.src = VIDEO_SRC;
     video.muted = true;
     video.autoplay = false;
+    video.loop = true;
     video.playsInline = true;
     video.preload = "auto";
     video.disablePictureInPicture = true;
@@ -127,25 +108,24 @@
     layer.appendChild(video);
     document.body.appendChild(layer);
 
-    let replayTimer = 0;
-    const playClip = () => {
-      if (document.hidden) { replayTimer = window.setTimeout(playClip, 5000); return; }
+    const startPlayback = () => {
+      if (document.hidden) return;
       layer.classList.add("is-playing");
-      video.currentTime = 0;
       const play = video.play();
       if (play && typeof play.catch === "function") {
         play.catch(() => layer.classList.remove("is-playing"));
       }
     };
-    video.addEventListener("ended", () => {
-      layer.classList.remove("is-playing");
-      replayTimer = window.setTimeout(playClip, 38000);
-    });
     video.addEventListener("error", () => layer.classList.remove("is-playing"));
     document.addEventListener("visibilitychange", () => {
-      if (document.hidden) { video.pause(); layer.classList.remove("is-playing"); }
+      if (document.hidden) {
+        video.pause();
+        layer.classList.remove("is-playing");
+      } else {
+        startPlayback();
+      }
     });
-    playClip();
+    startPlayback();
   };
 
   if (document.readyState === "loading") {
