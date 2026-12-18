@@ -501,11 +501,12 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
  button.addEventListener('click',()=>{if(!audio.paused){audio.pause();button.textContent='▶ Resume Christmas Music';status.textContent='Music paused.';}else play();});
  audio.addEventListener('ended',()=>{index=(index+1)%tracks.length;play();});
  audio.addEventListener('error',()=>{status.textContent='This track could not load. Try another source link below.';});
- document.addEventListener('play',e=>{if(e.target!==audio&&e.target instanceof HTMLMediaElement)pause();},true);
+ document.addEventListener('play',e=>{if(e.target!==audio&&e.target instanceof HTMLMediaElement){pause();const v=e.target;const resume=()=>{if(pausedForVideo){pausedForVideo=false;play();}};v.addEventListener('ended',resume,{once:true});v.addEventListener('pause',resume,{once:true});}},true);
  document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&/youtube\\.com|youtu\\.be|vimeo\\.com|\\.mp4|\\.webm|\\.mov/i.test(a.href))pause();},true);
  document.addEventListener('click',e=>{if(e.target.closest('iframe,video,[data-video-modal],.video-modal'))pause();else if(pausedForVideo&&!e.target.closest('#holidayMusicToggle')){pausedForVideo=false;play();}},true);
  window.addEventListener('blur',pause);window.addEventListener('focus',()=>{if(pausedForVideo&&!document.hidden){pausedForVideo=false;play();}});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else if(pausedForVideo){pausedForVideo=false;play();}});
+ if(location.hash==='#holiday'||location.hash==='#shore-holiday-guide')play();window.addEventListener('hashchange',()=>{if(location.hash==='#holiday'||location.hash==='#shore-holiday-guide'){if(audio.paused&&!pausedForVideo)play();}});
 })();
 </script>
 <style>
