@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh verified public Earth, environmental-health, and daily news indicators.
 
-Only public, no-key endpoints are used. Failed sources are marked unavailable;
+Only public, no-key endpoints are used. Failed sources are marked unavailable; daily generated data is rebased safely.
 the script never substitutes made-up or stale numbers for failed requests.
 """
 from __future__ import annotations
