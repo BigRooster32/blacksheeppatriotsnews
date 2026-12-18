@@ -1,6 +1,10 @@
 name: Daily Earth and Health Data Refresh
 
 on:
+  push:
+    paths:
+      - "scripts/update_daily_data.py"
+      - ".github/workflows/daily-earth-health.yml"
   schedule:
     - cron: "17 11 * * *"
   workflow_dispatch:
