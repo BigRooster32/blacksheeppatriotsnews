@@ -5,16 +5,16 @@
   <linearGradient id="night" x2="0" y2="1"><stop stop-color="#07152c"/><stop offset="1" stop-color="#142e4b"/></linearGradient>
   <linearGradient id="greenFur" x2="1" y2="1"><stop stop-color="#b5e76b"/><stop offset=".55" stop-color="#4c9b38"/><stop offset="1" stop-color="#1e5b32"/></linearGradient>
   <linearGradient id="santaRed" x2="0" y2="1"><stop stop-color="#ff5b50"/><stop offset="1" stop-color="#9c101e"/></linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="snowball3d" cx="32%" cy="26%" r="72%"><stop stop-color="#fff"/><stop offset=".48" stop-color="#e8f8ff"/><stop offset=".82" stop-color="#a9d8f1"/><stop offset="1" stop-color="#5d9fc7"/></radialGradient><linearGradient id="furLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ff9a"/><stop offset=".28" stop-color="#9bdc5c"/><stop offset=".7" stop-color="#4b9a3d"/><stop offset="1" stop-color="#17472c"/></linearGradient><linearGradient id="coat3d" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff7770"/><stop offset=".35" stop-color="#e52b3a"/><stop offset=".78" stop-color="#a20e25"/><stop offset="1" stop-color="#5f0b1b"/></linearGradient><filter id="characterShadow" x="-35%" y="-35%" width="170%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/><feOffset dy="6" dx="3" result="offset"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="impactGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <g id="snowflake" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".9"><path d="M0-9V9M-8-4L8 4M-8 4L8-4"/><circle r="1.5" fill="#fff" stroke="none"/></g>
   <g id="present"><rect width="34" height="28" rx="3" fill="#c51f35" stroke="#ffe6a6" stroke-width="2"/><path d="M17 0V28M0 12H34" stroke="#f5d46a" stroke-width="5"/><path d="M17 2C3-8 1 7 17 7C33 7 31-8 17 2" fill="none" stroke="#f5d46a" stroke-width="3"/></g>
-  <g id="snowball"><circle r="11" fill="#fff" stroke="#bceaff" stroke-width="3"/><circle cx="-3" cy="-4" r="3" fill="#fff"/></g>
+  <g id="snowball"><circle r="15" fill="url(#snowball3d)" stroke="#d7f5ff" stroke-width="2.5"/><ellipse cx="-4" cy="-6" rx="5" ry="3.5" fill="#fff" opacity=".95"/><path d="M-10 5Q-2 13 8 7" fill="none" stroke="#83b9d9" stroke-width="2" opacity=".75"/></g>
   <g id="reindeer" stroke="#633b27" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M-35 5Q-15-20 12-9L29 0 24 18Q0 27-26 16Z" fill="#a96b3f"/><path d="M18-8Q35-24 42-8L39 8 27 9" fill="#a96b3f"/><path d="M35-20L31-39 41-29 48-45 48-22M24-20L14-36 26-30 27-43" fill="none"/><path d="M-19 16L-22 39M-2 18L-3 40M18 14L22 37" fill="none"/><circle cx="39" cy="-9" r="3" fill="#171717" stroke="none"/><ellipse cx="49" cy="2" rx="5" ry="4" fill="#d71935" stroke="none"/><path d="M-33 1Q-45-12-49-1" fill="none"/><path d="M-12-5Q-5-16 4-8" fill="none" stroke="#f0c58b" stroke-width="5"/>
   </g>
-  <g id="santa">
+  <g id="santa" filter="url(#characterShadow)">
     <ellipse cx="0" cy="24" rx="36" ry="13" fill="#152235" opacity=".25"/>
-    <path d="M-27 5Q-32-22-17-30H18Q34-13 27 8L20 35H-20Z" fill="url(#santaRed)" stroke="#7f1320" stroke-width="3"/>
+    <path d="M-27 5Q-32-22-17-30H18Q34-13 27 8L20 35H-20Z" fill="url(#coat3d)" stroke="#7f1320" stroke-width="3"/><path d="M-18-23Q-7-31 7-26L16 8 10 31H-5Q2 3-18-23Z" fill="#ff9a85" opacity=".22"/><path d="M-22 14H22M-17 24H17" stroke="#7b1020" stroke-width="2" opacity=".55"/><rect x="-23" y="4" width="46" height="8" rx="3" fill="#3a241c"/><rect x="-5" y="2" width="11" height="12" rx="2" fill="#f5d36a" stroke="#8e621d" stroke-width="1.5"/>
     <path d="M-22 2H23L21 12H-22Z" fill="#fff2dc"/><circle cx="0" cy="-2" r="7" fill="#f5d56c"/>
     <circle cx="0" cy="-42" r="23" fill="#f4bd91" stroke="#a75d48" stroke-width="2"/>
     <path d="M-23-44Q-25-68 0-70Q24-66 24-43L15-52H-14Z" fill="#c51c2b"/><path d="M-26-48Q0-58 27-46L25-38Q0-44-25-39Z" fill="#fff"/><circle cx="0" cy="-70" r="7" fill="#fff"/>
@@ -22,20 +22,20 @@
     <circle cx="-8" cy="-43" r="2.8" fill="#222"/><circle cx="8" cy="-43" r="2.8" fill="#222"/><path d="M-5-31Q0-27 6-31" fill="none" stroke="#9b463c" stroke-width="2"/>
     <path d="M-25 5L-43 17M25 5L42 15" stroke="#f4bd91" stroke-width="9" stroke-linecap="round"/><path d="M-16 36L-20 48M16 36L20 48" stroke="#25202a" stroke-width="10" stroke-linecap="round"/>
   </g>
-  <g id="elf">
-    <path d="M-17 4Q-26-18-8-28H12Q28-12 17 8L12 25H-12Z" fill="#218a52" stroke="#145b3c" stroke-width="2"/>
+  <g id="elf" filter="url(#characterShadow)">
+    <path d="M-17 4Q-26-18-8-28H12Q28-12 17 8L12 25H-12Z" fill="#218a52" stroke="#145b3c" stroke-width="2"/><path d="M-9-20Q1-28 11-19L8 18H-3Q3-1-9-20Z" fill="#8ee5a1" opacity=".22"/><path d="M-14 5H14" stroke="#f2d26b" stroke-width="5"/><circle cy="5" r="4" fill="#d9a72e"/>
     <circle cy="-35" r="17" fill="#e9b18a"/><path d="M-18-37Q-12-58 12-51L20-39 5-43-8-38Z" fill="#d52b3d"/><path d="M-20-38L-32-47-27-28" fill="#218a52" stroke="#145b3c" stroke-width="3"/><path d="M20-38L32-47 27-28" fill="#218a52" stroke="#145b3c" stroke-width="3"/><circle cx="-6" cy="-37" r="2" fill="#222"/><circle cx="6" cy="-37" r="2" fill="#222"/><path d="M-5-27Q0-23 6-27" fill="none" stroke="#8e493c" stroke-width="2"/><path d="M-13 22L-18 37M13 22L18 37" stroke="#a51f32" stroke-width="7" stroke-linecap="round"/><path d="M-16 1L-33-11M16 1L33-10" stroke="#e9b18a" stroke-width="7" stroke-linecap="round"/>
   </g>
-  <g id="trickster">
+  <g id="trickster" filter="url(#characterShadow)">
     <ellipse cx="0" cy="34" rx="44" ry="13" fill="#142235" opacity=".28"/>
-    <path d="M-33 14Q-48-8-29-32L-20-52Q-4-65 14-52L34-30Q48-3 29 20L19 37H-23Z" fill="url(#greenFur)" stroke="#275d32" stroke-width="3"/>
+    <path d="M-33 14Q-48-8-29-32L-20-52Q-4-65 14-52L34-30Q48-3 29 20L19 37H-23Z" fill="url(#furLight)" stroke="#275d32" stroke-width="3"/>
     <path d="M-27-37Q-42-55-31-62Q-13-64-11-49M14-51Q24-68 38-55Q40-40 27-34" fill="#78bd49" stroke="#326f39" stroke-width="4"/>
-    <path d="M-23-35Q0-50 24-34L20-12Q0 1-21-12Z" fill="#9bdc60"/><path d="M-17-28L-6-25M8-25L19-28" stroke="#203c26" stroke-width="5" stroke-linecap="round"/><circle cx="-11" cy="-29" r="3" fill="#fff"/><circle cx="12" cy="-29" r="3" fill="#fff"/><path d="M-9-9Q2 1 14-10" fill="none" stroke="#193d26" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-23-35Q0-50 24-34L20-12Q0 1-21-12Z" fill="#b5ed78"/><path d="M-29-8l-10 7 9 2M29-9l10 8-10 2M-25 16l-8 8 12-2M23 15l9 8-12-2" fill="none" stroke="#d5ff91" stroke-width="4" stroke-linecap="round"/><path d="M-31-25Q-23-18-25-8M31-23Q22-17 25-7M-17 28Q-4 36 7 31" fill="none" stroke="#2f7138" stroke-width="3" opacity=".8"/><path d="M-17-28L-6-25M8-25L19-28" stroke="#203c26" stroke-width="5" stroke-linecap="round"/><circle cx="-11" cy="-29" r="3" fill="#fff"/><circle cx="12" cy="-29" r="3" fill="#fff"/><path d="M-9-9Q2 1 14-10" fill="none" stroke="#193d26" stroke-width="4" stroke-linecap="round"/>
     <path d="M-28 8L-48 23M28 8L47 18" stroke="#4b9c3b" stroke-width="13" stroke-linecap="round"/><path d="M-18 34L-25 48M18 34L25 48" stroke="#285f35" stroke-width="13" stroke-linecap="round"/>
     <path d="M-29-50Q0-66 28-48L21-39Q0-48-25-39Z" fill="#b61e2d"/><path d="M-29-48L-38-63  -8-58 10-66 30-50" fill="#b61e2d"/><circle cx="0" cy="-62" r="6" fill="#fff"/>
   </g>
-  <g id="sleigh">
-    <path d="M-72 4Q-25-20 25-8L67-3 56 22Q8 31-43 18Z" fill="url(#santaRed)" stroke="#ffd56b" stroke-width="4"/><path d="M-60 22Q-5 47 65 25" fill="none" stroke="#f7d36c" stroke-width="5" stroke-linecap="round"/><path d="M-42-4Q-25-43 5-34Q33-31 39-3" fill="#c81d2e" stroke="#ffd56b" stroke-width="3"/><path d="M-43-4H40" stroke="#fff" stroke-width="6"/><use href="#santa" transform="translate(0,-23) scale(.48)"/>
+  <g id="sleigh" filter="url(#characterShadow)">
+    <path d="M-72 4Q-25-20 25-8L67-3 56 22Q8 31-43 18Z" fill="url(#coat3d)" stroke="#ffd56b" stroke-width="4"/><path d="M-52 3Q-14-14 25-4L46 0 40 7Q-2 0-42 17Z" fill="#ff9b83" opacity=".42"/><path d="M-42 20Q0 34 49 21" fill="none" stroke="#7a0d1e" stroke-width="3"/><path d="M-60 22Q-5 47 65 25" fill="none" stroke="#f7d36c" stroke-width="5" stroke-linecap="round"/><path d="M-42-4Q-25-43 5-34Q33-31 39-3" fill="#c81d2e" stroke="#ffd56b" stroke-width="3"/><path d="M-43-4H40" stroke="#fff" stroke-width="6"/><use href="#santa" transform="translate(0,-23) scale(.48)"/>
   </g>
 </defs>
 <style>
@@ -54,15 +54,16 @@
 #trickSleigh{animation:stealSleigh 24s linear infinite}
 #santaEject{animation:santaEject 24s linear infinite;transform-origin:0 0}
 #elfCatch{animation:elfCatch 24s linear infinite;transform-origin:0 0}
-@keyframes topChase{0%,8%{transform:translate(-300px,130px) scale(.72)}20%{transform:translate(1100px,95px) scale(.72)}32%{transform:translate(1700px,165px) scale(.72)}33%,100%{transform:translate(-300px,130px) scale(.72)}}
-@keyframes bottomChase{0%,36%{transform:translate(1700px,730px) scale(.7)}50%{transform:translate(900px,770px) scale(.7)}62%{transform:translate(-300px,690px) scale(.7)}63%,100%{transform:translate(1700px,730px) scale(.7)}}
-@keyframes sleighRun{0%,6%{transform:translate(-360px,230px) scale(.72)}19%{transform:translate(1050px,205px) scale(.72)}31%{transform:translate(1760px,245px) scale(.72)}32%,100%{transform:translate(-360px,230px) scale(.72)}}
-@keyframes elfRun{0%,8%{transform:translate(-280px,275px) scale(.55)}19%{transform:translate(1070px,250px) scale(.55)}31%{transform:translate(1750px,295px) scale(.55)}32%,100%{transform:translate(-280px,275px) scale(.55)}}
+@keyframes topChase{0%,8%{transform:translate(-300px,130px) scale(.98)}20%{transform:translate(1100px,95px) scale(.98)}32%{transform:translate(1700px,165px) scale(.98)}33%,100%{transform:translate(-300px,130px) scale(.98)}}
+@keyframes bottomChase{0%,36%{transform:translate(1700px,730px) scale(.92)}50%{transform:translate(900px,770px) scale(.92)}62%{transform:translate(-300px,690px) scale(.92)}63%,100%{transform:translate(1700px,730px) scale(.92)}}
+@keyframes sleighRun{0%,6%{transform:translate(-360px,230px) scale(.96)}19%{transform:translate(1050px,205px) scale(.96)}31%{transform:translate(1760px,245px) scale(.96)}32%,100%{transform:translate(-360px,230px) scale(.96)}}
+@keyframes elfRun{0%,8%{transform:translate(-280px,275px) scale(.78)}19%{transform:translate(1070px,250px) scale(.78)}31%{transform:translate(1750px,295px) scale(.78)}32%,100%{transform:translate(-280px,275px) scale(.78)}}
 @keyframes throwArc{0%,10%,100%{opacity:0;transform:translate(0,0)}12%{opacity:1;transform:translate(360px,-65px)}16%{opacity:1;transform:translate(650px,40px)}18%{opacity:0;transform:translate(740px,85px)}}
+@keyframes volleyArc{0%,38%,100%{opacity:0;transform:translate(1500px,500px) rotate(0)}41%{opacity:1;transform:translate(1120px,430px) rotate(-35deg)}46%{opacity:1;transform:translate(680px,520px) rotate(-80deg)}49%{opacity:0;transform:translate(520px,610px) rotate(-110deg)}}
 @keyframes presentDrop{0%,15%,100%{opacity:0;transform:translate(0,-100px) rotate(0)}18%{opacity:1;transform:translate(0,0) rotate(30deg)}23%{opacity:1;transform:translate(40px,280px) rotate(160deg)}26%{opacity:0;transform:translate(80px,390px) rotate(240deg)}}
 @keyframes crashBeat{0%,66%{opacity:0;transform:scale(.1) rotate(-20deg)}69%{opacity:1;transform:scale(1.1) rotate(12deg)}73%{opacity:1;transform:scale(.94) rotate(-7deg)}78%{opacity:1;transform:scale(1) rotate(0)}92%{opacity:1}100%{opacity:0}}
-@keyframes stealSleigh{0%,57%{opacity:0;transform:translate(0,0) scale(.6)}60%{opacity:1;transform:translate(0,-60px) scale(.65)}66%{opacity:1;transform:translate(370px,110px) scale(.65) rotate(12deg)}68%{opacity:0;transform:translate(450px,300px) scale(.65) rotate(28deg)}100%{opacity:0}}
-@keyframes santaEject{0%,59%{opacity:0;transform:translate(0,0) rotate(0)}61%{opacity:1;transform:translate(220px,-110px) rotate(-35deg)}65%{opacity:1;transform:translate(380px,95px) rotate(55deg)}68%,100%{opacity:0;transform:translate(420px,160px) rotate(95deg)}}
+@keyframes stealSleigh{0%,57%{opacity:0;transform:translate(-180px,260px) scale(.78) rotate(-5deg)}59%{opacity:1;transform:translate(320px,260px) scale(.92) rotate(0)}62%{opacity:1;transform:translate(690px,340px) scale(.92) rotate(9deg)}65%{opacity:1;transform:translate(1080px,500px) scale(.92) rotate(18deg)}68%{opacity:0;transform:translate(1310px,700px) scale(.92) rotate(32deg)}100%{opacity:0}}
+@keyframes santaEject{0%,60%{opacity:0;transform:translate(0,0) rotate(0)}62%{opacity:1;transform:translate(690px,260px) rotate(-35deg)}65%{opacity:1;transform:translate(1000px,510px) rotate(55deg)}68%,100%{opacity:0;transform:translate(1220px,700px) rotate(115deg)}}
 @keyframes elfCatch{0%,20%,100%{opacity:0;transform:translate(0,0) scale(.5)}22%{opacity:1;transform:translate(110px,240px) scale(.5)}26%{opacity:1;transform:translate(150px,275px) scale(.5)}30%{opacity:0;transform:translate(180px,300px) scale(.5)}}
 @media(prefers-reduced-motion:reduce){.snow,#chaseTop,#chaseBottom,#sleighRun,#elfRun,#thrown,#presentFall,#crash,#trickSleigh{animation:none!important}}
 </style>
@@ -88,13 +89,14 @@
     <g transform="translate(0,0)"><use href="#reindeer" transform="translate(-115,-10) scale(.72)"/><use href="#reindeer" transform="translate(-60,-5) scale(.72)"/><use href="#sleigh" transform="translate(25,0)"/></g>
   </g>
   <g id="elfRun"><use href="#elf"/></g>
-  <g id="thrown"><use href="#snowball"/></g>
+  <g id="thrown"><use href="#snowball"/><path d="M-32 4Q-65-12-88-35" fill="none" stroke="#dff7ff" stroke-width="5" stroke-linecap="round" opacity=".75"/></g>
+  <g id="snowVolley" style="animation:volleyArc 24s linear infinite"><use href="#snowball" transform="translate(0 0) scale(1.2)"/><use href="#snowball" transform="translate(-90 40) scale(.85)"/><use href="#snowball" transform="translate(-165 -28) scale(.68)"/></g>
   <g id="presentFall"><use href="#present"/></g>
-  <g id="bottomChase"><use href="#trickster" transform="translate(0,0) scale(.9)"/></g>
-  <g id="trickSleigh"><use href="#sleigh" transform="translate(0,0) scale(.85)"/><use href="#reindeer" transform="translate(-115,-10) scale(.6)"/></g>
+  <g id="bottomChase"><use href="#trickster" transform="translate(0,0) scale(1.08)"/></g>
+  <g id="trickSleigh"><use href="#sleigh" transform="translate(0,0) scale(1.05)"/><use href="#reindeer" transform="translate(-115,-10) scale(.75)"/><use href="#trickster" transform="translate(10,-48) scale(.52) rotate(-8)"/></g>
   <g id="santaEject"><use href="#santa" transform="translate(940,380) scale(.7)"/></g>
   <g id="elfCatch" transform="translate(1460,420)"><use href="#elf"/><use href="#present" transform="translate(20,-15) scale(.75)"/></g>
-  <g id="crash">
+  <g id="crash" filter="url(#impactGlow)">
     <g transform="translate(1290,720)">
       <path d="M-130 40L-85-25-45 12 5-50 55 10 100-35 140 45Z" fill="#173f55" stroke="#d9f4ff" stroke-width="5"/>
       <path d="M-105 20V-30L-65-55-25-30V20M15 25V-35L55-62 95-35V25" fill="#a71f31" stroke="#f5d58b" stroke-width="5"/>
