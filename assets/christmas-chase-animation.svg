@@ -51,7 +51,9 @@
 #thrown{animation:throwArc 24s linear infinite}
 #presentFall{animation:presentDrop 24s linear infinite}
 #crash{animation:crashBeat 24s linear infinite;transform-origin:1300px 730px}
-#trickSleigh{animation:stealSleigh 24s linear infinite}\n#santaEject{animation:santaEject 24s linear infinite;transform-origin:0 0}\n#elfCatch{animation:elfCatch 24s linear infinite;transform-origin:0 0}
+#trickSleigh{animation:stealSleigh 24s linear infinite}
+#santaEject{animation:santaEject 24s linear infinite;transform-origin:0 0}
+#elfCatch{animation:elfCatch 24s linear infinite;transform-origin:0 0}
 @keyframes topChase{0%,8%{transform:translate(-300px,130px) scale(.72)}20%{transform:translate(1100px,95px) scale(.72)}32%{transform:translate(1700px,165px) scale(.72)}33%,100%{transform:translate(-300px,130px) scale(.72)}}
 @keyframes bottomChase{0%,36%{transform:translate(1700px,730px) scale(.7)}50%{transform:translate(900px,770px) scale(.7)}62%{transform:translate(-300px,690px) scale(.7)}63%,100%{transform:translate(1700px,730px) scale(.7)}}
 @keyframes sleighRun{0%,6%{transform:translate(-360px,230px) scale(.72)}19%{transform:translate(1050px,205px) scale(.72)}31%{transform:translate(1760px,245px) scale(.72)}32%,100%{transform:translate(-360px,230px) scale(.72)}}
@@ -59,7 +61,9 @@
 @keyframes throwArc{0%,10%,100%{opacity:0;transform:translate(0,0)}12%{opacity:1;transform:translate(360px,-65px)}16%{opacity:1;transform:translate(650px,40px)}18%{opacity:0;transform:translate(740px,85px)}}
 @keyframes presentDrop{0%,15%,100%{opacity:0;transform:translate(0,-100px) rotate(0)}18%{opacity:1;transform:translate(0,0) rotate(30deg)}23%{opacity:1;transform:translate(40px,280px) rotate(160deg)}26%{opacity:0;transform:translate(80px,390px) rotate(240deg)}}
 @keyframes crashBeat{0%,66%{opacity:0;transform:scale(.1) rotate(-20deg)}69%{opacity:1;transform:scale(1.1) rotate(12deg)}73%{opacity:1;transform:scale(.94) rotate(-7deg)}78%{opacity:1;transform:scale(1) rotate(0)}92%{opacity:1}100%{opacity:0}}
-@keyframes stealSleigh{0%,57%{opacity:0;transform:translate(0,0) scale(.6)}60%{opacity:1;transform:translate(0,-60px) scale(.65)}66%{opacity:1;transform:translate(370px,110px) scale(.65) rotate(12deg)}68%{opacity:0;transform:translate(450px,300px) scale(.65) rotate(28deg)}100%{opacity:0}}\n@keyframes santaEject{0%,59%{opacity:0;transform:translate(0,0) rotate(0)}61%{opacity:1;transform:translate(220px,-110px) rotate(-35deg)}65%{opacity:1;transform:translate(380px,95px) rotate(55deg)}68%,100%{opacity:0;transform:translate(420px,160px) rotate(95deg)}}\n@keyframes elfCatch{0%,20%,100%{opacity:0;transform:translate(0,0) scale(.5)}22%{opacity:1;transform:translate(110px,240px) scale(.5)}26%{opacity:1;transform:translate(150px,275px) scale(.5)}30%{opacity:0;transform:translate(180px,300px) scale(.5)}}
+@keyframes stealSleigh{0%,57%{opacity:0;transform:translate(0,0) scale(.6)}60%{opacity:1;transform:translate(0,-60px) scale(.65)}66%{opacity:1;transform:translate(370px,110px) scale(.65) rotate(12deg)}68%{opacity:0;transform:translate(450px,300px) scale(.65) rotate(28deg)}100%{opacity:0}}
+@keyframes santaEject{0%,59%{opacity:0;transform:translate(0,0) rotate(0)}61%{opacity:1;transform:translate(220px,-110px) rotate(-35deg)}65%{opacity:1;transform:translate(380px,95px) rotate(55deg)}68%,100%{opacity:0;transform:translate(420px,160px) rotate(95deg)}}
+@keyframes elfCatch{0%,20%,100%{opacity:0;transform:translate(0,0) scale(.5)}22%{opacity:1;transform:translate(110px,240px) scale(.5)}26%{opacity:1;transform:translate(150px,275px) scale(.5)}30%{opacity:0;transform:translate(180px,300px) scale(.5)}}
 @media(prefers-reduced-motion:reduce){.snow,#chaseTop,#chaseBottom,#sleighRun,#elfRun,#thrown,#presentFall,#crash,#trickSleigh{animation:none!important}}
 </style>
 <g id="overlay">
@@ -87,7 +91,9 @@
   <g id="thrown"><use href="#snowball"/></g>
   <g id="presentFall"><use href="#present"/></g>
   <g id="bottomChase"><use href="#trickster" transform="translate(0,0) scale(.9)"/></g>
-  <g id="trickSleigh"><use href="#sleigh" transform="translate(0,0) scale(.85)"/><use href="#reindeer" transform="translate(-115,-10) scale(.6)"/></g>\n  <g id="santaEject"><use href="#santa" transform="translate(940,380) scale(.7)"/></g>\n  <g id="elfCatch" transform="translate(1460,420)"><use href="#elf"/><use href="#present" transform="translate(20,-15) scale(.75)"/></g>
+  <g id="trickSleigh"><use href="#sleigh" transform="translate(0,0) scale(.85)"/><use href="#reindeer" transform="translate(-115,-10) scale(.6)"/></g>
+  <g id="santaEject"><use href="#santa" transform="translate(940,380) scale(.7)"/></g>
+  <g id="elfCatch" transform="translate(1460,420)"><use href="#elf"/><use href="#present" transform="translate(20,-15) scale(.75)"/></g>
   <g id="crash">
     <g transform="translate(1290,720)">
       <path d="M-130 40L-85-25-45 12 5-50 55 10 100-35 140 45Z" fill="#173f55" stroke="#d9f4ff" stroke-width="5"/>
