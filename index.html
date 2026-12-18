@@ -479,7 +479,9 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
   <div class="holiday-track"><strong>Male & female duet · Green Lights Over the Fjord</strong><small>Solmira · Dreamy Christmas duet · 3:19</small><a href="https://rftracks.com/tracks/37000" target="_blank" rel="noopener">Open song & listen ↗</a></div>
   <div class="holiday-track"><strong>Male & female duet · Snowbound on the Six-Forty</strong><small>Solmira · Peaceful folk Christmas duet · 2:49</small><a href="https://rftracks.com/tracks/33097" target="_blank" rel="noopener">Open song & listen ↗</a></div>
  </div>
- <p class="holiday-credit"><a href="https://rftracks.com/genres/christmas" target="_blank" rel="noopener">Browse free Christmas vocal tracks at RFTracks ↗</a></p>
+ <div class="holiday-music-player"><button type="button" id="holidayMusicToggle">▶ Start Christmas Music</button><span class="holiday-music-status" id="holidayMusicStatus">Press Start to hear the vocal Christmas playlist. It pauses for video playback.</span><audio id="holidayAudio" preload="none"></audio></div>
+<p class="holiday-audio-credit">Recordings: Catharine Eastman, “Silent Night” (CC0); Rhos Orpheus Male Voice Choir, “God Rest You, Merry Gentlemen” (CC BY-SA 3.0); U.S. Army Band chorus, “Here We Come A-wassailing” (U.S. public domain). <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
+<p class="holiday-credit"><a href="https://rftracks.com/genres/christmas" target="_blank" rel="noopener">Browse free Christmas vocal tracks at RFTracks ↗</a></p>
  <div class="holiday-note">RFTracks offers these recordings free for projects with an active credit link. Track downloads require a free RFTracks account; public download endpoints require sign-in. This page links to the official players instead of pretending to host audio files it does not have. Browsers also prevent websites from guaranteeing audible autoplay before a visitor interacts.</div>
 </div>
 <div class="holiday-note"><strong>Ocean City Christmas video:</strong> <a href="#ocean-city-christmas-video">Visit the original Asbury Avenue Christmas feature on the main site ↗</a></div>
@@ -487,36 +489,57 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
 <script>
 (function(){const root=document.getElementById('shore-holiday-guide');if(!root||root.dataset.ready)return;root.dataset.ready='1';let cat='all';const cards=[...root.querySelectorAll('.holiday-event')],search=root.querySelector('#holidaySearch');function update(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(cat==='all'||c.dataset.cat.split(' ').includes(cat))&&(c.dataset.search+' '+c.innerText).toLowerCase().includes(q);c.style.display=ok?'flex':'none';if(ok)n++;});root.querySelector('#holidayNoResults').style.display=n?'none':'block';}root.querySelectorAll('#holidayFilters button').forEach(b=>b.addEventListener('click',()=>{root.querySelectorAll('#holidayFilters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.filter;update();}));search.addEventListener('input',update);})();
 </script>
+<script>
+(function(){
+ const root=document.getElementById('shore-holiday-guide');if(!root||root.dataset.musicReady)return;root.dataset.musicReady='1';
+ const audio=root.querySelector('#holidayAudio'),button=root.querySelector('#holidayMusicToggle'),status=root.querySelector('#holidayMusicStatus');if(!audio||!button||!status)return;
+ const tracks=[{title:'Silent Night — female solo',file:'Silent_Night_Librivox_2009.ogg'},{title:'God Rest You, Merry Gentlemen — male voice choir',file:'God_Rest_You,_Merry_Gentlemen_-_Rhos_Orpheus_Male_Voice_Choir.ogg'},{title:'Here We Come A-wassailing — U.S. Army Band chorus',file:'U.S._Army_Band_-_Here_We_Come_A-wassailing.ogg'}];
+ let index=0,pausedForVideo=false;
+ function source(t){return 'https://commons.wikimedia.org/wiki/Special:Redirect/file/'+encodeURIComponent(t.file);}
+ async function play(){try{audio.src=source(tracks[index]);await audio.play();button.textContent='Ⅱ Pause Christmas Music';status.textContent='Now playing: '+tracks[index].title+' • Playlist continues automatically.';pausedForVideo=false;}catch(e){button.textContent='▶ Start Christmas Music';status.textContent='Press Start again if your browser blocked playback.';}}
+ function pause(){if(!audio.paused){audio.pause();pausedForVideo=true;status.textContent='Music paused while video content is playing.';button.textContent='▶ Resume Christmas Music';}}
+ button.addEventListener('click',()=>{if(!audio.paused){audio.pause();button.textContent='▶ Resume Christmas Music';status.textContent='Music paused.';}else play();});
+ audio.addEventListener('ended',()=>{index=(index+1)%tracks.length;play();});
+ audio.addEventListener('error',()=>{status.textContent='This track could not load. Try another source link below.';});
+ document.addEventListener('play',e=>{if(e.target!==audio&&e.target instanceof HTMLMediaElement)pause();},true);
+ document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&/youtube\\.com|youtu\\.be|vimeo\\.com|\\.mp4|\\.webm|\\.mov/i.test(a.href))pause();},true);
+ document.addEventListener('click',e=>{if(e.target.closest('iframe,video,[data-video-modal],.video-modal'))pause();},true);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else if(pausedForVideo){pausedForVideo=false;play();}});
+})();
+</script>
 <style>
-/* Full-viewport Christmas perimeter animation */
-#holiday-perimeter{position:fixed;inset:18px 14px 18px;z-index:9996;pointer-events:none;overflow:visible;display:none}
+#holiday-perimeter{position:fixed;inset:0;z-index:9996;pointer-events:none;overflow:hidden;display:none}
 body.holiday-route-active #holiday-perimeter{display:block}
-#holiday-perimeter .holiday-orbit-runner{position:absolute;left:0;top:0;width:220px;height:105px;display:flex;align-items:center;gap:0;offset-path:inset(28px round 26px);offset-distance:0%;offset-rotate:0deg;animation:holidayPerimeterLap 24s linear infinite;filter:drop-shadow(0 5px 8px rgba(0,0,0,.65))}
-#holiday-perimeter .holiday-orbit-runner .holiday-sleigh{width:165px;height:92px;animation:holidayBob .6s ease-in-out infinite alternate}
-#holiday-perimeter .holiday-orbit-runner .holiday-rascal{width:54px;height:70px;animation:holidayHop .38s ease-in-out infinite alternate}
-@keyframes holidayPerimeterLap{to{offset-distance:100%}}
-#holiday-perimeter .holiday-orbit-gift{position:absolute;font-size:clamp(17px,2vw,26px);animation:holidayGiftDrop 3.8s ease-in-out infinite;filter:drop-shadow(0 2px 4px #000)}
-#holiday-perimeter .holiday-orbit-gift.g1{left:25%;top:10px;animation-delay:-1s}
-#holiday-perimeter .holiday-orbit-gift.g2{right:20%;bottom:10px;animation-delay:-2.2s}
-#holiday-perimeter .holiday-snow{position:absolute;top:-15px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.85;box-shadow:0 0 7px #fff;animation:holidaySnowFall linear infinite}
-@keyframes holidaySnowFall{to{transform:translate3d(35px,110vh,0);opacity:.15}}
-@keyframes holidayGiftDrop{0%,100%{transform:translateY(-5px) rotate(-9deg)}50%{transform:translateY(22px) rotate(18deg)}}
-@media(max-width:700px){#holiday-perimeter{inset:14px 5px 14px}#holiday-perimeter .holiday-orbit-runner{width:170px;height:84px}#holiday-perimeter .holiday-orbit-runner .holiday-sleigh{width:125px;height:76px}#holiday-perimeter .holiday-orbit-runner .holiday-rascal{width:43px;height:58px}}
-@media(prefers-reduced-motion:reduce){#holiday-perimeter .holiday-orbit-runner{animation-duration:40s}#holiday-perimeter .holiday-snow{animation-duration:30s}}
+#holiday-perimeter .holiday-night-sky{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,15,29,.10),rgba(3,20,28,.02) 55%,rgba(3,15,22,.18))}
+#holiday-perimeter .holiday-snowflake{position:absolute;top:-20px;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff;opacity:.85;animation:holidaySnowFall linear infinite}
+@keyframes holidaySnowFall{to{transform:translate3d(32px,110vh,0);opacity:.1}}
+#holiday-perimeter .holiday-flight{position:absolute;left:0;top:7vh;width:min(440px,76vw);height:auto;filter:drop-shadow(0 7px 9px rgba(0,0,0,.65));animation:holidayFlightStory 29s linear infinite}
+@keyframes holidayFlightStory{0%{transform:translate(-480px,0) rotate(-3deg) scale(.82)}12%{transform:translate(12vw,0) rotate(2deg) scale(.92)}25%{transform:translate(65vw,4vh) rotate(5deg) scale(.92)}33%{transform:translate(73vw,19vh) rotate(0) scale(.96)}47%{transform:translate(62vw,49vh) rotate(-5deg) scale(.92)}60%{transform:translate(20vw,62vh) rotate(-2deg) scale(.88)}69%{transform:translate(-3vw,39vh) rotate(4deg) scale(.9)}75%{transform:translate(28vw,58vh) rotate(18deg) scale(.88)}79%{transform:translate(55vw,66vh) rotate(58deg) scale(.65)}84%,96%{transform:translate(60vw,72vh) rotate(95deg) scale(.35);opacity:0}100%{transform:translate(-480px,0) rotate(-3deg) scale(.82);opacity:1}}
+#holiday-perimeter .holiday-santa{animation:holidaySantaExit 29s linear infinite}
+@keyframes holidaySantaExit{0%,27%{opacity:1}32%,100%{opacity:0;transform:translate(-20px,-30px)}}
+#holiday-perimeter .holiday-grinch-chase{animation:holidayGrinchBoard 29s linear infinite}
+@keyframes holidayGrinchBoard{0%,20%{opacity:1;transform:translate(0,0)}27%{opacity:1;transform:translate(120px,-42px) rotate(-18deg)}31%,100%{opacity:0;transform:translate(165px,-38px)}}
+#holiday-perimeter .holiday-grinch-driver{opacity:0;animation:holidayGrinchDrive 29s linear infinite}
+@keyframes holidayGrinchDrive{0%,29%{opacity:0}33%,74%{opacity:1}80%,100%{opacity:0}}
+#holiday-perimeter .holiday-village{position:absolute;right:2vw;bottom:0;width:min(330px,45vw);height:auto;opacity:0;filter:drop-shadow(0 0 18px rgba(255,214,105,.55));animation:holidayVillageGlow 29s linear infinite}
+@keyframes holidayVillageGlow{0%,68%{opacity:0;transform:translateY(18px)}72%,100%{opacity:1;transform:translateY(0)}}
+#holiday-perimeter .holiday-crash-cloud{position:absolute;right:14vw;bottom:10vh;font-size:clamp(50px,9vw,120px);opacity:0;transform:scale(.1);animation:holidayCrash 29s ease-out infinite}
+@keyframes holidayCrash{0%,73%{opacity:0;transform:scale(.1)}77%{opacity:1;transform:scale(1.45) rotate(-20deg)}83%{opacity:.85;transform:scale(1.9) rotate(18deg)}89%,100%{opacity:0;transform:scale(2.3) translateY(-40px)}}
+#holiday-perimeter .holiday-crash-stars{position:absolute;right:20vw;bottom:17vh;font-size:clamp(22px,4vw,48px);opacity:0;animation:holidayCrashStars 29s ease-out infinite}
+@keyframes holidayCrashStars{0%,76%{opacity:0;transform:scale(.2)}79%{opacity:1;transform:scale(1.3) rotate(80deg)}88%,100%{opacity:0;transform:scale(.5) rotate(180deg)}}
+#holiday-perimeter .holiday-edge-label{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font:900 10px Arial,sans-serif;letter-spacing:3px;color:#ffe8a6;text-shadow:0 2px 8px #001;white-space:nowrap}
+#shore-holiday-guide .holiday-chase{display:none}
+#shore-holiday-guide .holiday-music-player{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:16px auto;padding:14px;border:1px solid #c8aa5e;border-radius:14px;background:#071e19}
+#shore-holiday-guide .holiday-music-player button{border:1px solid #e4c77b;border-radius:24px;padding:11px 18px;background:#a12e38;color:#fff5dc;font-weight:800;cursor:pointer}
+#shore-holiday-guide .holiday-music-status{font:12px/1.5 Arial,sans-serif;color:#f7e7bc}
+#shore-holiday-guide .holiday-audio-credit{font:11px/1.5 Arial,sans-serif;color:#c8d8ca;text-align:center}
+@media(max-width:700px){#holiday-perimeter .holiday-flight{top:12vh;width:82vw}#holiday-perimeter .holiday-village{width:52vw;right:0}#holiday-perimeter .holiday-edge-label{font-size:8px;letter-spacing:1.5px}}
 </style>
 <script>
-/* Turn the holiday character art into a true viewport-edge chase when the guide is open. */
 (function(){
- const root=document.getElementById('shore-holiday-guide');
- if(!root||document.getElementById('holiday-perimeter'))return;
- const original=root.querySelector('.holiday-runner');
- if(!original)return;
- const overlay=document.createElement('div');
- overlay.id='holiday-perimeter';overlay.setAttribute('aria-hidden','true');
- const runner=document.createElement('div');runner.className='holiday-orbit-runner';
- runner.innerHTML=original.innerHTML;overlay.appendChild(runner);
- ['g1','g2'].forEach(cls=>{const gift=document.createElement('span');gift.className='holiday-orbit-gift '+cls;gift.textContent='🎁';overlay.appendChild(gift);});
- for(let i=0;i<34;i++){const flake=document.createElement('i');flake.className='holiday-snow';flake.style.left=(Math.random()*100)+'%';flake.style.animationDuration=(7+Math.random()*9)+'s';flake.style.animationDelay=(-Math.random()*15)+'s';flake.style.opacity=(.35+Math.random()*.6).toFixed(2);overlay.appendChild(flake);}
+ const root=document.getElementById('shore-holiday-guide');if(!root||document.getElementById('holiday-perimeter'))return;
+ const overlay=document.createElement('div');overlay.id='holiday-perimeter';overlay.setAttribute('aria-hidden','true');overlay.innerHTML="<div class=\"holiday-night-sky\"></div>\n<svg class=\"holiday-flight\" viewBox=\"0 0 500 220\" role=\"img\" aria-label=\"The Grinch chases Santa, steals his sleigh and crashes into Whoville\">\n<g class=\"holiday-grinch-chase\"><path d=\"M26 145Q8 104 32 73Q50 43 81 62Q104 47 122 79Q140 117 112 153L94 180L49 178Z\" fill=\"#61b947\" stroke=\"#d8f39b\" stroke-width=\"4\"/><path d=\"M39 83Q7 49 17 31Q48 34 61 67M94 69Q120 34 143 47Q137 78 112 91\" fill=\"#61b947\" stroke=\"#d8f39b\" stroke-width=\"3\"/><ellipse cx=\"62\" cy=\"101\" rx=\"10\" ry=\"13\" fill=\"#fff\"/><ellipse cx=\"99\" cy=\"99\" rx=\"10\" ry=\"13\" fill=\"#fff\"/><circle cx=\"66\" cy=\"104\" r=\"5\"/><circle cx=\"96\" cy=\"102\" r=\"5\"/><path d=\"M60 128Q84 151 111 123\" fill=\"none\" stroke=\"#17331b\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M48 170L24 199M105 165L127 194\" stroke=\"#61b947\" stroke-width=\"13\" stroke-linecap=\"round\"/></g>\n<g><path d=\"M178 163Q260 198 385 163Q422 154 432 134Q414 181 359 190L224 190Q190 184 178 163\" fill=\"none\" stroke=\"#f5d078\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M190 116Q248 136 306 119L410 111Q429 113 423 150L223 166Q193 157 190 116\" fill=\"#b72c3b\" stroke=\"#f5d078\" stroke-width=\"6\"/><path d=\"M275 114L294 70L320 112Z M324 115L344 79L365 113Z\" fill=\"#27784c\" stroke=\"#f0d17d\" stroke-width=\"3\"/><rect x=\"287\" y=\"91\" width=\"25\" height=\"26\" fill=\"#d63c45\"/><path d=\"M299 91V117M287 102H312\" stroke=\"#f7d77c\" stroke-width=\"5\"/><rect x=\"345\" y=\"94\" width=\"29\" height=\"23\" fill=\"#e7b64f\"/>\n<g class=\"holiday-santa\"><circle cx=\"236\" cy=\"73\" r=\"23\" fill=\"#f2c5a5\"/><path d=\"M213 70Q218 34 248 43Q266 50 259 75\" fill=\"#f4eee0\"/><path d=\"M215 61L257 61L244 27L226 35Z\" fill=\"#bd2d3b\"/><circle cx=\"246\" cy=\"28\" r=\"8\" fill=\"#fff1df\"/><path d=\"M217 85Q237 109 258 83\" fill=\"#fff\"/><circle cx=\"229\" cy=\"73\" r=\"3\"/><circle cx=\"246\" cy=\"73\" r=\"3\"/><path d=\"M218 98L260 98L270 128L207 128Z\" fill=\"#b82f3c\"/></g>\n<g class=\"holiday-grinch-driver\"><path d=\"M209 83Q190 51 210 24Q228 4 254 24Q281 15 290 49Q300 81 272 100L256 116L219 106Z\" fill=\"#69bf4b\" stroke=\"#e0f4a1\" stroke-width=\"4\"/><path d=\"M211 39Q180 10 195 0Q224 3 233 24M265 24Q294 -3 310 15Q303 41 280 49\" fill=\"#69bf4b\" stroke=\"#e0f4a1\" stroke-width=\"3\"/><ellipse cx=\"232\" cy=\"56\" rx=\"9\" ry=\"12\" fill=\"#fff\"/><ellipse cx=\"263\" cy=\"55\" rx=\"9\" ry=\"12\" fill=\"#fff\"/><circle cx=\"235\" cy=\"58\" r=\"4\"/><circle cx=\"260\" cy=\"57\" r=\"4\"/><path d=\"M230 81Q252 100 276 76\" fill=\"none\" stroke=\"#19351b\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g></svg>\n<svg class=\"holiday-village\" viewBox=\"0 0 360 210\" aria-hidden=\"true\"><path d=\"M0 190Q75 164 142 185Q240 154 360 183V210H0Z\" fill=\"#f4f5e9\"/><g stroke=\"#f8d77d\" stroke-width=\"3\"><path d=\"M25 176V104L72 65L120 104V181Z\" fill=\"#e5b7a0\"/><path d=\"M125 181V82L180 38L235 82V181Z\" fill=\"#b6d8c4\"/><path d=\"M240 181V111L290 71L340 111V187Z\" fill=\"#e9c98a\"/></g><g fill=\"#7c3840\"><path d=\"M17 108L72 54L129 108Z\"/><path d=\"M116 87L180 23L246 87Z\"/><path d=\"M230 116L290 61L350 116Z\"/></g><g fill=\"#ffe9a0\"><rect x=\"42\" y=\"119\" width=\"15\" height=\"20\"/><rect x=\"85\" y=\"119\" width=\"15\" height=\"20\"/><rect x=\"153\" y=\"100\" width=\"17\" height=\"22\"/><rect x=\"191\" y=\"100\" width=\"17\" height=\"22\"/><rect x=\"272\" y=\"130\" width=\"16\" height=\"22\"/><rect x=\"307\" y=\"130\" width=\"16\" height=\"22\"/></g><text x=\"180\" y=\"204\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff3ce\">WHOVILLE</text></svg>\n<div class=\"holiday-crash-cloud\">💥☁️</div><div class=\"holiday-crash-stars\">✨🎁✨</div><div class=\"holiday-edge-label\">SANTA • THE GRINCH • A VERY WHOVILLE CHRISTMAS</div>";
+ for(let i=0;i<44;i++){const f=document.createElement('i');f.className='holiday-snowflake';f.style.left=(Math.random()*100)+'%';f.style.animationDuration=(7+Math.random()*11)+'s';f.style.animationDelay=(-Math.random()*16)+'s';f.style.opacity=(.3+Math.random()*.65).toFixed(2);overlay.appendChild(f);}
  document.body.appendChild(overlay);
  function sync(){const active=location.hash==='#holiday'||location.hash==='#shore-holiday-guide';document.body.classList.toggle('holiday-route-active',active);}
  window.addEventListener('hashchange',sync);sync();
