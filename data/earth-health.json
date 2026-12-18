@@ -283,14 +283,20 @@
     "largest_earthquake_magnitude": 7.1,
     "largest_earthquake_place": "East of Hokkaido, Japan",
     "local_nws_alert_count": 0,
-    "noaa_space_weather_alert_count": 41
+    "noaa_space_weather_notice_count": 41,
+    "mauna_loa_co2_ppm": null,
+    "mauna_loa_co2_year": null,
+    "mauna_loa_co2_month": null,
+    "ocean_surface_temperature_c": null,
+    "significant_wave_height_m": null,
+    "wind_wave_height_m": null
   },
   "environmental_health": {
     "us_aqi": 55,
     "european_aqi": 33,
     "pm2_5": 11.3,
     "pm10": 12.5,
-    "ozone": 49.0,
+    "ozone": 49,
     "nitrogen_dioxide": 8.3,
     "units": {
       "time": "iso8601",
@@ -339,6 +345,14 @@
     "noaa_climate": {
       "status": "reference",
       "url": "https://www.ncei.noaa.gov/"
+    },
+    "open_meteo_marine": {
+      "status": "pending_first_refresh",
+      "url": "https://marine-api.open-meteo.com/v1/marine?latitude=39.2776&longitude=-74.5746&current=wave_height,wind_wave_height,sea_surface_temperature&timezone=America%2FNew_York"
+    },
+    "noaa_co2": {
+      "status": "pending_first_refresh",
+      "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt"
     }
   },
   "notes": [
