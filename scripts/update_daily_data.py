@@ -9,6 +9,8 @@ from __future__ import annotations
 import json
 import os
 import urllib.request
+import urllib.parse
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -31,6 +33,28 @@ def source_result(url: str, fetch):
         return {"status": "ok", "url": url, "data": fetch()}
     except Exception as exc:  # keep the rest of the dashboard running
         return {"status": "unavailable", "url": url, "error": type(exc).__name__}
+
+
+def get_rss(url: str):
+    request = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; BlackSheepPatriotsNews/1.0)",
+        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml",
+    })
+    with urllib.request.urlopen(request, timeout=25) as response:
+        root = ET.fromstring(response.read())
+    entries = []
+    for item in root.findall(".//item"):
+        title = item.findtext("title", default="").strip()
+        link = item.findtext("link", default="").strip()
+        source = item.findtext("source", default="").strip()
+        published = item.findtext("pubDate", default="").strip()
+        if title and link:
+            entries.append({"title": title, "url": link, "source": source or "Publisher", "published": published})
+    return entries[:8]
+
+
+def google_news_url(query: str) -> str:
+    return "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + "&hl=en-US&gl=US&ceid=US:en"
 
 
 def main() -> None:
@@ -65,10 +89,24 @@ def main() -> None:
     current_air = air["data"].get("current", {}) if air["status"] == "ok" else {}
     air_units = air["data"].get("current_units", {}) if air["status"] == "ok" else {}
 
+    news_queries = {
+        "United States": "United States national news",
+        "World": "world news international",
+        "South Jersey": "Ocean City New Jersey Atlantic City South Jersey news",
+        "Earth and Environment": "Earth environment climate science NASA NOAA",
+        "Health": "public health CDC WHO health news",
+    }
+    news = {}
+    for category, query in news_queries.items():
+        url = google_news_url(query)
+        result = source_result(url, lambda url=url: get_rss(url))
+        news[category] = {"status": result["status"], "url": url, "items": result.get("data", [])}
+
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "timezone": "UTC",
         "location": {"name": "Ocean City, New Jersey", "latitude": 39.2776, "longitude": -74.5746},
+        "news": news,
         "earth": {
             "earthquakes_24h_m25_count": len(quakes) if usgs["status"] == "ok" else None,
             "largest_earthquake_magnitude": largest_mag,
