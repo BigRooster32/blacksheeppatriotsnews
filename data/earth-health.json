@@ -63,5 +63,32 @@
   "notes": [
     "Daily automation is configured; live measurements will populate after the first successful workflow run.",
     "Missing values are displayed as unavailable, never estimated."
-  ]
+  ],
+  "news": {
+    "United States": {
+      "status": "pending_first_refresh",
+      "url": "https://news.google.com/rss/search?q=United+States+national+news&hl=en-US&gl=US&ceid=US:en",
+      "items": []
+    },
+    "World": {
+      "status": "pending_first_refresh",
+      "url": "https://news.google.com/rss/search?q=world+news+international&hl=en-US&gl=US&ceid=US:en",
+      "items": []
+    },
+    "South Jersey": {
+      "status": "pending_first_refresh",
+      "url": "https://news.google.com/rss/search?q=Ocean+City+New+Jersey+Atlantic+City+South+Jersey+news&hl=en-US&gl=US&ceid=US:en",
+      "items": []
+    },
+    "Earth and Environment": {
+      "status": "pending_first_refresh",
+      "url": "https://news.google.com/rss/search?q=Earth+environment+climate+science+NASA+NOAA&hl=en-US&gl=US&ceid=US:en",
+      "items": []
+    },
+    "Health": {
+      "status": "pending_first_refresh",
+      "url": "https://news.google.com/rss/search?q=public+health+CDC+WHO+health+news&hl=en-US&gl=US&ceid=US:en",
+      "items": []
+    }
+  }
 }
