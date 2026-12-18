@@ -135,6 +135,14 @@ body{line-height:1.45}.container{padding-top:18px}.header{padding-top:16px}.sect
 .book-kicker{color:#ffd700;font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:12px}.book-spotlight h2{font-size:clamp(25px,4vw,42px);line-height:1.05;margin:8px 0;color:#fff}.book-spotlight p{color:#e6eaf2;line-height:1.65}.book-byline{color:#ffd700!important;font-weight:800}.book-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.book-links a{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:11px 17px;border-radius:9px;font-weight:900;text-decoration:none}.book-amazon{background:#ffd166;color:#161616}.book-bn{background:#fff;color:#174b32}.book-aside{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:20px;background:rgba(0,0,0,.24)}.book-aside strong{display:block;color:#ffd700;font-size:22px;margin-bottom:8px}.daily-earth-board{margin:16px 0;padding:18px;border:1px solid rgba(255,215,0,.42);border-radius:15px;background:rgba(0,0,0,.22)}.daily-earth-board h3{margin-top:0}.daily-earth-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}.daily-earth-card{padding:14px;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:rgba(255,255,255,.045);min-width:0}.daily-earth-card span{display:block;color:#cbd5e1;font-size:12px;text-transform:uppercase;letter-spacing:.06em}.daily-earth-card strong{display:block;color:#ffd700;font-size:25px;margin:7px 0;overflow-wrap:anywhere}.daily-earth-card small{color:#d1d5db;line-height:1.45}.daily-earth-meta{font-size:12px;color:#cbd5e1;margin:10px 0}.daily-earth-links{display:flex;flex-wrap:wrap;gap:12px;font-size:13px}.daily-earth-links a{color:#ffd700}.official-updates{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:12px}.official-update{display:block;padding:12px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:rgba(255,255,255,.04);color:#fff;text-decoration:none}.official-update strong{display:block;color:#ffd700;margin-bottom:5px}@media(max-width:700px){.book-spotlight{grid-template-columns:1fr}.book-aside{display:none}.book-links a{flex:1}}
 
 .daily-news-cycle{margin:14px 0 22px;padding:18px;border:1px solid rgba(255,215,0,.48);border-radius:15px;background:linear-gradient(145deg,rgba(8,15,28,.97),rgba(24,20,28,.96))}.daily-news-cycle h2{margin-top:0}.daily-news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}.daily-news-category{padding:13px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.04)}.daily-news-category h3{margin:0 0 9px;color:#ffd700}.daily-news-item{display:block;padding:10px 0;border-top:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;line-height:1.4}.daily-news-item:first-of-type{border-top:0}.daily-news-item strong{display:block}.daily-news-item small{display:block;color:#cbd5e1;margin-top:4px}.daily-news-status{font-size:12px;color:#cbd5e1;margin:10px 0}
+
+/* CLICK-TO-EXPLORE EARTH HEALTH CARDS */
+#earth-health .earth-explore-card,#dailyEarthBoard .daily-earth-card{cursor:pointer;transition:border-color .2s,transform .2s,background .2s}
+#earth-health .earth-explore-card:hover,#dailyEarthBoard .daily-earth-card:hover{border-color:rgba(255,215,0,.85);transform:translateY(-2px);background:rgba(255,255,255,.075)}
+.earth-explore-toggle{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:8px 12px;border:1px solid rgba(255,215,0,.7);border-radius:999px;background:rgba(0,0,0,.35);color:#ffd700;font-weight:900;cursor:pointer}
+.earth-explore-panel{margin-top:12px;padding:12px;border-left:3px solid #ffd700;border-radius:8px;background:rgba(0,0,0,.32);color:#f3f4f6;line-height:1.6}
+.earth-explore-panel[hidden]{display:none!important}.earth-explore-panel a{display:inline-block;margin:8px 10px 0 0;color:#ffd700;text-decoration:underline}
+.earth-explore-card:focus-visible,.daily-earth-card:focus-visible{outline:3px solid #ffd700;outline-offset:3px}
 </style>
 </head>
 <body class="breaking-live america-250-mode">
@@ -591,10 +599,73 @@ body{line-height:1.45}.container{padding-top:18px}.header{padding-top:16px}.sect
 })();
 </script>
 <script>
-(async function loadDailyEarthHealth(){const set=(id,value)=>{const n=document.getElementById(id);if(n)n.textContent=value;};const fmt=v=>Number.isFinite(Number(v))?Number(v).toFixed(1):"Unavailable";try{const r=await fetch("data/earth-health.json?updated="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("snapshot unavailable");const d=await r.json(),e=d.earth||{},a=d.environmental_health||{},g=d.generated_at?new Date(d.generated_at):null;set("dailyEarthUpdated",g&&!isNaN(g)?"Last scheduled refresh: "+g.toLocaleString()+" (local time).":"Refresh timestamp unavailable.");set("dailyQuakeCount",e.earthquakes_24h_m25_count??"Unavailable");set("dailyQuakeLargest",e.largest_earthquake_magnitude==null?"Unavailable":"M"+fmt(e.largest_earthquake_magnitude));set("dailyQuakePlace",e.largest_earthquake_place||"No event detail returned");set("dailyNwsAlerts",e.local_nws_alert_count??"Unavailable");set("dailySpaceAlerts",e.noaa_space_weather_notice_count??"Unavailable");set("dailyCo2",e.mauna_loa_co2_ppm==null?"Unavailable":fmt(e.mauna_loa_co2_ppm)+" ppm");set("dailyCo2Month",e.mauna_loa_co2_year&&e.mauna_loa_co2_month?"NOAA monthly mean • "+e.mauna_loa_co2_year+"-"+String(e.mauna_loa_co2_month).padStart(2,"0"):"NOAA monthly observation unavailable");set("dailySeaTemp",e.ocean_surface_temperature_c==null?"Unavailable":fmt(e.ocean_surface_temperature_c)+" °C");set("dailyWave",e.significant_wave_height_m==null?"Unavailable":fmt(e.significant_wave_height_m)+" m");set("dailyAqi",a.us_aqi==null?"Unavailable":Math.round(a.us_aqi));set("dailyAqiLabel",a.us_aqi==null?"No current air-quality value returned":"U.S. AQI • Ocean City-area model estimate");set("dailyPm25",a.pm2_5==null?"Unavailable":fmt(a.pm2_5)+" "+((a.units||{}).pm2_5||"µg/m³"));set("dailyAirTime",a.pm2_5==null?"No current PM2.5 reading returned":"Ocean City, New Jersey • modeled conditions");set("dailyEarthNotes",Array.isArray(d.notes)?d.notes.join(" "):"Informational monitoring only.");const src=d.sources||{},items=[["WHO health updates","who_health_updates"],["CDC outbreak updates","cdc_health_updates"],["NASA climate indicators","nasa_climate"],["NOAA climate data","noaa_climate"],["EPA AirNow","epa_air_quality"]],box=document.getElementById("officialEarthUpdates");if(box){box.replaceChildren();items.forEach(([label,key])=>{const x=src[key]||{},card=document.createElement("a");card.className="official-update";card.href=x.url||"#";card.target="_blank";card.rel="noopener noreferrer";const title=document.createElement("strong"),detail=document.createElement("span");title.textContent=label;detail.textContent=x.status==="ok"?"Checked by daily collector":"Official reference source • open latest updates";card.append(title,detail);box.append(card);});}set("earthHealthUpdated","Daily snapshot loaded • "+(g&&!isNaN(g)?g.toLocaleString():"timestamp unavailable"));}catch(e){set("dailyEarthUpdated","Daily snapshot unavailable. Use the official source links below; no readings are being guessed.");set("earthHealthUpdated","Daily Earth/health snapshot unavailable • other live feeds may still work.");}})();
+async function loadDailyEarthHealth(){const set=(id,value)=>{const n=document.getElementById(id);if(n)n.textContent=value;};const fmt=v=>Number.isFinite(Number(v))?Number(v).toFixed(1):"Unavailable";try{const r=await fetch("data/earth-health.json?updated="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("snapshot unavailable");const d=await r.json(),e=d.earth||{},a=d.environmental_health||{},g=d.generated_at?new Date(d.generated_at):null;set("dailyEarthUpdated",g&&!isNaN(g)?"Last scheduled refresh: "+g.toLocaleString()+" (local time).":"Refresh timestamp unavailable.");set("dailyQuakeCount",e.earthquakes_24h_m25_count??"Unavailable");set("dailyQuakeLargest",e.largest_earthquake_magnitude==null?"Unavailable":"M"+fmt(e.largest_earthquake_magnitude));set("dailyQuakePlace",e.largest_earthquake_place||"No event detail returned");set("dailyNwsAlerts",e.local_nws_alert_count??"Unavailable");set("dailySpaceAlerts",e.noaa_space_weather_notice_count??"Unavailable");set("dailyCo2",e.mauna_loa_co2_ppm==null?"Unavailable":fmt(e.mauna_loa_co2_ppm)+" ppm");set("dailyCo2Month",e.mauna_loa_co2_year&&e.mauna_loa_co2_month?"NOAA monthly mean • "+e.mauna_loa_co2_year+"-"+String(e.mauna_loa_co2_month).padStart(2,"0"):"NOAA monthly observation unavailable");set("dailySeaTemp",e.ocean_surface_temperature_c==null?"Unavailable":fmt(e.ocean_surface_temperature_c)+" °C");set("dailyWave",e.significant_wave_height_m==null?"Unavailable":fmt(e.significant_wave_height_m)+" m");set("dailyAqi",a.us_aqi==null?"Unavailable":Math.round(a.us_aqi));set("dailyAqiLabel",a.us_aqi==null?"No current air-quality value returned":"U.S. AQI • Ocean City-area model estimate");set("dailyPm25",a.pm2_5==null?"Unavailable":fmt(a.pm2_5)+" "+((a.units||{}).pm2_5||"µg/m³"));set("dailyAirTime",a.pm2_5==null?"No current PM2.5 reading returned":"Ocean City, New Jersey • modeled conditions");set("dailyEarthNotes",Array.isArray(d.notes)?d.notes.join(" "):"Informational monitoring only.");const src=d.sources||{},items=[["WHO health updates","who_health_updates"],["CDC outbreak updates","cdc_health_updates"],["NASA climate indicators","nasa_climate"],["NOAA climate data","noaa_climate"],["EPA AirNow","epa_air_quality"]],box=document.getElementById("officialEarthUpdates");if(box){box.replaceChildren();items.forEach(([label,key])=>{const x=src[key]||{},card=document.createElement("a");card.className="official-update";card.href=x.url||"#";card.target="_blank";card.rel="noopener noreferrer";const title=document.createElement("strong"),detail=document.createElement("span");title.textContent=label;detail.textContent=x.status==="ok"?"Checked by daily collector":"Official reference source • open latest updates";card.append(title,detail);box.append(card);});}set("earthHealthUpdated","Daily snapshot loaded • "+(g&&!isNaN(g)?g.toLocaleString():"timestamp unavailable"));}catch(e){set("dailyEarthUpdated","Daily snapshot unavailable. Use the official source links below; no readings are being guessed.");set("earthHealthUpdated","Daily Earth/health snapshot unavailable • other live feeds may still work.");}}
+loadDailyEarthHealth();
+setInterval(loadDailyEarthHealth,60*60*1000);
 </script>
 <script>
 (async function loadDailyNews(){const status=document.getElementById("dailyNewsStatus"),grid=document.getElementById("dailyNewsGrid");try{const r=await fetch("data/earth-health.json?news="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("news snapshot unavailable");const d=await r.json(),news=d.news||{};const g=d.generated_at?new Date(d.generated_at):null;if(status)status.textContent="Last scheduled news refresh: "+(g&&!isNaN(g)?g.toLocaleString():"timestamp unavailable")+". Feed availability is shown by category.";if(!grid)return;grid.replaceChildren();Object.entries(news).forEach(([category,feed])=>{const section=document.createElement("div");section.className="daily-news-category";const heading=document.createElement("h3");heading.textContent=category;section.append(heading);const items=Array.isArray(feed.items)?feed.items:[];if(items.length){items.slice(0,5).forEach(item=>{const a=document.createElement("a");a.className="daily-news-item";a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";const title=document.createElement("strong"),meta=document.createElement("small");title.textContent=item.title;meta.textContent=[item.source,item.published].filter(Boolean).join(" • ")||"Publisher link";a.append(title,meta);section.append(a);});}else{const p=document.createElement("p");p.textContent="Feed temporarily unavailable. Open the source search directly.";section.append(p);const a=document.createElement("a");a.className="daily-news-item";a.href=feed.url||"#";a.target="_blank";a.rel="noopener noreferrer";a.textContent="Open news feed";section.append(a);}grid.append(section);});}catch(e){if(status)status.textContent="Daily news snapshot is not available yet. Try again after the next scheduled refresh.";}})();
+</script>
+
+<script>
+/* Accessible expandable research panels for Earth-health cards */
+(function(){
+ const sources={
+  "Climate / Air / Heat":"https://science.nasa.gov/climate-change/vital-signs/",
+  "Carbon Dioxide":"https://gml.noaa.gov/ccgg/trends/",
+  "Sea Level / Heat":"https://earth.gov/sealevel/vital-signs/sea-level/",
+  "Polar Ice":"https://science.nasa.gov/earth/explore/earth-indicators/ice-sheets/",
+  "Earthquakes":"https://earthquake.usgs.gov/earthquakes/map/",
+  "Tectonic Movement":"https://www.usgs.gov/programs/earthquake-hazards",
+  "Volcanic Activity":"https://www.usgs.gov/programs/VHP",
+  "Solar & Geomagnetic":"https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+  "Rivers / Groundwater":"https://waterdata.usgs.gov/nwis",
+  "Coastal Margins":"https://oceanservice.noaa.gov/",
+  "Forests / Wildlife":"https://www.usgs.gov/mission-areas/ecosystems",
+  "Risk to People":"https://www.who.int/emergencies/disease-outbreak-news"
+ };
+ function makePanel(card,title,description,url){
+  const panel=document.createElement("div");panel.className="earth-explore-panel";panel.hidden=true;
+  const p=document.createElement("p");p.textContent=description||"Open the source desk for current observations, methodology, and additional context.";panel.append(p);
+  if(url){const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Open primary source ↗";panel.append(a);}
+  const note=document.createElement("p");note.textContent="Read the source notes and observation dates before drawing conclusions. These indicators describe different Earth systems and should not be combined into a single health score.";panel.append(note);
+  card.append(panel);
+  const toggle=()=>{const open=panel.hidden;panel.hidden=!open;card.setAttribute("aria-expanded",String(open));const b=card.querySelector(":scope > .earth-explore-toggle");if(b)b.textContent=open?"Close details −":"Explore details +";};
+  const button=document.createElement("button");button.type="button";button.className="earth-explore-toggle";button.textContent="Explore details +";button.setAttribute("aria-expanded","false");button.addEventListener("click",e=>{e.stopPropagation();toggle();});card.append(button);
+  card.classList.add("earth-explore-card");card.setAttribute("tabindex","0");card.setAttribute("role","button");card.setAttribute("aria-expanded","false");
+  card.addEventListener("click",e=>{if(e.target.closest("a,button"))return;toggle();});
+  card.addEventListener("keydown",e=>{if(e.target!==card)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle();}});
+ }
+ function init(){
+  document.querySelectorAll("#earth-health > .grid.grid-4 > .card").forEach(card=>{
+   if(card.dataset.exploreReady)return;card.dataset.exploreReady="1";
+   const h=card.querySelector(":scope > h3");const title=h?h.textContent.trim():"Earth system";
+   const paras=Array.from(card.querySelectorAll(":scope > p")).filter(p=>!p.classList.contains("stat"));
+   const desc=paras.map(p=>p.textContent.trim()).join(" ");
+   const link=card.querySelector(":scope > a[href]");
+   makePanel(card,title,desc,sources[title]||(link?link.href:""));
+  });
+  const dailySources={
+   "Global M2.5+ earthquakes · 24h":"https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
+   "Largest reported quake":"https://earthquake.usgs.gov/earthquakes/map/",
+   "Ocean City active NWS alerts":"https://www.weather.gov/alerts",
+   "NOAA space-weather notices":"https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+   "Ocean City-area U.S. AQI":"https://www.airnow.gov/",
+   "PM2.5 concentration":"https://air-quality-api.open-meteo.com/",
+   "Mauna Loa CO₂ monthly mean":"https://gml.noaa.gov/ccgg/trends/",
+   "Ocean surface temperature":"https://marine-api.open-meteo.com/",
+   "Significant wave height":"https://marine-api.open-meteo.com/"
+  };
+  document.querySelectorAll("#dailyEarthBoard .daily-earth-card").forEach(card=>{
+   if(card.dataset.exploreReady)return;card.dataset.exploreReady="1";
+   const title=card.querySelector("span")?.textContent.trim()||"Earth indicator";
+   const detail=card.querySelector("small")?.textContent.trim()||"";
+   const value=card.querySelector("strong")?.textContent.trim()||"Value unavailable";
+   makePanel(card,title,title+": "+value+". "+detail+" Open the primary source to inspect the underlying data and its limitations.",dailySources[title]);
+  });
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
 </script>
 </body>
 </html>
