@@ -21,7 +21,7 @@
       #bspm-holiday-chase.is-playing { opacity:1; }
       #bspm-holiday-chase video {
         position:fixed; left:0; top:0;
-        width:156px; height:156px; max-width:156px; max-height:156px; --chase-size:156px;
+        width:468px; height:468px; max-width:468px; max-height:468px; --chase-size:468px;
         object-fit:contain; display:block;
         border:0; border-radius:0; outline:0; box-shadow:none;
         background:transparent; mix-blend-mode:screen;
@@ -30,7 +30,7 @@
         will-change:transform;
       }
       @keyframes bspmHolidayChaseRun {
-        0%   { transform:translate3d(-164px, 12vh, 0) rotate(-8deg); }
+        0%   { transform:translate3d(-476px, 12vh, 0) rotate(-8deg); }
         9%   { transform:translate3d(22vw, 5vh, 0) rotate(12deg); }
         18%  { transform:translate3d(calc(100vw - var(--chase-size)), 20vh, 0) rotate(78deg); }
         28%  { transform:translate3d(76vw, calc(100vh - 150px), 0) rotate(165deg); }
@@ -45,7 +45,7 @@
       }
       @media(max-width:700px) {
         #bspm-holiday-chase video {
-          width:124px; height:124px; max-width:124px; max-height:124px; --chase-size:124px;
+          width:372px; height:372px; max-width:372px; max-height:372px; --chase-size:372px;
         }
       }
       @media(prefers-reduced-motion:reduce) {
