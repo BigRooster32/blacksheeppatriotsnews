@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh verified public Earth, environmental-health, and daily news indicators.
+"""Refresh verified public Earth, environmental-health, and daily news indicators.\nFinal first-run pipeline check: scheduled daily refresh.
 
 Only public, no-key endpoints are used. Failed sources are marked unavailable; daily generated data is rebased safely.
 the script never substitutes made-up or stale numbers for failed requests.
