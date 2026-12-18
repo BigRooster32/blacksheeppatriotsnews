@@ -12,44 +12,40 @@
     const style = document.createElement("style");
     style.id = "bspm-holiday-chase-style";
     style.textContent = `
-      #bspm-holiday-chase, #bspm-holiday-snow, #bspm-holiday-frame {
+      #bspm-holiday-chase, #bspm-holiday-snow {
         position:fixed; inset:0; width:100vw; height:100vh;
         pointer-events:none; overflow:hidden;
       }
       #bspm-holiday-snow { z-index:9995; opacity:.78; }
-      #bspm-holiday-frame { display:none!important; }
-      
-      #bspm-holiday-chase { z-index:9996; opacity:0; transition:opacity .45s ease; }
+      #bspm-holiday-chase { z-index:9996; opacity:0; transition:opacity .35s ease; }
       #bspm-holiday-chase.is-playing { opacity:1; }
       #bspm-holiday-chase video {
-        position:absolute; left:3vw; top:18vh;
-        width:clamp(150px,22vw,290px); max-height:30vh; height:auto; aspect-ratio:16/9;
-        object-fit:contain; display:block; border:0; border-radius:0;
-        outline:0; box-shadow:none; background:transparent; mix-blend-mode:screen;
-        transform:translate(0,0);
-        animation:bspmHolidayFloat 42s ease-in-out infinite;
-        filter:drop-shadow(0 5px 10px rgba(0,0,0,.35));
+        position:fixed; left:0; top:0;
+        width:clamp(128px,14vw,190px); height:auto; aspect-ratio:16/9;
+        max-height:20vh; object-fit:contain; display:block;
+        border:0; border-radius:0; outline:0; box-shadow:none;
+        background:transparent; mix-blend-mode:screen;
+        animation:bspmHolidayChaseRun 24s linear infinite;
+        filter:drop-shadow(0 4px 8px rgba(0,0,0,.3));
+        will-change:transform;
       }
-      @keyframes bspmHolidayFloat {
-        0%,100% { left:3vw; top:18vh; transform:rotate(-4deg) scale(.92); }
-        24% { left:72vw; top:7vh; transform:rotate(5deg) scale(.86); }
-        49% { left:76vw; top:69vh; transform:rotate(-3deg) scale(.94); }
-        74% { left:4vw; top:70vh; transform:rotate(4deg) scale(.88); }
+      @keyframes bspmHolidayChaseRun {
+        0% { transform:translate3d(-115%, 12vh, 0) rotate(-5deg); }
+        23% { transform:translate3d(calc(100vw + 15%), 12vh, 0) rotate(4deg); }
+        27% { transform:translate3d(calc(100vw + 15%), 12vh, 0) rotate(4deg); }
+        50% { transform:translate3d(calc(100vw + 15%), 76vh, 0) rotate(-5deg); }
+        73% { transform:translate3d(-115%, 76vh, 0) rotate(4deg); }
+        77% { transform:translate3d(-115%, 76vh, 0) rotate(4deg); }
+        100% { transform:translate3d(-115%, 12vh, 0) rotate(-5deg); }
       }
       @media(max-width:700px) {
         #bspm-holiday-chase video {
-          width:clamp(118px,36vw,190px); max-height:22vh;
-          animation-duration:34s;
-        }
-        @keyframes bspmHolidayFloat {
-          0%,100% { left:2vw; top:16vh; transform:rotate(-4deg) scale(.9); }
-          24% { left:60vw; top:8vh; transform:rotate(5deg) scale(.84); }
-          49% { left:62vw; top:72vh; transform:rotate(-3deg) scale(.92); }
-          74% { left:2vw; top:72vh; transform:rotate(4deg) scale(.86); }
+          width:clamp(112px,29vw,150px); max-height:16vh;
+          animation-duration:20s;
         }
       }
       @media(prefers-reduced-motion:reduce) {
-        #bspm-holiday-chase, #bspm-holiday-snow, #bspm-holiday-frame { display:none!important; }
+        #bspm-holiday-chase, #bspm-holiday-snow { display:none!important; }
       }
     `;
     document.head.appendChild(style);
