@@ -61,6 +61,13 @@ def main() -> None:
     usgs_url = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
     nws_url = "https://api.weather.gov/alerts/active?point=39.2776,-74.5746"
     swpc_url = "https://services.swpc.noaa.gov/products/alerts.json"
+    marine_url = (
+        "https://marine-api.open-meteo.com/v1/marine?"
+        "latitude=39.2776&longitude=-74.5746&current=wave_height,"
+        "wind_wave_height,sea_surface_temperature&timezone=America%2FNew_York"
+    )
+    co2_url = "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt"
+
     air_url = (
         "https://air-quality-api.open-meteo.com/v1/air-quality?"
         "latitude=39.2776&longitude=-74.5746&current=us_aqi,european_aqi,"
@@ -71,6 +78,25 @@ def main() -> None:
     nws = source_result(nws_url, lambda: get_json(nws_url))
     swpc = source_result(swpc_url, lambda: get_json(swpc_url))
     air = source_result(air_url, lambda: get_json(air_url))
+    marine = source_result(marine_url, lambda: get_json(marine_url))
+    def fetch_co2():
+        request = urllib.request.Request(co2_url, headers={"User-Agent": HEADERS["User-Agent"]})
+        with urllib.request.urlopen(request, timeout=25) as response:
+            rows = response.read().decode("utf-8").splitlines()
+        valid = []
+        for line in rows:
+            parts = line.split()
+            if len(parts) >= 4 and parts[0].isdigit() and parts[1].isdigit():
+                try:
+                    average = float(parts[3])
+                    if average > 0:
+                        valid.append({"year": int(parts[0]), "month": int(parts[1]), "ppm": average})
+                except ValueError:
+                    continue
+        if not valid:
+            raise ValueError("No valid monthly CO2 observation")
+        return valid[-1]
+    co2 = source_result(co2_url, fetch_co2)
 
     quakes = []
     if usgs["status"] == "ok":
@@ -87,6 +113,8 @@ def main() -> None:
     nws_features = nws["data"].get("features", []) if nws["status"] == "ok" else []
     swpc_alerts = swpc["data"] if swpc["status"] == "ok" and isinstance(swpc["data"], list) else []
     current_air = air["data"].get("current", {}) if air["status"] == "ok" else {}
+    marine_current = marine["data"].get("current", {}) if marine["status"] == "ok" else {}
+    co2_observation = co2["data"] if co2["status"] == "ok" else {}
     air_units = air["data"].get("current_units", {}) if air["status"] == "ok" else {}
 
     news_queries = {
@@ -112,7 +140,13 @@ def main() -> None:
             "largest_earthquake_magnitude": largest_mag,
             "largest_earthquake_place": largest_place,
             "local_nws_alert_count": len(nws_features) if nws["status"] == "ok" else None,
-            "noaa_space_weather_alert_count": len(swpc_alerts) if swpc["status"] == "ok" else None,
+            "noaa_space_weather_notice_count": len(swpc_alerts) if swpc["status"] == "ok" else None,
+            "mauna_loa_co2_ppm": co2_observation.get("ppm"),
+            "mauna_loa_co2_year": co2_observation.get("year"),
+            "mauna_loa_co2_month": co2_observation.get("month"),
+            "ocean_surface_temperature_c": marine_current.get("sea_surface_temperature"),
+            "significant_wave_height_m": marine_current.get("wave_height"),
+            "wind_wave_height_m": marine_current.get("wind_wave_height"),
         },
         "environmental_health": {
             "us_aqi": current_air.get("us_aqi"),
@@ -128,6 +162,8 @@ def main() -> None:
             "nws_local_alerts": {"status": nws["status"], "url": nws_url},
             "noaa_space_weather": {"status": swpc["status"], "url": swpc_url},
             "open_meteo_air_quality": {"status": air["status"], "url": air_url},
+            "open_meteo_marine": {"status": marine["status"], "url": marine_url},
+            "noaa_co2": {"status": co2["status"], "url": co2_url},
             "who_health_updates": {"status": "reference", "url": "https://www.who.int/emergencies/disease-outbreak-news"},
             "cdc_health_updates": {"status": "reference", "url": "https://www.cdc.gov/outbreaks/"},
             "epa_air_quality": {"status": "reference", "url": "https://www.airnow.gov/"},
