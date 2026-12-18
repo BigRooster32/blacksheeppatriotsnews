@@ -21,7 +21,7 @@
       #bspm-holiday-chase.is-playing { opacity:1; }
       #bspm-holiday-chase video {
         position:fixed; left:0; top:0;
-        width:104px; height:104px; max-width:104px; max-height:104px;
+        width:156px; height:156px; max-width:156px; max-height:156px; --chase-size:156px;
         object-fit:contain; display:block;
         border:0; border-radius:0; outline:0; box-shadow:none;
         background:transparent; mix-blend-mode:screen;
@@ -30,22 +30,22 @@
         will-change:transform;
       }
       @keyframes bspmHolidayChaseRun {
-        0%   { transform:translate3d(-112px, 12vh, 0) rotate(-8deg); }
+        0%   { transform:translate3d(-164px, 12vh, 0) rotate(-8deg); }
         9%   { transform:translate3d(22vw, 5vh, 0) rotate(12deg); }
-        18%  { transform:translate3d(calc(100vw - 104px), 20vh, 0) rotate(78deg); }
+        18%  { transform:translate3d(calc(100vw - var(--chase-size)), 20vh, 0) rotate(78deg); }
         28%  { transform:translate3d(76vw, calc(100vh - 150px), 0) rotate(165deg); }
         38%  { transform:translate3d(48vw, 64vh, 0) rotate(205deg); }
-        48%  { transform:translate3d(5vw, calc(100vh - 104px), 0) rotate(265deg); }
+        48%  { transform:translate3d(5vw, calc(100vh - var(--chase-size)), 0) rotate(265deg); }
         58%  { transform:translate3d(-10px, 46vh, 0) rotate(350deg); }
         68%  { transform:translate3d(24vw, 22vh, 0) rotate(430deg); }
         78%  { transform:translate3d(58vw, 42vh, 0) rotate(505deg); }
-        88%  { transform:translate3d(calc(100vw - 104px), 8vh, 0) rotate(590deg); }
+        88%  { transform:translate3d(calc(100vw - var(--chase-size)), 8vh, 0) rotate(590deg); }
         96%  { transform:translate3d(44vw, 8vh, 0) rotate(680deg); }
-        100% { transform:translate3d(-112px, 12vh, 0) rotate(712deg); }
+        100% { transform:translate3d(-164px, 12vh, 0) rotate(712deg); }
       }
       @media(max-width:700px) {
         #bspm-holiday-chase video {
-          width:82px; height:82px; max-width:82px; max-height:82px;
+          width:124px; height:124px; max-width:124px; max-height:124px; --chase-size:124px;
         }
       }
       @media(prefers-reduced-motion:reduce) {
