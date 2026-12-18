@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh verified public Earth and environmental-health indicators.
+"""Refresh verified public Earth, environmental-health, and daily news indicators.
 
 Only public, no-key endpoints are used. Failed sources are marked unavailable;
 the script never substitutes made-up or stale numbers for failed requests.
