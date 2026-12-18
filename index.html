@@ -487,6 +487,41 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
 <script>
 (function(){const root=document.getElementById('shore-holiday-guide');if(!root||root.dataset.ready)return;root.dataset.ready='1';let cat='all';const cards=[...root.querySelectorAll('.holiday-event')],search=root.querySelector('#holidaySearch');function update(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(cat==='all'||c.dataset.cat.split(' ').includes(cat))&&(c.dataset.search+' '+c.innerText).toLowerCase().includes(q);c.style.display=ok?'flex':'none';if(ok)n++;});root.querySelector('#holidayNoResults').style.display=n?'none':'block';}root.querySelectorAll('#holidayFilters button').forEach(b=>b.addEventListener('click',()=>{root.querySelectorAll('#holidayFilters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.filter;update();}));search.addEventListener('input',update);})();
 </script>
+<style>
+/* Full-viewport Christmas perimeter animation */
+#holiday-perimeter{position:fixed;inset:18px 14px 18px;z-index:9996;pointer-events:none;overflow:visible;display:none}
+body.holiday-route-active #holiday-perimeter{display:block}
+#holiday-perimeter .holiday-orbit-runner{position:absolute;left:0;top:0;width:220px;height:105px;display:flex;align-items:center;gap:0;offset-path:inset(28px round 26px);offset-distance:0%;offset-rotate:0deg;animation:holidayPerimeterLap 24s linear infinite;filter:drop-shadow(0 5px 8px rgba(0,0,0,.65))}
+#holiday-perimeter .holiday-orbit-runner .holiday-sleigh{width:165px;height:92px;animation:holidayBob .6s ease-in-out infinite alternate}
+#holiday-perimeter .holiday-orbit-runner .holiday-rascal{width:54px;height:70px;animation:holidayHop .38s ease-in-out infinite alternate}
+@keyframes holidayPerimeterLap{to{offset-distance:100%}}
+#holiday-perimeter .holiday-orbit-gift{position:absolute;font-size:clamp(17px,2vw,26px);animation:holidayGiftDrop 3.8s ease-in-out infinite;filter:drop-shadow(0 2px 4px #000)}
+#holiday-perimeter .holiday-orbit-gift.g1{left:25%;top:10px;animation-delay:-1s}
+#holiday-perimeter .holiday-orbit-gift.g2{right:20%;bottom:10px;animation-delay:-2.2s}
+#holiday-perimeter .holiday-snow{position:absolute;top:-15px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.85;box-shadow:0 0 7px #fff;animation:holidaySnowFall linear infinite}
+@keyframes holidaySnowFall{to{transform:translate3d(35px,110vh,0);opacity:.15}}
+@keyframes holidayGiftDrop{0%,100%{transform:translateY(-5px) rotate(-9deg)}50%{transform:translateY(22px) rotate(18deg)}}
+@media(max-width:700px){#holiday-perimeter{inset:14px 5px 14px}#holiday-perimeter .holiday-orbit-runner{width:170px;height:84px}#holiday-perimeter .holiday-orbit-runner .holiday-sleigh{width:125px;height:76px}#holiday-perimeter .holiday-orbit-runner .holiday-rascal{width:43px;height:58px}}
+@media(prefers-reduced-motion:reduce){#holiday-perimeter .holiday-orbit-runner{animation-duration:40s}#holiday-perimeter .holiday-snow{animation-duration:30s}}
+</style>
+<script>
+/* Turn the holiday character art into a true viewport-edge chase when the guide is open. */
+(function(){
+ const root=document.getElementById('shore-holiday-guide');
+ if(!root||document.getElementById('holiday-perimeter'))return;
+ const original=root.querySelector('.holiday-runner');
+ if(!original)return;
+ const overlay=document.createElement('div');
+ overlay.id='holiday-perimeter';overlay.setAttribute('aria-hidden','true');
+ const runner=document.createElement('div');runner.className='holiday-orbit-runner';
+ runner.innerHTML=original.innerHTML;overlay.appendChild(runner);
+ ['g1','g2'].forEach(cls=>{const gift=document.createElement('span');gift.className='holiday-orbit-gift '+cls;gift.textContent='🎁';overlay.appendChild(gift);});
+ for(let i=0;i<34;i++){const flake=document.createElement('i');flake.className='holiday-snow';flake.style.left=(Math.random()*100)+'%';flake.style.animationDuration=(7+Math.random()*9)+'s';flake.style.animationDelay=(-Math.random()*15)+'s';flake.style.opacity=(.35+Math.random()*.6).toFixed(2);overlay.appendChild(flake);}
+ document.body.appendChild(overlay);
+ function sync(){const active=location.hash==='#holiday'||location.hash==='#shore-holiday-guide';document.body.classList.toggle('holiday-route-active',active);}
+ window.addEventListener('hashchange',sync);sync();
+})();
+</script>
 <div class="footer">© 2026 BlackSheep Patriots News ★ BigRooster Media<br>Independently owned and operated by Zachary J. Blum. Truth over comfort. WE UP.</div></div>
 <script>
 /* LIVE TREASURY API — FISCALDATA, NO API KEY */
