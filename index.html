@@ -515,7 +515,7 @@ body.holiday-route-active #holiday-perimeter{display:block}
 #holiday-perimeter .holiday-night-sky{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,15,29,.10),rgba(3,20,28,.02) 55%,rgba(3,15,22,.18))}
 #holiday-perimeter .holiday-snowflake{position:absolute;top:-20px;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff;opacity:.85;animation:holidaySnowFall linear infinite}
 @keyframes holidaySnowFall{to{transform:translate3d(32px,110vh,0);opacity:.1}}
-#holiday-perimeter .holiday-flight{position:absolute;left:0;top:7vh;width:min(440px,76vw);height:auto;filter:drop-shadow(0 7px 9px rgba(0,0,0,.65));animation:holidayFlightStory 29s linear infinite}
+#holiday-perimeter .holiday-flight{position:absolute;left:0;top:7vh;width:26px!important;height:auto;max-width:26px!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.55));animation:holidayFlightStory 29s linear infinite}
 @keyframes holidayFlightStory{0%{transform:translate(-480px,0) rotate(-3deg) scale(.82)}12%{transform:translate(12vw,0) rotate(2deg) scale(.92)}25%{transform:translate(65vw,4vh) rotate(5deg) scale(.92)}33%{transform:translate(73vw,19vh) rotate(0) scale(.96)}47%{transform:translate(62vw,49vh) rotate(-5deg) scale(.92)}60%{transform:translate(20vw,62vh) rotate(-2deg) scale(.88)}69%{transform:translate(-3vw,39vh) rotate(4deg) scale(.9)}75%{transform:translate(28vw,58vh) rotate(18deg) scale(.88)}79%{transform:translate(55vw,66vh) rotate(58deg) scale(.65)}84%,96%{transform:translate(60vw,72vh) rotate(95deg) scale(.35);opacity:0}100%{transform:translate(-480px,0) rotate(-3deg) scale(.82);opacity:1}}
 #holiday-perimeter .holiday-santa{animation:holidaySantaExit 29s linear infinite}
 @keyframes holidaySantaExit{0%,27%{opacity:1}32%,100%{opacity:0;transform:translate(-20px,-30px)}}
@@ -535,7 +535,7 @@ body.holiday-route-active #holiday-perimeter{display:block}
 #shore-holiday-guide .holiday-music-player button{border:1px solid #e4c77b;border-radius:24px;padding:11px 18px;background:#a12e38;color:#fff5dc;font-weight:800;cursor:pointer}
 #shore-holiday-guide .holiday-music-status{font:12px/1.5 Arial,sans-serif;color:#f7e7bc}
 #shore-holiday-guide .holiday-audio-credit{font:11px/1.5 Arial,sans-serif;color:#c8d8ca;text-align:center}
-@media(max-width:700px){#holiday-perimeter .holiday-flight{top:12vh;width:82vw}#holiday-perimeter .holiday-village{width:52vw;right:0}#holiday-perimeter .holiday-edge-label{font-size:8px;letter-spacing:1.5px}}
+@media(max-width:700px){#holiday-perimeter .holiday-flight{top:12vh;width:26px!important;max-width:26px!important}#holiday-perimeter .holiday-village{width:52vw;right:0}#holiday-perimeter .holiday-edge-label{font-size:8px;letter-spacing:1.5px}}
 </style>
 <script>
 (function(){
@@ -1018,6 +1018,6 @@ setInterval(loadDailyEarthHealth,60*60*1000);
  navigate();
 })();
 </script>
-<script defer src="assets/christmas-chase.js?v=4"></script>
+<script defer src="assets/christmas-chase.js?v=5"></script>
 </body>
 </html>
