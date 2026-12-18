@@ -153,6 +153,45 @@ body{line-height:1.45}.container{padding-top:18px}.header{padding-top:16px}.sect
 .christmas-video-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:radial-gradient(circle at center,rgba(0,80,35,.5),rgba(0,0,0,.88));aspect-ratio:16/9}
 .christmas-video-placeholder h3{font-size:clamp(22px,4vw,38px);color:#ffe7a0}
 .christmas-video-placeholder p{max-width:700px;margin:12px auto;line-height:1.6}
+
+/* COMMAND CENTER / ROUTED NEWSROOM PRESENTATION */
+.command-nav{position:sticky!important;top:18px!important;z-index:10000!important;display:flex!important;justify-content:center!important;gap:8px!important;flex-wrap:wrap!important;margin:12px auto 18px!important;padding:10px!important;background:rgba(3,8,18,.94)!important;border:1px solid rgba(255,255,255,.35)!important;backdrop-filter:blur(14px)!important}
+.command-nav a{font-size:11px!important;padding:9px 12px!important}
+.command-nav a.active-tab{background:linear-gradient(90deg,#9b0000,#f4f4f4,#0057b8)!important;color:#050505!important}
+.command-center-home{display:block!important;margin:16px auto 26px!important;padding:clamp(16px,3vw,30px)!important;border:1px solid rgba(255,255,255,.38)!important;border-radius:24px!important;background:linear-gradient(145deg,rgba(4,9,20,.96),rgba(9,14,28,.91) 55%,rgba(25,4,8,.9))!important;box-shadow:0 0 35px rgba(0,70,180,.2),inset 0 0 35px rgba(255,255,255,.025)!important}
+.command-welcome{text-align:left!important;padding:clamp(18px,4vw,42px)!important;border:1px solid rgba(255,255,255,.28)!important;border-radius:20px!important;background:radial-gradient(ellipse at 80% 20%,rgba(0,76,160,.24),transparent 42%),linear-gradient(110deg,rgba(80,0,0,.55),rgba(0,0,0,.76) 52%,rgba(0,35,85,.6))!important}
+.command-kicker,.command-section-heading>div>span{font-size:11px!important;letter-spacing:2.5px!important;font-weight:900!important;color:#f0c86b!important}
+.command-welcome h1{font-size:clamp(32px,5.5vw,68px)!important;line-height:.98!important;letter-spacing:1.5px!important;margin:14px 0!important;color:#fff!important;text-shadow:0 4px 20px #000!important}
+.command-welcome h1 span{color:#f0c86b!important;-webkit-text-fill-color:#f0c86b!important}
+.command-welcome p{max-width:760px!important;color:#dbe5f5!important;font-size:clamp(15px,1.7vw,19px)!important;line-height:1.65!important}
+.command-live-line{font-size:10px!important;letter-spacing:1.5px!important;font-weight:900!important;color:#b8d5ff!important;margin-top:22px!important}
+.command-live-dot{display:inline-block!important;width:9px!important;height:9px!important;border-radius:50%!important;background:#24e49a!important;box-shadow:0 0 12px #24e49a!important;margin-right:8px!important}
+.command-quickbar{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important;margin:14px 0 30px!important}
+.command-quickbar a{padding:13px!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:12px!important;background:rgba(255,255,255,.045)!important}
+.command-quickbar strong,.command-quickbar small{display:block!important}.command-quickbar strong{font-size:11px!important;letter-spacing:1px!important;color:#fff!important}.command-quickbar small{font-size:11px!important;color:#aebbd0!important;margin-top:4px!important}
+.command-section-heading{display:flex!important;align-items:end!important;justify-content:space-between!important;gap:18px!important;margin:22px 0 15px!important}
+.command-section-heading h2{font-size:clamp(25px,3vw,38px)!important;margin:5px 0!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.command-section-heading p{color:#aebbd0!important;font-size:13px!important}
+.command-module-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.command-module{position:relative!important;display:flex!important;flex-direction:column!important;min-height:205px!important;padding:20px!important;border-radius:17px!important;border:1px solid rgba(255,255,255,.23)!important;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(0,0,0,.38))!important;overflow:hidden!important;transition:transform .2s,border-color .2s,box-shadow .2s!important}
+.command-module:before{content:""!important;position:absolute!important;left:0!important;top:0!important;bottom:0!important;width:4px!important;background:var(--module-accent,#b9c9e5)!important}
+.command-module:hover{transform:translateY(-4px)!important;border-color:var(--module-accent,#fff)!important;box-shadow:0 12px 30px rgba(0,0,0,.38),0 0 18px color-mix(in srgb,var(--module-accent,#fff) 22%,transparent)!important}
+.command-module>span{font-size:10px!important;letter-spacing:1.8px!important;color:#aebbd0!important;font-weight:900!important}
+.command-module>strong{font-size:clamp(18px,2vw,24px)!important;line-height:1.12!important;margin:18px 0 9px!important;color:#fff!important}
+.command-module>small{font-size:13px!important;line-height:1.55!important;color:#c5cfdd!important;flex:1!important}
+.command-module>b{font-size:10px!important;letter-spacing:1.2px!important;color:var(--module-accent,#f0c86b)!important;margin-top:17px!important}
+.module-breaking{--module-accent:#ff5a62}.module-earth{--module-accent:#63d6a1}.module-local{--module-accent:#66c9ff}.module-economy{--module-accent:#e6bd65}.module-politics{--module-accent:#b6a2ff}.module-sports{--module-accent:#ff995c}.module-media{--module-accent:#e2e8f0}.module-book{--module-accent:#e7c46c}.module-video{--module-accent:#8ee4d1}.module-newsletter{--module-accent:#84b7ff}.module-christmas{--module-accent:#ff7777}.module-about{--module-accent:#c2d0e6}
+.command-bottomline{display:flex!important;justify-content:space-between!important;gap:10px!important;flex-wrap:wrap!important;margin-top:24px!important;padding-top:14px!important;border-top:1px solid rgba(255,255,255,.18)!important;color:#8e9bb0!important;font-size:9px!important;letter-spacing:1.5px!important;font-weight:900!important}
+.site-route-panel{display:none!important}
+.site-route-panel.route-visible{display:block!important;animation:pageReveal .28s ease-out!important}
+.container>.header{display:block!important}
+.container>.footer{display:block!important}
+body.site-page-open #command-center-home{display:none!important}
+body:not(.site-page-open) .site-route-panel{display:none!important}
+.site-page-open .command-nav{margin-bottom:14px!important}
+.route-back-home{display:inline-flex!important;align-items:center!important;gap:8px!important;margin:0 0 16px!important;padding:9px 14px!important;border:1px solid rgba(255,215,0,.7)!important;border-radius:999px!important;color:#f5d477!important;background:rgba(0,0,0,.38)!important;font-size:11px!important;font-weight:900!important;letter-spacing:1px!important}
+@media(max-width:900px){.command-module-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.command-quickbar{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:560px){.command-module-grid{grid-template-columns:1fr!important}.command-section-heading{display:block!important}.command-section-heading p{margin-top:4px!important}.command-module{min-height:160px!important}.command-nav{top:12px!important}.command-nav a{font-size:10px!important;padding:8px!important}}
 </style>
 </head>
 <body class="breaking-live america-250-mode">
@@ -160,7 +199,27 @@ body{line-height:1.45}.container{padding-top:18px}.header{padding-top:16px}.sect
 <div class="patriot-frame-right"></div>
 <div class="patriot-frame-bottom"></div>
 <div class="container">
-<div class="header" id="top"><div class="title">BLACKSHEEP PATRIOTS NEWS ★ BLACK SHEEP PATRIOT MEDIA</div><p class="editor-note" style="max-width:850px;margin:10px auto"><strong>Independently owned and operated.</strong> Local-first coverage from Ocean City, Atlantic City, and South Jersey with sourced national updates, coastal weather, faith, culture, and community reporting.</p><p class="tagline">TRUTH OVER COMFORT • WE UP • INDEPENDENT VOICE</p><div class="nav"><a href="#top">Home</a><a href="#christmas-countdown">Christmas</a><a href="#black-sheep-patriot-media">Media</a><a href="#newsletter">Newsletter</a><a href="#america250">America 250</a><a href="#daily-brief">Daily Brief</a><a href="#support">Support</a><a href="#advertise">Sponsor</a><a href="media-kit.html">Media Kit</a><a href="#weather">Weather</a><a href="#earth-health">Earth’s Health</a><a href="#geohazard-watch">Quake / Volcano / Storm</a><a href="#ocean">Ocean Stats</a><a href="#crime">Crime Tracker</a><a href="#food">Food Supply</a><a href="#hantavirus-tracker">Hantavirus Tracker</a><a href="#treasury">Treasury</a><a href="#economy">Economy</a><a href="#jobs">Jobs</a><a href="#housing">Housing</a><a href="#trade">Trade</a><a href="#markets">Markets</a><a href="#defense">Military & Defense</a><a href="#whitehouse">White House</a><a href="#local">Ocean City</a><a href="#sports">Sports</a><a href="#conspiracy">Analysis</a><a href="#breaking">Breaking</a><a href="#faith">Faith</a><a href="#biography">Biography</a><a href="#shop">Shop</a><a href="#today">Desk</a><a href="#articles">Articles</a><a href="#entertainment">Entertainment</a><a href="#videos">Videos</a><a href="#tips">Tips</a><a href="#mission">Mission</a><a href="#about">About</a><a href="#standards">Standards</a><a href="#legal">Legal</a><a href="#advertise">Advertise</a></div></div>
+<div class="header" id="top"><div class="title">BLACKSHEEP PATRIOTS NEWS ★ BLACK SHEEP PATRIOT MEDIA</div><p class="editor-note" style="max-width:850px;margin:10px auto"><strong>Independently owned and operated.</strong> Local-first coverage from Ocean City, Atlantic City, and South Jersey with sourced national updates, coastal weather, faith, culture, and community reporting.</p><p class="tagline">TRUTH OVER COMFORT • WE UP • INDEPENDENT VOICE</p><div class="nav command-nav"><a href="#home">Command Center</a><a href="#news">News Desk</a><a href="#earth">Earth Health</a><a href="#local">Local &amp; Weather</a><a href="#economy">Economy</a><a href="#politics">Politics &amp; Defense</a><a href="#sports">Sports</a><a href="#media">Media</a><a href="#book">Book</a><a href="#newsletter">Newsletter</a></div></div>
+<section id="command-center-home" class="command-center-home">
+ <div class="command-welcome"><div class="command-kicker">INDEPENDENT NEWS • LOCAL ROOTS • NATIONAL REACH</div><h1>BLACK SHEEP PATRIOT<br><span>MEDIA COMMAND CENTER</span></h1><p>Your front desk for breaking headlines, Ocean City and South Jersey coverage, Earth-system monitoring, independent media, and original publishing.</p><div class="command-live-line"><span class="command-live-dot"></span> NEWSROOM ACCESS • SOURCE-FIRST COVERAGE • TRUTH OVER COMFORT</div></div>
+ <div class="command-quickbar"><a href="#news"><strong>NEWS DESK</strong><small>Headlines &amp; reporting</small></a><a href="#earth"><strong>EARTH HEALTH</strong><small>Live indicators &amp; sources</small></a><a href="#local"><strong>LOCAL WATCH</strong><small>Ocean City &amp; coast</small></a><a href="#newsletter"><strong>WEEKLY BRIEF</strong><small>Join the mailing list</small></a></div>
+ <div class="command-section-heading"><div><span>NETWORK DIRECTORY</span><h2>Choose Your Desk</h2></div><p>Select a destination to open its dedicated workspace.</p></div>
+ <div class="command-module-grid">
+  <a class="command-module module-breaking" href="#news"><span>01 / NEWSROOM</span><strong>News Desk</strong><small>Daily headlines, breaking developments, editorial briefs, and source links.</small><b>OPEN NEWS DESK ↗</b></a>
+  <a class="command-module module-earth" href="#earth"><span>02 / PLANET WATCH</span><strong>Earth’s Health Command Center</strong><small>Climate indicators, earthquakes, air quality, oceans, space weather, and primary data sources.</small><b>OPEN EARTH COMMAND ↗</b></a>
+  <a class="command-module module-local" href="#local"><span>03 / SOUTH JERSEY</span><strong>Ocean City &amp; Local Watch</strong><small>Coastal conditions, community coverage, local developments, and weather.</small><b>OPEN LOCAL DESK ↗</b></a>
+  <a class="command-module module-economy" href="#economy"><span>04 / MONEY &amp; MARKETS</span><strong>Economy &amp; Markets</strong><small>Treasury, jobs, housing, trade, markets, and household pressure.</small><b>OPEN ECONOMY DESK ↗</b></a>
+  <a class="command-module module-politics" href="#politics"><span>05 / PUBLIC AFFAIRS</span><strong>Politics &amp; Defense</strong><small>White House, military, policy, faith, and accountability coverage.</small><b>OPEN PUBLIC AFFAIRS ↗</b></a>
+  <a class="command-module module-sports" href="#sports"><span>06 / SPORTS</span><strong>Sports Desk</strong><small>Sports coverage, updates, and analysis.</small><b>OPEN SPORTS DESK ↗</b></a>
+  <a class="command-module module-media" href="#media"><span>07 / THE NETWORK</span><strong>Black Sheep Patriot Media</strong><small>Our mission, media projects, advertising, partnerships, and newsroom information.</small><b>EXPLORE THE NETWORK ↗</b></a>
+  <a class="command-module module-book" href="#book"><span>08 / PUBLISHING</span><strong>32 DOLLARS: THE ROOSTER CODE</strong><small>Discover Zachary J. Blum’s novel and find the IngramSpark-published editions.</small><b>VISIT THE BOOK ROOM ↗</b></a>
+  <a class="command-module module-video" href="#video"><span>09 / VIDEO STUDIO</span><strong>Ocean City Christmas 2026</strong><small>Original Asbury Avenue Christmas feature and video projects.</small><b>OPEN VIDEO STUDIO ↗</b></a>
+  <a class="command-module module-newsletter" href="#newsletter"><span>10 / READER ACCESS</span><strong>The Black Sheep Patriot Weekly</strong><small>Weekly headlines, local coverage, Earth updates, and media announcements.</small><b>NEWSLETTER CENTER ↗</b></a>
+  <a class="command-module module-christmas" href="#christmas"><span>11 / HOLIDAY SPECIAL</span><strong>Christmas Countdown</strong><small>Track the countdown to December 25, 2026.</small><b>OPEN COUNTDOWN ↗</b></a>
+  <a class="command-module module-about" href="#about"><span>12 / ABOUT THE OPERATION</span><strong>Mission, Standards &amp; Contact</strong><small>Who we are, how we work, editorial standards, and ways to get involved.</small><b>VIEW NETWORK INFORMATION ↗</b></a>
+ </div>
+ <div class="command-bottomline"><span>BLACK SHEEP PATRIOT MEDIA</span><span>INDEPENDENTLY OWNED &amp; OPERATED</span><span>TRUTH OVER COMFORT</span></div>
+</section>
 <section class="countdown-box christmas-countdown" id="christmas-countdown" aria-label="Christmas 2026 countdown"><div class="countdown-title">🎄 The Christmas Countdown</div><p>Ocean City Christmas 2026 • Counting down to December 25</p><div class="countdown-grid"><div class="countdown-unit"><span class="countdown-number" id="christmasDays">--</span><span>Days</span></div><div class="countdown-unit"><span class="countdown-number" id="christmasHours">--</span><span>Hours</span></div><div class="countdown-unit"><span class="countdown-number" id="christmasMinutes">--</span><span>Minutes</span></div><div class="countdown-unit"><span class="countdown-number" id="christmasSeconds">--</span><span>Seconds</span></div></div><p id="christmasCountdownMessage">The season is on its way.</p></section>
 <section class="book-spotlight" id="featured-book" aria-label="Featured book"><div><div class="book-kicker">Featured author • BigRooster Media</div><h2>32 DOLLARS: THE ROOSTER CODE</h2><p class="book-byline">A novel by Zachary J. Blum</p><p>One ordinary decision. Thirty-two dollars. A mystery that leads somewhere nobody expected. Follow the first book in the planned Rooster Code series.</p><div class="book-links"><a class="book-amazon" href="https://www.amazon.com/s?k=9798168321730" target="_blank" rel="noopener noreferrer">Find it on Amazon</a><a class="book-bn" href="https://www.barnesandnoble.com/s/9798168321730" target="_blank" rel="noopener noreferrer">Find it at Barnes &amp; Noble</a></div></div><aside class="book-aside"><strong>32 Dollars</strong><p><b>The Rooster Code</b><br>Book One • Science-fiction thriller</p><p>Paperback ISBN: 9798168321730</p><small>Retailer search links use the paperback ISBN to help readers find the correct edition.</small><p class="publisher-credit">Originally published through <a href="https://www.ingramspark.com/" target="_blank" rel="noopener noreferrer">IngramSpark</a>.</p></aside></section>
 <section class="daily-news-cycle" id="daily-news-cycle"><h2>Daily News Cycle <span class="live-tag">AUTOMATED</span></h2><p class="byline">A daily headline scan across national, world, South Jersey, Earth/environment, and public-health coverage. Headlines link to their original publishers; they are not rewritten as verified reporting by this site.</p><p class="daily-news-status" id="dailyNewsStatus">Waiting for the first scheduled news refresh.</p><div class="daily-news-grid" id="dailyNewsGrid"><div class="daily-news-category"><h3>Daily news feed</h3><p>Latest headlines will appear after the first successful scheduled refresh.</p></div></div></section>
@@ -690,5 +749,56 @@ setInterval(loadDailyEarthHealth,60*60*1000);
  tick();setInterval(tick,1000);
 })();
 </script>
-</body>
+
+<script>
+/* Hash-based command-center page navigation. Existing content stays intact; one desk is shown at a time. */
+(function(){
+ const container=document.querySelector(".container");if(!container)return;
+ const header=container.querySelector(":scope > .header");
+ const home=document.getElementById("command-center-home");
+ const footer=container.querySelector(":scope > .footer");
+ const panels=Array.from(container.children).filter(el=>el!==header&&el!==home&&el!==footer);
+ panels.forEach(el=>el.classList.add("site-route-panel"));
+ const routes={
+  home:[],
+  news:["daily-news-cycle","america250","daily-brief","breaking","current-update","articles","article-orsini-exposed","article-beit-shemesh","article-coastal","article-ac-week","article-founder","article-faith","article-defense","article-economy","article-food","article-crime","article-entertainment","article-merch"],
+  earth:["earth-health","geohazard-watch","ocean","hantavirus-tracker"],
+  local:["local","weather","quality-of-life","america250"],
+  economy:["treasury","economy","jobs","housing","markets","trade"],
+  politics:["whitehouse","defense","conspiracy","faith"],
+  sports:["sports"],
+  media:["black-sheep-patriot-media","mission","about","standards","advertise","support","tips","legal","broadcast-desk"],
+  book:["featured-book"],
+  video:["ocean-city-christmas-video","videos","entertainment"],
+  newsletter:["newsletter"],
+  christmas:["christmas-countdown"],
+  about:["bio-preview","biography","about","standards","mission"]
+ };
+ const aliases={};
+ Object.entries(routes).forEach(([route,ids])=>ids.forEach(id=>aliases[id]=route));
+ const titles={home:"Command Center",news:"News Desk",earth:"Earth’s Health Command Center",local:"Ocean City & Local Watch",economy:"Economy & Markets",politics:"Politics & Defense",sports:"Sports Desk",media:"Black Sheep Patriot Media",book:"The Book Room",video:"Video Studio",newsletter:"The Weekly Newsletter",christmas:"Christmas Countdown",about:"About the Network"};
+ function navigate(){
+  let raw=location.hash.replace(/^#/,"")||"home";
+  let route=routes[raw]?raw:(aliases[raw]||"home");
+  document.body.classList.toggle("site-page-open",route!=="home");
+  if(home)home.style.display=route==="home"?"block":"none";
+  panels.forEach(el=>{el.classList.remove("route-visible");});
+  (routes[route]||[]).forEach(id=>{const el=document.getElementById(id);if(el&&el.classList.contains("site-route-panel"))el.classList.add("route-visible");});
+  document.querySelectorAll(".command-nav a").forEach(a=>a.classList.toggle("active-tab",a.getAttribute("href")==="#"+route));
+  document.title=(titles[route]||"Black Sheep Patriot Media")+" | BlackSheep Patriots News";
+  const first=(routes[route]||[]).map(id=>document.getElementById(id)).find(Boolean);
+  if(route!=="home"&&first&&!first.querySelector(".route-back-home")){
+   const back=document.createElement("a");back.href="#home";back.className="route-back-home";back.textContent="← COMMAND CENTER HOME";first.insertBefore(back,first.firstChild);
+  }
+  window.scrollTo({top:0,behavior:"instant"});
+ }
+ document.addEventListener("click",e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a)return;
+  const target=a.getAttribute("href").slice(1);if(!target)return;
+  if(routes[target]||aliases[target]){const route=routes[target]?target:aliases[target];if(location.hash!=="#"+route){e.preventDefault();location.hash=route;}else{e.preventDefault();navigate();}}
+ });
+ window.addEventListener("hashchange",navigate);
+ navigate();
+})();
+</script></body>
 </html>
