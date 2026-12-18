@@ -21,28 +21,26 @@
       #bspm-holiday-chase.is-playing { opacity:1; }
       #bspm-holiday-chase video {
         position:fixed; left:0; top:0;
-        width:clamp(128px,14vw,190px); height:auto; aspect-ratio:16/9;
-        max-height:20vh; object-fit:contain; display:block;
+        width:48px; height:48px; max-width:48px; max-height:48px;
+        object-fit:contain; display:block;
         border:0; border-radius:0; outline:0; box-shadow:none;
         background:transparent; mix-blend-mode:screen;
-        animation:bspmHolidayChaseRun 24s linear infinite;
-        filter:drop-shadow(0 4px 8px rgba(0,0,0,.3));
+        animation:bspmHolidayChaseRun 22s linear infinite;
+        filter:drop-shadow(0 2px 3px rgba(0,0,0,.32));
         will-change:transform;
       }
       @keyframes bspmHolidayChaseRun {
-        0% { transform:translate3d(-115%, 12vh, 0) rotate(-5deg); }
-        23% { transform:translate3d(calc(100vw + 15%), 12vh, 0) rotate(4deg); }
-        27% { transform:translate3d(calc(100vw + 15%), 12vh, 0) rotate(4deg); }
-        50% { transform:translate3d(calc(100vw + 15%), 76vh, 0) rotate(-5deg); }
-        73% { transform:translate3d(-115%, 76vh, 0) rotate(4deg); }
-        77% { transform:translate3d(-115%, 76vh, 0) rotate(4deg); }
-        100% { transform:translate3d(-115%, 12vh, 0) rotate(-5deg); }
-      }
-      @media(max-width:700px) {
-        #bspm-holiday-chase video {
-          width:clamp(112px,29vw,150px); max-height:16vh;
-          animation-duration:20s;
-        }
+        0%   { transform:translate3d(-60px, 10vh, 0) rotate(-8deg); }
+        17%  { transform:translate3d(calc(100vw + 12px), 10vh, 0) rotate(5deg); }
+        20%  { transform:translate3d(calc(100vw - 48px), 10vh, 0) rotate(80deg); }
+        37%  { transform:translate3d(calc(100vw - 48px), 78vh, 0) rotate(92deg); }
+        40%  { transform:translate3d(calc(100vw - 48px), 78vh, 0) rotate(175deg); }
+        57%  { transform:translate3d(-60px, 78vh, 0) rotate(185deg); }
+        60%  { transform:translate3d(-60px, 78vh, 0) rotate(265deg); }
+        77%  { transform:translate3d(-60px, 10vh, 0) rotate(275deg); }
+        82%  { transform:translate3d(18vw, 42vh, 0) rotate(350deg) scale(1.08); }
+        91%  { transform:translate3d(78vw, 54vh, 0) rotate(370deg) scale(.94); }
+        100% { transform:translate3d(-60px, 10vh, 0) rotate(352deg); }
       }
       @media(prefers-reduced-motion:reduce) {
         #bspm-holiday-chase, #bspm-holiday-snow { display:none!important; }
