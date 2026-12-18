@@ -480,7 +480,7 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
   <div class="holiday-track"><strong>Male & female duet · Snowbound on the Six-Forty</strong><small>Solmira · Peaceful folk Christmas duet · 2:49</small><a href="https://rftracks.com/tracks/33097" target="_blank" rel="noopener">Open song & listen ↗</a></div>
  </div>
  <div class="holiday-music-player"><button type="button" id="holidayMusicToggle">▶ Start Christmas Music</button><span class="holiday-music-status" id="holidayMusicStatus">Press Start to hear the vocal Christmas playlist. It pauses for video playback.</span><audio id="holidayAudio" preload="none"></audio></div>
-<p class="holiday-audio-credit">Recordings: Catharine Eastman, “Silent Night” (CC0); Rhos Orpheus Male Voice Choir, “God Rest You, Merry Gentlemen” (CC BY-SA 3.0); U.S. Army Band chorus, “Here We Come A-wassailing” (U.S. public domain). <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
+<p class="holiday-audio-credit">Recordings: Catharine Eastman, “Silent Night” (CC0); Rhos Orpheus Male Voice Choir, “God Rest You, Merry Gentlemen” (CC BY-SA 3.0; attribution: Sain (Recordiau) Cyf.); U.S. Army Band chorus, “Here We Come A-wassailing” (U.S. public domain). <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
 <p class="holiday-credit"><a href="https://rftracks.com/genres/christmas" target="_blank" rel="noopener">Browse free Christmas vocal tracks at RFTracks ↗</a></p>
  <div class="holiday-note">RFTracks offers these recordings free for projects with an active credit link. Track downloads require a free RFTracks account; public download endpoints require sign-in. This page links to the official players instead of pretending to host audio files it does not have. Browsers also prevent websites from guaranteeing audible autoplay before a visitor interacts.</div>
 </div>
@@ -493,9 +493,9 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
 (function(){
  const root=document.getElementById('shore-holiday-guide');if(!root||root.dataset.musicReady)return;root.dataset.musicReady='1';
  const audio=root.querySelector('#holidayAudio'),button=root.querySelector('#holidayMusicToggle'),status=root.querySelector('#holidayMusicStatus');if(!audio||!button||!status)return;
- const tracks=[{title:'Silent Night — female solo',file:'Silent_Night_Librivox_2009.ogg'},{title:'God Rest You, Merry Gentlemen — male voice choir',file:'God_Rest_You,_Merry_Gentlemen_-_Rhos_Orpheus_Male_Voice_Choir.ogg'},{title:'Here We Come A-wassailing — U.S. Army Band chorus',file:'U.S._Army_Band_-_Here_We_Come_A-wassailing.ogg'}];
+ const tracks=[{title:'Silent Night — female solo',url:'https://upload.wikimedia.org/wikipedia/commons/5/5a/Silent_Night_Librivox_2009.ogg'},{title:'God Rest You, Merry Gentlemen — male voice choir',url:'https://upload.wikimedia.org/wikipedia/commons/2/23/God_Rest_You%2C_Merry_Gentlemen_-_Rhos_Orpheus_Male_Voice_Choir.ogg'},{title:'Here We Come A-wassailing — U.S. Army Band chorus',url:'https://upload.wikimedia.org/wikipedia/commons/1/17/U.S._Army_Band_-_Here_We_Come_A-wassailing.ogg'}];
  let index=0,pausedForVideo=false;
- function source(t){return 'https://commons.wikimedia.org/wiki/Special:Redirect/file/'+encodeURIComponent(t.file);}
+ function source(t){return t.url;}
  async function play(){try{audio.src=source(tracks[index]);await audio.play();button.textContent='Ⅱ Pause Christmas Music';status.textContent='Now playing: '+tracks[index].title+' • Playlist continues automatically.';pausedForVideo=false;}catch(e){button.textContent='▶ Start Christmas Music';status.textContent='Press Start again if your browser blocked playback.';}}
  function pause(){if(!audio.paused){audio.pause();pausedForVideo=true;status.textContent='Music paused while video content is playing.';button.textContent='▶ Resume Christmas Music';}}
  button.addEventListener('click',()=>{if(!audio.paused){audio.pause();button.textContent='▶ Resume Christmas Music';status.textContent='Music paused.';}else play();});
@@ -503,7 +503,8 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
  audio.addEventListener('error',()=>{status.textContent='This track could not load. Try another source link below.';});
  document.addEventListener('play',e=>{if(e.target!==audio&&e.target instanceof HTMLMediaElement)pause();},true);
  document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&/youtube\\.com|youtu\\.be|vimeo\\.com|\\.mp4|\\.webm|\\.mov/i.test(a.href))pause();},true);
- document.addEventListener('click',e=>{if(e.target.closest('iframe,video,[data-video-modal],.video-modal'))pause();},true);
+ document.addEventListener('click',e=>{if(e.target.closest('iframe,video,[data-video-modal],.video-modal'))pause();else if(pausedForVideo&&!e.target.closest('#holidayMusicToggle')){pausedForVideo=false;play();}},true);
+ window.addEventListener('blur',pause);window.addEventListener('focus',()=>{if(pausedForVideo&&!document.hidden){pausedForVideo=false;play();}});
  document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else if(pausedForVideo){pausedForVideo=false;play();}});
 })();
 </script>
