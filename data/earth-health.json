@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-18T16:01:39.704Z",
+  "timezone": "UTC",
+  "location": {
+    "name": "Ocean City, New Jersey",
+    "latitude": 39.2776,
+    "longitude": -74.5746
+  },
+  "earth": {
+    "earthquakes_24h_m25_count": null,
+    "largest_earthquake_magnitude": null,
+    "largest_earthquake_place": null,
+    "local_nws_alert_count": null,
+    "noaa_space_weather_alert_count": null
+  },
+  "environmental_health": {
+    "us_aqi": null,
+    "european_aqi": null,
+    "pm2_5": null,
+    "pm10": null,
+    "ozone": null,
+    "nitrogen_dioxide": null,
+    "units": {}
+  },
+  "sources": {
+    "usgs_earthquakes": {
+      "status": "pending_first_refresh",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
+    },
+    "nws_local_alerts": {
+      "status": "pending_first_refresh",
+      "url": "https://api.weather.gov/alerts/active?point=39.2776,-74.5746"
+    },
+    "noaa_space_weather": {
+      "status": "pending_first_refresh",
+      "url": "https://services.swpc.noaa.gov/products/alerts.json"
+    },
+    "open_meteo_air_quality": {
+      "status": "pending_first_refresh",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=39.2776&longitude=-74.5746&current=us_aqi,european_aqi,pm2_5,pm10,ozone,nitrogen_dioxide&timezone=America%2FNew_York"
+    },
+    "who_health_updates": {
+      "status": "reference",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news"
+    },
+    "cdc_health_updates": {
+      "status": "reference",
+      "url": "https://www.cdc.gov/outbreaks/"
+    },
+    "epa_air_quality": {
+      "status": "reference",
+      "url": "https://www.airnow.gov/"
+    },
+    "nasa_climate": {
+      "status": "reference",
+      "url": "https://science.nasa.gov/climate-change/vital-signs/"
+    },
+    "noaa_climate": {
+      "status": "reference",
+      "url": "https://www.ncei.noaa.gov/"
+    }
+  },
+  "notes": [
+    "Daily automation is configured; live measurements will populate after the first successful workflow run.",
+    "Missing values are displayed as unavailable, never estimated."
+  ]
+}
