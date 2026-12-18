@@ -33,7 +33,7 @@
         0%   { transform:translate3d(-476px, 12vh, 0) rotate(-8deg); }
         9%   { transform:translate3d(22vw, 5vh, 0) rotate(12deg); }
         18%  { transform:translate3d(calc(100vw - var(--chase-size)), 20vh, 0) rotate(78deg); }
-        28%  { transform:translate3d(76vw, calc(100vh - 150px), 0) rotate(165deg); }
+        28%  { transform:translate3d(76vw, calc(100vh - var(--chase-size)), 0) rotate(165deg); }
         38%  { transform:translate3d(48vw, 64vh, 0) rotate(205deg); }
         48%  { transform:translate3d(5vw, calc(100vh - var(--chase-size)), 0) rotate(265deg); }
         58%  { transform:translate3d(-10px, 46vh, 0) rotate(350deg); }
@@ -41,7 +41,7 @@
         78%  { transform:translate3d(58vw, 42vh, 0) rotate(505deg); }
         88%  { transform:translate3d(calc(100vw - var(--chase-size)), 8vh, 0) rotate(590deg); }
         96%  { transform:translate3d(44vw, 8vh, 0) rotate(680deg); }
-        100% { transform:translate3d(-164px, 12vh, 0) rotate(712deg); }
+        100% { transform:translate3d(-476px, 12vh, 0) rotate(712deg); }
       }
       @media(max-width:700px) {
         #bspm-holiday-chase video {
