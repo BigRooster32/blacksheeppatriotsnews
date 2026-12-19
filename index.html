@@ -2430,30 +2430,54 @@ setInterval(loadDailyEarthHealth,60*60*1000);
 })();
 </script><!-- The legacy full-screen SVG chase overlay is intentionally disabled; it obscured the site content. -->
 <script>
-/* Generated Christmas clip: non-blocking fly-across feature. */
+/* Continuous viewport chase: bounce, collide, burst, and loop. */
 (function(){
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   if(document.getElementById('generated-christmas-chase'))return;
-  var wrap=document.createElement('div');wrap.id='generated-christmas-chase';wrap.setAttribute('aria-label','Christmas sleigh video');
-  var video=document.createElement('video');video.src='assets/video/THEGRINCHCHASESANTA.mp4';video.muted=true;video.playsInline=true;video.preload='metadata';video.setAttribute('aria-label','Generated Christmas scene');
+  var style=document.createElement('style');
+  style.textContent=
+    '#generated-christmas-chase{position:fixed;z-index:9997;left:0;top:0;width:min(390px,58vw);aspect-ratio:16/9;pointer-events:none;opacity:1;will-change:left,top,transform;filter:drop-shadow(0 9px 22px rgba(0,0,0,.65));}' +
+    '#generated-christmas-chase video{display:block;width:100%;height:100%;object-fit:contain;border:2px solid rgba(255,215,120,.9);border-radius:15px;background:#07110f;}' +
+    '#generated-christmas-chase button{position:absolute;right:5px;top:5px;pointer-events:auto;border:1px solid #f4d58a;border-radius:99px;background:rgba(0,0,0,.8);color:#fff;padding:4px 9px;font-weight:800;cursor:pointer;}' +
+    '#generated-christmas-chase .crash-burst{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.2);font:1000 clamp(34px,7vw,76px)/1 Arial,sans-serif;color:#ffe36b;text-shadow:0 0 12px #ff4b20,0 0 32px #ff8c00;white-space:nowrap;}' +
+    '#generated-christmas-chase.crashing .crash-burst{animation:roosterCrashBurst 1.35s ease-out forwards;}' +
+    '#generated-christmas-chase.crashing video{filter:brightness(1.8) saturate(1.8);}' +
+    '@keyframes roosterCrashBurst{0%{opacity:0;transform:scale(.15) rotate(-18deg)}22%{opacity:1;transform:scale(1.2) rotate(8deg)}65%{opacity:1;transform:scale(1) rotate(-5deg)}100%{opacity:0;transform:scale(1.7) rotate(12deg)}}' +
+    '@media(max-width:600px){#generated-christmas-chase{width:min(245px,57vw)}#generated-christmas-chase button{font-size:11px;padding:3px 7px}}';
+  document.head.appendChild(style);
+  var wrap=document.createElement('div');wrap.id='generated-christmas-chase';
+  wrap.setAttribute('aria-label','Santa and the Grinch chase, bouncing around the screen before a playful crash and restart');
+  var video=document.createElement('video');video.src='assets/video/THEGRINCHCHASESANTA.mp4';video.muted=true;video.playsInline=true;video.autoplay=true;video.loop=true;video.preload='auto';
+  video.setAttribute('aria-label','Santa and the Grinch Christmas chase');
+  var burst=document.createElement('div');burst.className='crash-burst';burst.textContent='CRASH!';
   var close=document.createElement('button');close.type='button';close.textContent='✕';close.setAttribute('aria-label','Close Christmas animation');
-  close.addEventListener('click',function(){wrap.remove();});
-  wrap.append(video,close);document.body.appendChild(wrap);
-  var timer=null,playing=false;
-  function launch(){
-    if(playing||!document.body.contains(wrap))return;
-    playing=true;video.currentTime=0;wrap.classList.remove('is-flying');void wrap.offsetWidth;
-    var duration=Math.max(7,Math.min(18,(video.duration||9)+3));
-    wrap.style.setProperty('--flight-duration',duration+'s');wrap.classList.add('is-flying');
-    var p=video.play();if(p&&p.catch)p.catch(function(){wrap.classList.remove('is-flying');playing=false;});
-    window.setTimeout(function(){video.pause();wrap.classList.remove('is-flying');playing=false;},duration*1000);
+  var stopped=false, raf=0, last=0, elapsed=0, crashing=false, crashStart=0, x=24,y=90;
+  var vx=3.4,vy=2.6,angle=0;
+  close.addEventListener('click',function(){stopped=true;cancelAnimationFrame(raf);video.pause();wrap.remove();style.remove();});
+  wrap.append(video,burst,close);document.body.appendChild(wrap);
+  function bounds(){return {w:Math.max(1,window.innerWidth-wrap.offsetWidth),h:Math.max(1,window.innerHeight-wrap.offsetHeight)};}
+  function paint(){wrap.style.left=x+'px';wrap.style.top=y+'px';wrap.style.transform='rotate('+angle+'deg)';}
+  function restart(){elapsed=0;crashing=false;wrap.classList.remove('crashing');video.currentTime=0;x=window.innerWidth*.08;y=window.innerHeight*.16;vx=3.4;vy=2.6;angle=0;paint();}
+  function frame(now){
+    if(stopped)return;
+    if(document.hidden){last=now;raf=requestAnimationFrame(frame);return;}
+    if(!last)last=now;
+    var dt=Math.min(2,(now-last)/16.667);last=now;
+    if(!crashing){
+      elapsed+=dt/60;
+      var b=bounds();x+=vx*dt;y+=vy*dt;
+      if(x<=0||x>=b.w){vx*=-1;x=Math.max(0,Math.min(b.w,x));}
+      if(y<=0||y>=b.h){vy*=-1;y=Math.max(0,Math.min(b.h,y));}
+      angle=Math.max(-13,Math.min(13,vx*2.2+vy*.7));
+      paint();
+      if(elapsed>=24){crashing=true;crashStart=now;wrap.classList.add('crashing');}
+    }else if(now-crashStart>=1350){restart();}
+    raf=requestAnimationFrame(frame);
   }
-  function startAfterInteraction(){launch();document.removeEventListener('pointerdown',startAfterInteraction);document.removeEventListener('keydown',startAfterInteraction);}
-  document.addEventListener('pointerdown',startAfterInteraction,{once:true});
-  document.addEventListener('keydown',startAfterInteraction,{once:true});
-  video.addEventListener('loadedmetadata',function(){if(document.visibilityState==='visible'&&document.hasFocus())launch();});
-  document.addEventListener('visibilitychange',function(){if(document.hidden)video.pause();});
-  timer=window.setInterval(function(){if(!document.hidden&&document.hasFocus())launch();},90000);
+  video.play().catch(function(){/* Browser autoplay policy: movement begins on first user interaction. */});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)video.pause();else if(!stopped)video.play().catch(function(){});});
+  window.addEventListener('resize',function(){var b=bounds();x=Math.min(x,b.w);y=Math.min(y,b.h);paint();});
+  restart();raf=requestAnimationFrame(frame);
 })();
 </script>
 </body>
