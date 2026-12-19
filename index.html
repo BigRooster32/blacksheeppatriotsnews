@@ -1665,10 +1665,8 @@ body h1, body h2, body h3, body .title, body .countdown-title {
   <div class="holiday-track"><strong>Male & female duet · Green Lights Over the Fjord</strong><small>Solmira · Dreamy Christmas duet · 3:19</small><a href="https://rftracks.com/tracks/37000" target="_blank" rel="noopener">Open song & listen ↗</a></div>
   <div class="holiday-track"><strong>Male & female duet · Snowbound on the Six-Forty</strong><small>Solmira · Peaceful folk Christmas duet · 2:49</small><a href="https://rftracks.com/tracks/33097" target="_blank" rel="noopener">Open song & listen ↗</a></div>
  </div>
- <div class="holiday-music-player"><button type="button" id="holidayMusicToggle">▶ Start Christmas Music</button><span class="holiday-music-status" id="holidayMusicStatus">Press Start to hear the vocal Christmas playlist. It pauses for video playback.</span><audio id="holidayAudio" preload="none"></audio></div>
-<p class="holiday-audio-credit">Recordings: Catharine Eastman, “Silent Night” (CC0); Rhos Orpheus Male Voice Choir, “God Rest You, Merry Gentlemen” (CC BY-SA 3.0; attribution: Sain (Recordiau) Cyf.); U.S. Army Band chorus, “Here We Come A-wassailing” (U.S. public domain). <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
-<p class="holiday-credit"><a href="https://rftracks.com/genres/christmas" target="_blank" rel="noopener">Browse free Christmas vocal tracks at RFTracks ↗</a></p>
- <div class="holiday-note">RFTracks offers these recordings free for projects with an active credit link. Track downloads require a free RFTracks account; public download endpoints require sign-in. This page links to the official players instead of pretending to host audio files it does not have. Browsers also prevent websites from guaranteeing audible autoplay before a visitor interacts.</div>
+ <div class="holiday-music-player"><button type="button" id="holidayMusicToggle">▶ Start Christmas Music</button><span class="holiday-music-status" id="holidayMusicStatus" role="status" aria-live="polite">Starting the seven-song Christmas playlist…</span><audio id="holidayAudio" preload="none"></audio></div>
+<p class="holiday-audio-credit">Seven locally hosted Christmas songs · Shuffle without immediate repeats · Automatic track advance · Music pauses during video playback.</p>
 </div>
 <div class="holiday-note"><strong>Ocean City Christmas video:</strong> <a href="#ocean-city-christmas-video">Visit the original Asbury Avenue Christmas feature on the main site ↗</a></div>
 </section>
@@ -1801,16 +1799,35 @@ body h1, body h2, body h3, body .title, body .countdown-title {
     }
   });
 
+  async function attemptAutoplay() {
+    if (started || switchingTrack) return;
+    const openingTrack = tracks[0];
+    audio.src = openingTrack.src;
+    audio.load();
+    try {
+      await audio.play();
+      started = true;
+      lastTrack = 0;
+      refillQueue();
+      button.textContent = 'Ⅱ Pause Christmas Music';
+      status.textContent = 'Now playing: ' + openingTrack.title + ' — ' + openingTrack.artist + '. Your seven-song playlist will shuffle and advance automatically.';
+    } catch (error) {
+      audio.pause();
+      button.textContent = '▶ Start Christmas Music';
+      status.textContent = 'Your browser may block sound until your first tap or click. Music will start automatically with that first interaction.';
+    }
+  }
+
   function firstInteraction(event) {
     if (started) return;
-    if (event.target.closest('a, button, input, select, textarea, video, audio, iframe')) return;
+    if (event.target.closest('input, textarea, select, [contenteditable="true"], video, audio, iframe')) return;
     document.removeEventListener('pointerdown', firstInteraction, true);
     document.removeEventListener('keydown', firstKeyInteraction, true);
     playNext();
   }
 
   function firstKeyInteraction(event) {
-    if (started || event.target.closest('a, button, input, select, textarea')) return;
+    if (started || event.target.closest('input, textarea, select, [contenteditable="true"], video, audio, iframe')) return;
     document.removeEventListener('pointerdown', firstInteraction, true);
     document.removeEventListener('keydown', firstKeyInteraction, true);
     playNext();
@@ -1818,6 +1835,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 
   document.addEventListener('pointerdown', firstInteraction, true);
   document.addEventListener('keydown', firstKeyInteraction, true);
+  attemptAutoplay();
 
   document.addEventListener('play', event => {
     if (event.target !== audio && event.target instanceof HTMLMediaElement) {
@@ -1851,7 +1869,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 <style>
 #holiday-perimeter{position:fixed;inset:0;z-index:9996;pointer-events:none;overflow:hidden;display:none}
  body.holiday-route-active #holiday-perimeter{display:block}
-.home-christmas-experience{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 22px;padding:18px 20px;border:1px solid rgba(244,211,140,.8);border-radius:18px;background:linear-gradient(110deg,rgba(8,43,30,.96),rgba(6,15,23,.96),rgba(74,17,26,.96));box-shadow:0 12px 32px rgba(0,0,0,.3),inset 0 0 22px rgba(255,255,255,.05)}.home-christmas-copy{display:flex;flex:1 1 260px;flex-direction:column;gap:5px}.home-christmas-copy span{font-size:10px;font-weight:900;letter-spacing:2px;color:#ffe5a2}.home-christmas-copy strong{font-size:clamp(18px,2.2vw,25px);color:#fff}.home-christmas-copy small{font-size:12px;color:#e8e6dc;line-height:1.5}.home-christmas-guide{flex:0 0 auto;border:1px solid #e6c77a;border-radius:999px;padding:10px 15px;color:#fff4d2!important;font-size:11px;font-weight:900;letter-spacing:.6px;background:#8e1e2b}.home-christmas-experience .holiday-music-player{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0;padding:0;border:0;background:transparent}.home-christmas-experience .holiday-music-player button{border:1px solid #f5d88b;border-radius:999px;padding:11px 16px;background:linear-gradient(90deg,#a32635,#6f1825);color:#fff5dc;font-weight:900;cursor:pointer}.home-christmas-experience .holiday-music-status{font:12px/1.45 Arial,sans-serif;color:#f7e7bc;max-width:260px}@media(max-width:700px){.home-christmas-experience{padding:14px}.home-christmas-guide{width:100%;text-align:center}.home-christmas-experience .holiday-music-status{max-width:none}}
+.home-christmas-experience{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 22px;padding:18px 20px;border:1px solid rgba(244,211,140,.8);border-radius:18px;background:linear-gradient(110deg,rgba(8,43,30,.96),rgba(6,15,23,.96),rgba(74,17,26,.96));box-shadow:0 12px 32px rgba(0,0,0,.3),inset 0 0 22px rgba(255,255,255,.05)}.home-christmas-copy{display:flex;flex:1 1 260px;flex-direction:column;gap:5px}.home-christmas-copy span{font-size:10px;font-weight:900;letter-spacing:2px;color:#ffe5a2}.home-christmas-copy strong{font-size:clamp(18px,2.2vw,25px);color:#fff}.home-christmas-copy small{font-size:12px;color:#e8e6dc;line-height:1.5}.home-christmas-guide{flex:0 0 auto;border:1px solid #e6c77a;border-radius:999px;padding:10px 15px;color:#fff4d2!important;font-size:11px;font-weight:900;letter-spacing:.6px;background:#8e1e2b}.home-christmas-experience #home-christmas-music{flex:1 1 320px;min-width:0}.home-christmas-experience .holiday-music-player{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0;padding:10px 12px;border:1px solid rgba(245,216,139,.55);border-radius:14px;background:rgba(2,18,15,.52);min-width:0}.home-christmas-experience .holiday-music-player button{min-height:44px;border:1px solid #f5d88b;border-radius:999px;padding:11px 18px;background:linear-gradient(110deg,#b42d3e,#701723);color:#fff5dc;font-weight:900;letter-spacing:.25px;cursor:pointer;box-shadow:0 5px 16px rgba(0,0,0,.25);transition:transform .18s ease,box-shadow .18s ease}.home-christmas-experience .holiday-music-player button:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.34)}.home-christmas-experience .holiday-music-player button:focus-visible{outline:3px solid #fff0b3;outline-offset:3px}.home-christmas-experience .holiday-music-status{font:12px/1.5 Arial,sans-serif;color:#fff0c8;flex:1 1 170px;min-width:0;max-width:290px}.home-christmas-experience .holiday-audio-credit{flex-basis:100%;font:10px/1.45 Arial,sans-serif;color:#dfd1ad;margin:0 2px}.home-christmas-guide{min-height:44px;display:inline-flex;align-items:center;justify-content:center}@media(max-width:700px){.home-christmas-experience{padding:14px}.home-christmas-guide{width:100%;text-align:center}.home-christmas-experience .holiday-music-status{max-width:none;flex-basis:100%}.home-christmas-experience .holiday-music-player{width:100%}.home-christmas-experience .holiday-music-player button{width:100%}}
 #shore-holiday-guide .holiday-music-player{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:16px auto;padding:14px;border:1px solid #c8aa5e;border-radius:14px;background:#071e19}
 #shore-holiday-guide .holiday-music-player button{border:1px solid #e4c77b;border-radius:24px;padding:11px 18px;background:#a12e38;color:#fff5dc;font-weight:800;cursor:pointer}
 #shore-holiday-guide .holiday-music-status{font:12px/1.5 Arial,sans-serif;color:#f7e7bc}
