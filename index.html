@@ -2616,7 +2616,7 @@ setInterval(loadDailyEarthHealth,60*60*1000);
   document.head.appendChild(style);
   var wrap=document.createElement('div');wrap.id='generated-christmas-chase';
   wrap.setAttribute('aria-label','Santa and the Grinch chase, bouncing around the screen before a playful crash and restart');
-  var video=document.createElement('video');video.src='assets/video/THEGRINCHCHASESANTA.mp4';video.muted=true;video.playsInline=true;video.autoplay=true;video.loop=true;video.preload='auto';
+  var video=document.createElement('video');video.src='assets/video/THEGRINCHCHASESANTA.mp4';video.muted=true;video.defaultMuted=true;video.setAttribute('muted','');video.playsInline=true;video.autoplay=true;video.loop=true;video.preload='auto';
   video.setAttribute('aria-label','Santa and the Grinch Christmas chase');
   var burst=document.createElement('div');burst.className='crash-burst';burst.textContent='CRASH!';
   var close=document.createElement('button');close.type='button';close.textContent='✕';close.setAttribute('aria-label','Close Christmas animation');
@@ -2643,8 +2643,11 @@ setInterval(loadDailyEarthHealth,60*60*1000);
     }else if(now-crashStart>=1350){restart();}
     raf=requestAnimationFrame(frame);
   }
-  video.play().catch(function(){/* Browser autoplay policy: movement begins on first user interaction. */});
-  document.addEventListener('visibilitychange',function(){if(document.hidden)video.pause();else if(!stopped)video.play().catch(function(){});});
+  function playChaseVideo(){if(stopped||document.hidden)return;var attempt=video.play();if(attempt&&attempt.catch)attempt.catch(function(){/* Retry after the visitor interacts with the page. */});}
+  video.addEventListener('canplay',playChaseVideo,{once:true});
+  ['pointerdown','touchstart','keydown'].forEach(function(eventName){window.addEventListener(eventName,playChaseVideo,{once:true,passive:true});});
+  playChaseVideo();
+  document.addEventListener('visibilitychange',function(){if(document.hidden)video.pause();else playChaseVideo();});
   window.addEventListener('resize',function(){var b=bounds();x=Math.min(x,b.w);y=Math.min(y,b.h);paint();});
   restart();raf=requestAnimationFrame(frame);
 })();
