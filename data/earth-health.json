@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:24:24Z",
+  "generated_at": "2026-12-20T01:02:08Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,16 +12,28 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-          "source": "Reuters",
-          "published": "Sat, 19 Dec 2026 15:58:27 GMT"
+          "title": "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States - U.S. Department of State (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPRzRVYmxoQmtXcGoxR2V0SFpVOGw4SmhXUF9EbUZHN09JVjZxazhhZ1pXdVBPUXRWaThLa3BXNjNUNXFQSXVfblFDTFRkNzkzanY0eGNWeVdXQW5kN2dkYXpsemNzSmZmVXIzTTl1UDFqVk03dXNpNFZyS0dlb2RhMzdBbGFwVkNHTGhpMFQ2b1V6QVdDdDEtMXlqb3ZFRktIaWEtd1JBdlBuYVBJQTF5T1VKbUw3ZFVaU01Oa3FEbzVyQVdKQi1ORWRpNFRXeHlRcExQeVlneDBqMWFPbXVzOUtfZTE2YnVjdjhuMEU1c28zS2NYZTBFOTJ2ZmhYaVo0QkVGVENfcUg2MEtyVWRXdThRQzVZY2Z0ejlJTGFWejFqX1NpVGphc2FQWXZaMExKX05zX1pNajRJQ2JfcTlmNHd0dw?oc=5",
+          "source": "U.S. Department of State (.gov)",
+          "published": "Sat, 19 Dec 2026 00:49:50 GMT"
         },
         {
-          "title": "U.S. blockade on Iran is straining the Navy, sources say - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
-          "source": "NBC News",
-          "published": "Sat, 19 Dec 2026 14:00:00 GMT"
+          "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXpyd0taeU9hVTJpcjJmOTFtZTlaNUk2UGlKWUthVHVGLVhRV200UVR6YzZjSEdEcWJjMVdMZGRJc1RJT3BqQURtc2h2RXlYeDZiWWlLeERYQ1BVSU5LamRzeW1HWHAyUFV2V09abnc1WUhhUkQ0SWVKenFpWHZ6TXB3ZzI0WHFtcTR0UmdzX3RNaG1iT1cxbHo1MGRDYWcxbUIybk5JZ3lRRlZXQTgxdTFSWnMzWEhISWFwS3I1ZWJtQmpjSE9TRVpxOA?oc=5",
+          "source": "PBS",
+          "published": "Sat, 19 Dec 2026 17:26:33 GMT"
+        },
+        {
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands - NPR",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaa1lCdGpIZDdhZGhWWHZ4djROZTdSeHFkb0tfQzlxQXRxb3Y5WGxJYnI3QVE3cUc1dU1iSm1ta01WeW9DM3VTbnQ4WDV4V28tZDhaS21FRVU1bWJvOGQ5ZEdZU09jVzJMSzQ3elBrV2pNVnNwd1dtT1dKaTVUQQ?oc=5",
+          "source": "NPR",
+          "published": "Sat, 19 Dec 2026 21:00:36 GMT"
+        },
+        {
+          "title": "The National News Desk Weekend Edition - WJLA",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWtIaHBta3RSdkpDcnZBdm56WjViV1FlVjdIb0g3T0k4a291UF9HMmZRUGJwak5nbFdMTkdwZEJfc1ZmeVRSVmpMWllGWEs4aVhOd3lSclZka3VtdWZDb2d2eVpDTDJjdmhRakhhbm9UU0djS3JyVVZRbjM1dThWRTJiLWFzaU1mM3NHbg?oc=5",
+          "source": "WJLA",
+          "published": "Sat, 19 Dec 2026 21:56:10 GMT"
         },
         {
           "title": "The National News Desk Weekend Edition - WATM",
@@ -30,34 +42,22 @@
           "published": "Sat, 19 Dec 2026 19:03:36 GMT"
         },
         {
-          "title": "The National News Desk Weekend Edition - WLUK",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWZkMzhyZ0E4ckVCU21xU2c1U3ZnaE5jY2pmVGR5SFpxelBydVhZZmNIM2d2TU5jV1p1elV3VlFzdUxjZUtaWktHUmxseF8zWGx3dVBKaUZweC1SOHZtREdlbUVTaEhmcHBaSXJQc3ZaclJkSi1vZVVtZndtRFRwd3U0dmh3a1pmUndIX1FFNVZQaXI3V3c?oc=5",
-          "source": "WLUK",
-          "published": "Sat, 19 Dec 2026 13:03:09 GMT"
+          "title": "The National News Desk Weekend Edition - 13WHAM-TV",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRm1CRGk0Z0J2RHVUaGpUaWhHWDhic0RVNVZtUFpCWXI4N080aUNWWXYtWmFkVXhRMmNiMHRqUmdYd3dBVzVsejFxRjctUi1iSGpvSUJyMGxZc2g5ZEJ1UEVIaG8wazd6eDVSb3p0R0dES19HUzlYQTB0WnZmMVBrbkVUYkExanNEUnNaaGJWVQ?oc=5",
+          "source": "13WHAM-TV",
+          "published": "Sat, 19 Dec 2026 19:31:37 GMT"
         },
         {
-          "title": "The National News Desk Weekend Edition - WCIV",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVZaT1Q4Vkk2aFNaRThRRFlXa0QyR3UxNzJlc19zcl9VdTNpOWZmVHBURUlJUXRucG95cDN1UTg5LUdQZzI4STh3YzZrTzJfU1lTSGtMMm95VWJ1R0hCbG5sZW9IdHdLakpCMDkxYzhWZ0Nhem1mNzFHcjFWU2R5WDZLUFZLLWFWcDJDLUxKS3Rsdw?oc=5",
-          "source": "WCIV",
-          "published": "Sat, 19 Dec 2026 17:32:57 GMT"
+          "title": "The National News Desk Weekend Edition - KBOI",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1czVWxIaXR5bk5BS3FEb3NHeFI4TEl6dEJkdFJweHJkSl9TQjJveWU5MnRWUGpMRFdoQk8xU2wzanI2T0Zzb0dMY1dnMkhvRFN5bDQwZ0ppQlM0c1JoMjJTbDJaRHRHbmV0MENyYVYyZEE0ODRtX3lfbHlhaHhoT244cUhHTTZyQU9xakhJVncyMVE?oc=5",
+          "source": "KBOI",
+          "published": "Sat, 19 Dec 2026 10:14:49 GMT"
         },
         {
-          "title": "The National News Desk Weekend Edition - KBTV Fox 4 Beaumont",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYjVQWGNyanZtRWdkUFRmWGMxNEI0WklReDFtaTNyV25QVkRVM21JU1FXMXU2eHZFTF9kTHJDUjNVdVN0N205dGFyTnRMSzlnX0JsUTViUHdtTzhtLVRVNk5uZG1waEt6NldPWE1wNElxbUdKWm5TV3dMZ2lIQ0YweExaaXFObi1GQ1ZjZnJiVkh0SVlOUHQw?oc=5",
-          "source": "KBTV Fox 4 Beaumont",
-          "published": "Sat, 19 Dec 2026 19:28:04 GMT"
-        },
-        {
-          "title": "Rubio says Somali refugees in US without permanent residence status can be deported - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGRtdU5OSi1fMDBzdG9wTm5KY0FfWHFuNncwbWFsYl9CanlZT0hCcDg5MTdjM1dOcWlXYndpR2lyVkJkUUdadHVsdElpSENySlVQSElYdDFGWnFrdWVDNVBsM3UtRmhFeTdoWlZtTUh2OXh3RmxKYlJQMVZzY0ZRTGFud1V0QXBoaDA2Z0VqNUJDZldCOTNWV3hTWTB3VkU?oc=5",
-          "source": "The Guardian",
-          "published": "Sat, 19 Dec 2026 16:16:00 GMT"
-        },
-        {
-          "title": "Six Blue Devils Invited to Final U.S. National Team Training Camp - GoDuke.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMklSeTRWdHRQdVJtYzdOazhzVnRhT2FyaUpfTTJKVjhuSFdPRjJLMlM0RlFFMGhnNG5naXh5d2NfRlpUNUF0eXAyMkkyWTFHNXhISnBSS3FOQUdseTdBWjFidFVheWo1X2VoMlBseHk3a1NCX192dlNmTVJIV29IZks3dEVQVFZJamdiQ0RaWjFQWnoyVXpDa0poM0JQMzAwWFJBSE5PUjNfOW1lM213dnhn?oc=5",
-          "source": "GoDuke.com",
-          "published": "Sat, 19 Dec 2026 02:24:37 GMT"
+          "title": "U.S. blockade on Iran is straining the Navy, sources say - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2NETmpNYlhsTUJkRERpUzJSMnJMbVVjb2Rfak03REFQdVZPM2lDZlkxXzEwcWVhUnFXSFIwSjd3VWppOFBmYXVuOTlGbF9tSmtsS253cGhCUGxha2E3U2hMQXVVZnNSQmI1aDQ5c2VXS2xhRXFDZDJndTY3ckNicGs4bGxabHpJM1N5cGkwY19RelF1QzJNSXRhYzZZUktqUk9HX2NCd1k?oc=5",
+          "source": "NBC News",
+          "published": "Sat, 19 Dec 2026 14:00:00 GMT"
         }
       ]
     },
@@ -66,16 +66,16 @@
       "url": "https://news.google.com/rss/search?q=world%20news%20international&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "World FairField International Festival planned for Feb. 13 - Southeast Iowa Union",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGk3d3NFZDVkemt2REx0dGcxb2ZRSHJnbElLSklnTkZfaXdfUUZsbUdGQlBRQWkwSEZIUjdQakNob1RoX2N3ZUR4Z3ZSYmlPdmR1YmNQNThGY05NMWZsYlVURUFxV1lPQUFzN0hvYTN3MUo1MXpfLThZUGF6QWQxV0dRQ1hBRDR2Y1BZZDFIRlcxeENiV2U0ajdUMC16ZlVTT1RlZUhvWWt2R2t6cVlOeFlfQXh1SzZHTXIyV0FlRUNHaUpDc3VmTTVWLVIybUd6aFl3UVlSTWlmbVZkVGNWeDktcFREWlViRkZOamh3?oc=5",
+          "source": "Southeast Iowa Union",
+          "published": "Sat, 19 Dec 2026 21:10:00 GMT"
+        },
+        {
           "title": "‘International legitimacy’: Eisenkot and the rebranding of a genocidal war - People's World",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeElTMjVwRHBEYTh1bUxVSHkybk1pdXVZXzc4SDY5ckhmQnEtV29QQmo4cnVRSEw2RU84eFo4NFl1Nmo5SDNsVkp6eWdXMmZtWXltRGprcUtsVGw4NHl2YWhILWdzSVphcDA3Z0llOTZWR0tHOFBKRzF6WTdBa3BsM3o4YUlkOGxwUmNEVC1WV3p6MnR3MENPX0JZcVNkVThqR2tMUjhkTV8?oc=5",
           "source": "People's World",
           "published": "Fri, 18 Dec 2026 16:50:15 GMT"
-        },
-        {
-          "title": "Serbia seeks international help to investigate blasts at an explosives factory - News4JAX",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
-          "source": "News4JAX",
-          "published": "Sat, 19 Dec 2026 18:44:00 GMT"
         },
         {
           "title": "What in the World? - Foreign Policy",
@@ -84,10 +84,16 @@
           "published": "Fri, 18 Dec 2026 19:20:57 GMT"
         },
         {
-          "title": "Serbia seeks international help to investigate blasts at an explosives factory - Henry Herald",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM05DR0RwT3dJTmNNUS1qakZNNmwtTldEYmFhYjNCN24zRmtoa25OTGExZmRoaW8wMkdKeklPdExlbDFfcXlZaWhmSnZld2tyeWpZcmlNcWhaY0Z6VjJsZlBBcUxJYWFLUVhPbjRtZFpWa1UtMHc3bi12WThPUENFNU5OSE44OU9qeEtPcGJiVFktdXRhbTJOTTFKU25Na1FJaGJ1Vl9JTklaS1UzbHk2MFcwWFFucDFoMk1kandqd0RJdGViUVk3OERRc2FDY0V6YVozOERQX1ROU2MzRlEwUlBOTkVpa1pTTDc4Y3BYWHM0YjNWZE5uNHo4NkZOM09Edmtzcw?oc=5",
-          "source": "Henry Herald",
-          "published": "Sat, 19 Dec 2026 19:04:41 GMT"
+          "title": "Serbia seeks international help to investigate blasts at an explosives factory - News4JAX",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMU1PUFMxbXRKQ0pSZkNSbkJIYTRHZWgzOTA1dHdJM1NHaUNrcE81cjB3UEVrLVZGOWpQejY2YTVyYWdGZnBKMl9fOE9LNlkzZVBGdkRZbFpfZ0c2bkRha0l0WlVFOEs4WHNqYXd4S0VnQjN2NTRnUTZQVzQwbkZVS1d2TFNIYWk0QlZWQkRaOTRUMzBtWWd2QVFkVGZ1aHpXbzF2SkxPeC1IZWlwbm5TSGtpMGdvMVJwNjlmODcwX3RDMWxOMlpn?oc=5",
+          "source": "News4JAX",
+          "published": "Sat, 19 Dec 2026 18:44:00 GMT"
+        },
+        {
+          "title": "International Swimming League 2026: American Men Set 200 Free Relay WR as U.S. Wins Crown - Swimming World",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0N1U25HeTg1Mko0c1Q5bEZpY0hEbmhvSmtlRzd3dUNTTUM1cHk1OW1xS3l4MFRIallBU0hLMlY0OUQtVDNfNDc4VHBrUTJxdGNEQ1VlNHdTaG5ZcjhTLVhEVUNoTmhRNW5EaGh4S3lLNm5adWp6R1VWWHpySU1MZ2FZdXJieTJkQUhlNUxmMUJkVUpGNUdPYV80eG5aUW1DOXY1NUUtU3RVM3BNdi1YeGNQeU5sYWtvNDZHcy1hVVB3TTdi?oc=5",
+          "source": "Swimming World",
+          "published": "Sat, 19 Dec 2026 16:19:00 GMT"
         },
         {
           "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan | UN News - UN News",
@@ -96,22 +102,16 @@
           "published": "Mon, 07 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "'Epstein Case Deserves Transparency, So Does Minab Massacre': Iran - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpmVk5PT2VkUHNtS1Nfc2xKMERyUnJuRGZnZHdTTENhN1prVGZyR1FXckxYQmdneDhXN1JyMzlJWDlzMTFNenpCMWpwSFpIekV1dlBvRjluUlY2Z21VcmxhVE5CcTRZbndJSDFhZFgwc1gxNzV3TllPWWwwOEZySXByRGd1ZzAtR1I4R0VrZWNValBCVTVKREJLSEFBQVZEdUs2QjBJVDA2X252bXY1ZmVSUlBKd9IBvgFBVV95cUxNa3dDTDlfTzJyM3R1N2hNcVpTWUNydG1remJCMjkzN0NlQW02cmVsTmluTDlTTDkza2l2LUl2cjJKbFlqc3lvZ2RnMTd4dGN6eFlIT2pRSjMxa0RBaFFjZ3VTeTFDVHR6amR4ZkMyZlI1N011bUtNMVdGTUlfT1BLYUtqMUxwd1RGOV9XdW1IdGtzQU5ZcFRnR2lhckxETUsxc1B3YnBSM3Jpc05Jd0tuWThZME5kajZPZ0hOemRB?oc=5",
-          "source": "NDTV",
-          "published": "Sat, 19 Dec 2026 04:10:59 GMT"
+          "title": "Serbia seeks international help to investigate blasts at an explosives factory - Henry Herald",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNmdlLTdxektqaWc4QWNWbEpfSnB4c1hLXzZpV1NVUVhLRk1KVjYxcDRoSXpRYWNCR2Zub3czVW1UWVhuM0lNRDRvQzFsMFNBcEJLRlhwb0Fqay1GMjNTNVdqYmwzYUttX0RGdmtEOUFxdTR2anFoZ3pfSE9FN2VoY2FVR0J5eUNuS2RQU1dvM1hQX0c4QXhFNy1ScHJwOTBOSThCWXpBdXozWjFTN0o3aXdrVld6eDVGY3daUmtEbEgzeTRBN0RzQldsY01ZY1YzbmRjN1J0eWlpQ09WMkQyMlFrZHNJdzJDenJ5Ry1HNzkxUXdfTjB0N3M5bGpibUFsUVZsaUkzQQ?oc=5",
+          "source": "Henry Herald",
+          "published": "Sat, 19 Dec 2026 18:51:20 GMT"
         },
         {
           "title": "The fragmenting G2 world - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSDdyVXQwVFlKeC1NRUhEeWluSUtNNTJ2SkE1cExQdWtEczlieTR6V3M2Q1NJWVNPUEZGTHlGOVFDMFQ0dlRHR1U4MW1SWGpaWnA0SVlmSTEzQThmQzFaalJhd1hZdjBFcm5CTFFDcjVzOVVrQ1M3QkJoM2NqdmlLcTlsbDk?oc=5",
           "source": "Financial Times",
           "published": "Fri, 18 Dec 2026 05:03:36 GMT"
-        },
-        {
-          "title": "Qualcomm confirms job cuts amid smartphone chip slump - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkVTMVY5V2lpdmU5QnpnMmNOQ2ptQS1Lb0ZhN2d6eGNKMWpMTDlINUYtdU81eUhlYjdOVENtcjlZT0VjUUFITkFpNnc1ZlNYeWFBaGhGakhuU3FzMWtDeWREYy1neGRTdnR2VHlsSTM2a0xDQ2haYkl5amJWYVB3VS1iVzJacEhJR3FaZjREMjl0ZFUzZ0p5WGVBZw?oc=5",
-          "source": "Reuters",
-          "published": "Fri, 18 Dec 2026 13:16:48 GMT"
         }
       ]
     },
@@ -132,16 +132,16 @@
           "published": "Thu, 17 Dec 2026 18:20:53 GMT"
         },
         {
-          "title": "NJ state of emergency for Thanksgiving storm, Atlantic City urges evacuations - NBC10 Philadelphia",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUF6bmhGSTRXV0g0YmxiZ0Y3b2dtQm1ubHR0S0Vpclg3cVd0LWtHYmJWc01sQmY1WVdiLXRjVm9xcl96a2tKYk96TXhSVndEdm9jMVVLcEExUXpvSnNZRFVZVEpjb2gtWUgwa3hGaUpqbGp3ZDZZRUtscGFKUW1XMUpPcEZrWUxHY0plODdDNlNUOUZ5SHItczI2MmNZRS1oaEHSAaoBQVVfeXFMUHBkSFRpTU9GNWVxdWtRbEY0S2R6ekVxeXNzMUtwQURnVnM2OUlhNGd0dnJobDRsUHQ2cnM5M2RNNzhENGQ1TEc5Q29pMzNjbVlOM29nSlExeFZNSGdQc2RrV2JUd0NPRlVMQmFrbFNoelhkV0U3bDJmNW84cE5lMDJPOGVyUUx0MzdxZG5mODg3a3ZHd3dyNEctYlNkbEJBa3JoQUtzdEluMnc?oc=5",
-          "source": "NBC10 Philadelphia",
-          "published": "Wed, 25 Nov 2026 08:00:00 GMT"
-        },
-        {
           "title": "Atlantic City Beach Erosion Leaves Under 10% of Dunes - SNJ Today",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtUGFaaXRqRkY5YmFBb2pfQzBiLVBES29ZOHoyak45VDMteFNwa0s0eC1Qc2FIWlR1eXZUM1RnTFRjTFU1YlBKbjhxaHIzel8wVy1rT2lOdUpzUjdEaGozWVNwOGFicWZ6TlJkN1FNeGttdjFjZHNLVEFSLVlGZ0E?oc=5",
           "source": "SNJ Today",
           "published": "Sat, 28 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "NJ state of emergency for Thanksgiving storm, Atlantic City urges evacuations - NBC10 Philadelphia",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUF6bmhGSTRXV0g0YmxiZ0Y3b2dtQm1ubHR0S0Vpclg3cVd0LWtHYmJWc01sQmY1WVdiLXRjVm9xcl96a2tKYk96TXhSVndEdm9jMVVLcEExUXpvSnNZRFVZVEpjb2gtWUgwa3hGaUpqbGp3ZDZZRUtscGFKUW1XMUpPcEZrWUxHY0plODdDNlNUOUZ5SHItczI2MmNZRS1oaEHSAaoBQVVfeXFMUHBkSFRpTU9GNWVxdWtRbEY0S2R6ekVxeXNzMUtwQURnVnM2OUlhNGd0dnJobDRsUHQ2cnM5M2RNNzhENGQ1TEc5Q29pMzNjbVlOM29nSlExeFZNSGdQc2RrV2JUd0NPRlVMQmFrbFNoelhkV0U3bDJmNW84cE5lMDJPOGVyUUx0MzdxZG5mODg3a3ZHd3dyNEctYlNkbEJBa3JoQUtzdEluMnc?oc=5",
+          "source": "NBC10 Philadelphia",
+          "published": "Wed, 25 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "3 NJ boardwalks among the longest, best in the world. Here's where - Asbury Park Press",
@@ -246,16 +246,16 @@
           "published": "Fri, 18 Dec 2026 14:11:15 GMT"
         },
         {
+          "title": "CDC is bringing back 250 employees the Trump administration tried to cut, per internal email - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1EzYlU2bE1PMzhycDdnSUlna1Fpc016RUt1NHhfWW1TbU85Vzk1VURkdW5hV3JaT0tXWFl0dERnS1J2Tk1nN2lSQldISE5tbF8xRTBjV2RScC1wUERIOGY0TTRlc2xtOURuX2NBUDJRcjAzNXJhbmhXRlJEY0ZWRVpFV3gwaXFZZmQydGR1bUFUVFdKRHRybzEydU1lMzZ6M0taZjJhbW53V0E?oc=5",
+          "source": "NBC News",
+          "published": "Fri, 18 Dec 2026 19:54:30 GMT"
+        },
+        {
           "title": "CDC issues advisory urging healthcare professionals to recommend measles vaccine - American Dental Association",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2xwckNLRlg1dFhlNWV2Slo4VU92MmlEYkZvWjFMZDg0V1VTWDdJTnBFM3dwaTNBWWs3Um9sVkEyQlRnMXNsazBMZjdyR2k3NENWbTE1OXlPajRGRVNialpaRGJxTVNiU1ZVeUNScERTRlM2MDA1aTNieFpjV1AzYkxwRkpNclp6RzVWV3BGQ0hOXzdDdUpmdVZWaURVQV9yY0xnNEtrQWVscHNfV0FrMDlldFNyYVFOcENwY0k1YVVKdjN4YjJv?oc=5",
           "source": "American Dental Association",
           "published": "Fri, 18 Dec 2026 19:46:48 GMT"
-        },
-        {
-          "title": "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN09FTEMzYlllc3pxR2J0NFNUb2FTbnIyZlUwMmhsTEFwOWhwcWUwVE9tNjBmYzlJdHlwWU5YMjhqV2pEVWFOT0VUeGEwN0hLVTB0b1NJZUxTbTQ0MEdnemZtZktJYTE3OTFiMGdnS0d0bHowTzJ0WUNJd01ndENmNWZIaVRqSEJReXhHUi1GOWNPaVFOYWc?oc=5",
-          "source": "NBC News",
-          "published": "Fri, 18 Dec 2026 20:40:33 GMT"
         },
         {
           "title": "CDC health survey links San Diego Tijuana River sewage crisis to physical, mental health concerns - BorderReport",
@@ -270,34 +270,34 @@
           "published": "Thu, 17 Dec 2026 23:24:21 GMT"
         },
         {
-          "title": "CDC issues health advisory after two more U.S. measles deaths reported - American Hospital Association",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmE5U08zWXVfZEs2TnlGeHNsODA4RDZKVXJXNlNITzBCWDZEbTJHN2t3a3QzWXFOak5jWk9ZeFk2MmE2NHYzZ0czeGRnVloyOXpyTTRjYnJmTDF5dWZjdEVxcHBoa2FxT28wOXVXdU1ZbTVPbTZXUG4yOFRrNXdUSkl3U2d2ZEpwcTdfcWJuNmVlV2lJUHloT1NQeG1JMVUzdFFDTjNLWm02bTdkbXF5bFM3UQ?oc=5",
-          "source": "American Hospital Association",
-          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
+          "title": "CDC director announces some laid-off employees are returning to agency - Bozeman Daily Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMThDTzlYREVlUXZqRDYzRzVnZlE2WEp1SkNLeHRsTmZraUlKRVg4TkpVYW1WSVpETU1WcDF6NzNCcEZwc1pCMDNpcE42V0pWMWhnNjI2SVNMZ1RtYWRhckNHSFR0NmVmYnhtRktQRlpiMnpaa08zLVJJNmU2dmd3VUtKd09VcWxVMXNRT2ZiN0sweVY0UTFqVFRiVGtSRU9yazRibzR4UTUydEgyd0dMbmtEVHExclpFVU9tbUpONXJpTHR6MlJ0dUJOajRGZVNTbVFIbmFtUTA2eGpTNDJES1J4Rms4cDEyOXA5TEtBaG12WHN6TV9tWWd1RVc?oc=5",
+          "source": "Bozeman Daily Chronicle",
+          "published": "Thu, 17 Dec 2026 23:24:21 GMT"
         }
       ]
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 43,
-    "largest_earthquake_magnitude": 5.7,
-    "largest_earthquake_place": "252 km SE of Masohi, Indonesia",
+    "earthquakes_24h_m25_count": 46,
+    "largest_earthquake_magnitude": 5.8,
+    "largest_earthquake_place": "34 km ESE of Erciş, Turkey",
     "local_nws_alert_count": 0,
     "noaa_space_weather_notice_count": 36,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 10.1,
+    "ocean_surface_temperature_c": 10.0,
     "significant_wave_height_m": 0.64,
-    "wind_wave_height_m": 0.08
+    "wind_wave_height_m": 0.1
   },
   "environmental_health": {
-    "us_aqi": 47,
-    "european_aqi": 23,
-    "pm2_5": 4.2,
-    "pm10": 5.0,
-    "ozone": 65.0,
-    "nitrogen_dioxide": 8.9,
+    "us_aqi": 45,
+    "european_aqi": 22,
+    "pm2_5": 6.0,
+    "pm10": 6.7,
+    "ozone": 62.0,
+    "nitrogen_dioxide": 8.4,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
