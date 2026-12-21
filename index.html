@@ -2443,82 +2443,73 @@ Your browser does not support HTML5 video.
 </script>
 
 <script>
-/* OFFICIAL SOURCE IMAGES FOR CARDS */
+/* ORIGINAL EDITORIAL CATEGORY ART — leaves all existing img/video assets untouched. */
 (function(){
-  var official={
-    ocnj:'https://www.ocnj.us/favicon.ico',
-    bspn:'https://bigrooster32.github.io/blacksheeppatriotsnews/ChatGPT%20Image%20Apr%2027,%202026,%2002_55_07%20PM.png',
+  var art={
+    earth:'assets/category-art/earth.svg',
+    weather:'assets/category-art/weather.svg',
+    ocean:'assets/category-art/ocean.svg',
+    economy:'assets/category-art/economy.svg',
+    government:'assets/category-art/government.svg',
+    justice:'assets/category-art/justice.svg',
+    food:'assets/category-art/food.svg',
+    health:'assets/category-art/health.svg',
+    housing:'assets/category-art/housing.svg',
+    markets:'assets/category-art/markets.svg',
+    sports:'assets/category-art/sports.svg',
+    media:'assets/category-art/media.svg',
+    faith:'assets/category-art/faith.svg',
+    local:'assets/category-art/local.svg',
+    culture:'assets/category-art/culture.svg'
+  };
+  var protectedSources={
     paddle:'https://somerspointpaddleclub.com/content/uploads/2022/10/hero-homepage.jpg',
-    whitehouse:'https://www.whitehouse.gov/favicon.ico',
-    cdc:'https://www.cdc.gov/TemplatePackage/5.0/img/logo/logo-notext.svg',
-    usgs:'https://www.usgs.gov/themes/custom/usgs_tantalum/logo.svg',
-    noaa:'https://www.weather.gov/images/nws/nws_logo.png',
-    weather:'https://www.weather.gov/images/nws/nws_logo.png',
-    treasury:'https://www.treasurydirect.gov/favicon.ico',
-    bls:'https://www.bls.gov/favicon.ico',
-    bea:'https://www.bea.gov/favicon.ico',
-    census:'https://www.census.gov/etc.clientlibs/census/clientlibs/census-pattern-library/resources/images/USCENSUS_IDENTITY_SOLO_White_2in_TM.svg',
-    usda:'https://www.usda.gov/favicon.ico',
-    fda:'https://www.fda.gov/favicon.ico',
-    fbi:'https://www.fbi.gov/++theme++fbigov.theme/images/fbi_seal_new.png',
-    doj:'https://www.justice.gov/favicon.ico',
-    defense:'https://www.defense.gov/favicon.ico',
-    centcom:'https://www.centcom.mil/favicon.ico',
-    visitac:'https://www.visitatlanticcity.com/includes/public/assets/shared/logo.svg',
-    acnj:'https://www.acnj.gov/favicon.ico',
-    nba:'https://cdn.nba.com/logos/leagues/logo-nba.svg',
-    mlb:'https://www.mlbstatic.com/team-logos/league-on-dark/1.svg',
-    nhl:'https://assets.nhle.com/logos/nhl/svg/NHL_light.svg',
-    nfl:'https://static.www.nfl.com/t_q-best/league/api/clubs/logos/NFL',
-    youtube:'https://www.youtube.com/img/desktop/yt_1200.png',
-    github:'https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png',
     orsini:'https://www.fondazioneorsini.ch/hubfs/Web%20Asset/Feature%20Image%20Fondazione%20Orsini.jpg',
     orsiniResearch:'https://www.fondazioneorsini.ch/hubfs/Web%20Asset/Sostegno-alla-ricerca.jpg',
     britannicaOrsini:'https://www.fondazioneorsini.ch/hubfs/Web%20Asset/Fondazione-Orsini-affresco-paesaggio.jpg',
     britannicaBenedict:'https://www.fondazioneorsini.ch/hubfs/Web%20Asset/Papa-Benedetto-Fondazione-Orsini.jpg'
   };
   var sectionImages={
-    'daily-brief':official.bspn,'breaking':official.cdc,'current-update':official.bspn,'quality-of-life':official.noaa,'earth-health':official.noaa,'geohazard-watch':official.usgs,'faith':official.bspn,'shop':official.bspn,'articles':official.bspn,'crime':official.fbi,'food':official.usda,'hantavirus-tracker':official.cdc,'treasury':official.treasury,'economy':official.bea,'jobs':official.bls,'housing':official.census,'markets':official.treasury,'trade':official.census,'today':official.bspn,'sports':official.mlb,'defense':official.defense,'whitehouse':official.whitehouse,'local':official.ocnj,'conspiracy':official.doj,'weather':official.weather,'ocean':official.noaa,'mission':official.bspn,'tips':official.bspn,'about':official.bspn,'standards':official.doj,'advertise':official.bspn,'videos':official.youtube,'entertainment':official.youtube,'legal':official.doj,'broadcast-desk':official.bspn
+    'daily-brief':art.media,'breaking':art.government,'current-update':art.media,
+    'quality-of-life':art.local,'earth-health':art.earth,'geohazard-watch':art.earth,
+    'faith':art.faith,'shop':art.culture,'articles':art.media,'crime':art.justice,
+    'food':art.food,'hantavirus-tracker':art.health,'treasury':art.economy,
+    'economy':art.economy,'jobs':art.economy,'housing':art.housing,'markets':art.markets,
+    'trade':art.economy,'today':art.faith,'sports':art.sports,'defense':art.government,
+    'whitehouse':art.government,'local':art.local,'conspiracy':art.justice,
+    'weather':art.weather,'ocean':art.ocean,'mission':art.media,'tips':art.media,
+    'about':art.culture,'standards':art.justice,'advertise':art.media,'videos':art.media,
+    'entertainment':art.culture,'legal':art.justice,'broadcast-desk':art.media
   };
   var keywordImages=[
-    [/somers|paddle club|pool club|bay ave/i,official.paddle],
-    [/fondazione orsini|domenico napoleone orsini|martine bernheim/i,official.orsini],
-    [/foundation record|scholarship|museum|cultural research/i,official.orsiniResearch],
-    [/orsini family|orsini castle|medieval and renaissance rome/i,official.britannicaOrsini],
-    [/benedict xiii|pietro francesco orsini|church history/i,official.britannicaBenedict],
-    [/earthquake|quake|volcano|volcanic|tsunami|hazard|usgs|seismic/i,official.usgs],
-    [/weather|forecast|storm|rain|temperature|wind|sunny|cloud|hurricane|tornado|flood/i,official.weather],
-    [/ocean|marine|tide|surf|beach|coast|harbor|buoy|waves|shore/i,official.noaa],
-    [/crime|fbi|arrest|property crime|violent crime/i,official.fbi],
-    [/doj|justice|legal|court|public records|corrections|standards/i,official.doj],
-    [/food|usda|farm|crop|livestock|market news|food supply/i,official.usda],
-    [/fda|recall|fsis|medical food/i,official.fda],
-    [/hanta|virus|ebola|health|cdc|doctor|medical|disease|laboratory|prevention|quarantine/i,official.cdc],
-    [/treasury|debt|cash|fiscal|auction|ofac|receipts|outlays/i,official.treasury],
-    [/economy|gdp|bea|growth/i,official.bea],
-    [/cpi|inflation|payroll|wage|job|work|hiring|worker|employment|claims|labor|bls/i,official.bls],
-    [/housing|mortgage|rent|home|real estate|insurance|buyer|census/i,official.census],
-    [/trade|imports|exports|trade gap|census/i,official.census],
-    [/market|spy|qqq|dia|stock|investor|rates|money/i,official.treasury],
-    [/shipping|ports|cargo|tariff|supply chain|chokepoint/i,official.census],
-    [/mlb|baseball|phillies/i,official.mlb],
-    [/nba|sixers|basketball/i,official.nba],
-    [/nhl|flyers|hockey/i,official.nhl],
-    [/nfl|football|eagles/i,official.nfl],
-    [/sport|ufc|scores|stadium/i,official.mlb],
-    [/military|defense|navy|dod|hormuz|tankers/i,official.defense],
-    [/centcom|sanctions|regional stability/i,official.centcom],
-    [/white house|briefing|federal|policy|government|executive/i,official.whitehouse],
-    [/ocean city|asbury|boardwalk|tourism|music pier|ocnj/i,official.ocnj],
-    [/city updates|acnj|local notices/i,official.acnj],
-    [/video|youtube|movie|entertainment|comedy|podcast|trailer|broadcast/i,official.youtube],
-    [/mission|truth|accountability|independent|faith|god|scripture|prayer|encouragement|church|gratitude|sponsor|advertise|business|partner|placement|media kit|tip|contact|email|phone|text|article|journalism|news|daily brief|briefing|source board|read|merch|shop|shirt|hoodie|apparel|gear|product/i,official.bspn]
+    [/somers|paddle club|pool club|bay ave/i,protectedSources.paddle],
+    [/fondazione orsini|domenico napoleone orsini|martine bernheim/i,protectedSources.orsini],
+    [/foundation record|scholarship|museum|cultural research/i,protectedSources.orsiniResearch],
+    [/orsini family|orsini castle|medieval and renaissance rome/i,protectedSources.britannicaOrsini],
+    [/benedict xiii|pietro francesco orsini|church history/i,protectedSources.britannicaBenedict],
+    [/earthquake|quake|volcano|volcanic|tsunami|tectonic|seismic|polar ice|carbon dioxide|sea level|climate|geomagnetic|groundwater|wildlife/i,art.earth],
+    [/weather|forecast|storm|rain|temperature|wind|sunny|cloud|hurricane|tornado|flood|weather alert/i,art.weather],
+    [/ocean|marine|tide|surf|beach|coast|harbor|buoy|waves|shore|coastal|seafood|dock.?s oyster/i,art.ocean],
+    [/violent crime|property crime|narcotics|fentanyl|firearms cases|federal cases|fugitives|warrants|victimization|sanctions|financial crimes|crime|fbi|arrest|justice|court|legal|corrections/i,art.justice],
+    [/food|usda|farm|crop|livestock|market news|food supply|restaurant|subs|knife.?and.?fork|food bank|grocery|inflation/i,art.food],
+    [/hanta|virus|ebola|health|cdc|doctor|medical|disease|laboratory|prevention|quarantine|recall|fda|fsis/i,art.health],
+    [/treasury|debt|cash|fiscal|auction|ofac|receipts|outlays|deficit|public debt|debt service/i,art.economy],
+    [/cpi|inflation|payroll|wage|job|work|hiring|worker|employment|claims|labor|bls|gdp|economy|funding|grants|receipts/i,art.economy],
+    [/housing|mortgage|rent|home|real estate|insurance|buyer|census/i,art.housing],
+    [/market|spy|qqq|dia|stock|investor|rates|money|etf|treasury yield|oil|energy/i,art.markets],
+    [/trade|imports|exports|trade gap|tariff|shipping|ports|cargo|supply chain|chokepoint|cold chain|logistics/i,art.economy],
+    [/mlb|baseball|phillies|nba|sixers|basketball|nhl|flyers|hockey|nfl|football|eagles|sport|ufc|scores|stadium/i,art.sports],
+    [/military|defense|navy|dod|hormuz|tankers|white house|briefing|federal|policy|government|executive|surveillance|uap|influence operations|waste|personnel/i,art.government],
+    [/ocean city|asbury|boardwalk|tourism|music pier|ocnj|south jersey|new york city|washington d\.c\.|richmond|local impact|coastal watch/i,art.local],
+    [/mission|truth|accountability|independent|media|journalism|news|daily brief|briefing|source board|read|video|youtube|movie|entertainment|comedy|podcast|trailer|broadcast|newsletter|email desk|reader tip|tip line|phone|text|share|subscribe|supporter|keep the desk live|one-time boost/i,art.media],
+    [/isaiah|prayer|encouragement|faith|scripture|god|church|gratitude/i,art.faith],
+    [/book|rooster code|busboys|shirt|hoodie|apparel|merch|shop|product|patriot dad/i,art.culture]
   ];
   function pick(card){
     var text=(card.textContent||'').toLowerCase();
-    for(var i=0;i<keywordImages.length;i++){if(keywordImages[i][0].test(text))return keywordImages[i][1];}
+    for(var i=0;i<keywordImages.length;i++)if(keywordImages[i][0].test(text))return keywordImages[i][1];
     var section=card.closest('.section[id]');
-    return sectionImages[section&&section.id]||official.bspn;
+    return sectionImages[section&&section.id]||art.culture;
   }
   function cardImage(card){
     if(card.querySelector('img,.auto-card-image,video,iframe'))return;
