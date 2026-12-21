@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Read this article from Black Sheep Patriot Media.">
+<title>Article | Black Sheep Patriot Media</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#080d18;color:#eef3fb;font-family:Arial,sans-serif}
+.article-reader-shell{max-width:1040px;margin:0 auto;padding:24px 20px 64px}
+.article-reader-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:12px 0 24px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:28px}
+.article-reader-brand{font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.article-reader-back{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid rgba(255,255,255,.28);border-radius:999px;color:inherit;text-decoration:none;font-weight:700}
+.article-reader-back:hover{background:rgba(255,255,255,.1)}
+.article-reader-content{display:block!important;max-width:900px;margin:0 auto;padding:clamp(20px,4vw,48px)!important;background:rgba(13,22,39,.96);border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:0 18px 60px rgba(0,0,0,.3)}
+.article-reader-content h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;margin-top:0}
+.article-reader-content p,.article-reader-content li{font-size:1.06rem;line-height:1.8}
+.article-reader-content img{max-width:100%;height:auto;border-radius:12px}
+.article-reader-content .support-actions{margin:18px 0}
+.article-reader-status{max-width:900px;margin:60px auto;padding:30px;border:1px solid rgba(255,255,255,.16);border-radius:16px}
+.article-reader-status a{color:inherit}
+.article-reader-content .button{display:inline-block;margin:8px 8px 8px 0}
+@media(max-width:640px){.article-reader-shell{padding:16px 12px 40px}.article-reader-content{padding:20px!important}.article-reader-content p,.article-reader-content li{font-size:1rem}}
+</style>
+</head>
+<body>
+<main class="article-reader-shell">
+<header class="article-reader-top">
+<div class="article-reader-brand">Black Sheep Patriot Media</div>
+<a class="article-reader-back" href="./#articles">← Back to Articles</a>
+</header>
+<div id="article-reader-mount" aria-live="polite"><section class="article-reader-status">Loading article…</section></div>
+</main>
+<script>
+(async function(){
+ const mount=document.getElementById("article-reader-mount");
+ const id=new URLSearchParams(location.search).get("id")||"";
+ if(!/^(article-[a-z0-9-]+|breaking)$/.test(id)){
+  mount.innerHTML='<section class="article-reader-status"><h1>Article not found</h1><p>The requested article link is invalid.</p><a href="./#articles">Return to the Articles Library</a></section>';return;
+ }
+ try{
+  const response=await fetch("./index.html",{cache:"no-cache"});
+  if(!response.ok) throw new Error("Could not load the article library.");
+  const source=await response.text();
+  const parsed=new DOMParser().parseFromString(source,"text/html");
+  parsed.querySelectorAll("style").forEach(style=>document.head.appendChild(style.cloneNode(true)));
+  parsed.querySelectorAll('link[rel="stylesheet"]').forEach(link=>{
+   const copy=link.cloneNode(true);if(!copy.href.startsWith("http"))copy.href=new URL(copy.getAttribute("href"),location.href).href;document.head.appendChild(copy);
+  });
+  const original=parsed.getElementById(id);
+  if(!original){mount.innerHTML='<section class="article-reader-status"><h1>Article not found</h1><p>This article is not available in the current library.</p><a href="./#articles">Return to the Articles Library</a></section>';return;}
+  const article=original.cloneNode(true);
+  article.classList.add("article-reader-content");
+  article.style.display="block";
+  article.querySelectorAll('a[href^="#"]').forEach(a=>{
+   const target=a.getAttribute("href").slice(1);
+   a.href=target==="articles"?"./#articles":"./#"+target;
+  });
+  mount.replaceChildren(article);
+  const heading=article.querySelector("h1,h2");
+  const title=heading?heading.textContent.trim():"Article";
+  document.title=title+" | Black Sheep Patriot Media";
+  const description=article.querySelector("p");
+  if(description){let meta=document.querySelector('meta[name="description"]');if(meta)meta.content=description.textContent.trim().slice(0,155);}
+ }catch(error){
+  mount.innerHTML='<section class="article-reader-status"><h1>Unable to load this article</h1><p>Please return to the Articles Library and try again.</p><a href="./#articles">Return to Articles</a></section>';
+ }
+})();
+</script>
+</body>
+</html>
