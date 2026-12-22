@@ -2831,6 +2831,52 @@ setInterval(loadDailyEarthHealth,60*60*1000);
 .gift-reveal h3{font-family:Arial,Helvetica,sans-serif!important;font-style:normal!important;letter-spacing:.01em;line-height:1.16}
 .gift-cta{font-size:14px;line-height:1.4;letter-spacing:.02em}
 @media(max-width:650px){.gift-reveal h3{font-size:clamp(1.45rem,7vw,2rem)}.gift-reveal p:not(.gift-reveal-label){font-size:16px;line-height:1.65}}
+
+/* FINAL BANKING GIFT TYPOGRAPHY FIX — crisp, plain sans-serif; no script or inherited text effects */
+#banking-gift-drop,
+#banking-gift-drop *,
+#banking-gift-drop .gift-reveal,
+#banking-gift-drop .gift-reveal-label,
+#banking-gift-drop .gift-reveal h3,
+#banking-gift-drop .gift-reveal p,
+#banking-gift-drop .gift-cta,
+#banking-gift-drop .gift-footnote,
+#banking-gift-drop .gift-controls button{
+  font-family:Arial,Helvetica,sans-serif!important;
+  font-style:normal!important;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+#banking-gift-drop .gift-reveal h3{
+  font-weight:800!important;
+  font-size:clamp(1.45rem,3.4vw,2.15rem)!important;
+  line-height:1.22!important;
+  letter-spacing:.015em!important;
+  color:#ffe5a5!important;
+  -webkit-text-fill-color:#ffe5a5!important;
+  background:none!important;
+  animation:none!important;
+  filter:none!important;
+  text-shadow:0 2px 8px #000!important;
+}
+#banking-gift-drop .gift-reveal-label,
+#banking-gift-drop .gift-reveal p,
+#banking-gift-drop .gift-footnote{
+  line-height:1.65!important;
+  text-shadow:none!important;
+}
+#banking-gift-drop .gift-reveal-label{
+  color:#f6d88d!important;
+  font-weight:800!important;
+  letter-spacing:.12em!important;
+}
+#banking-gift-drop .gift-reveal p{color:#fff!important;font-size:1rem!important}
+#banking-gift-drop .gift-cta{
+  font-weight:800!important;
+  line-height:1.35!important;
+  text-shadow:none!important;
+}
+
 </style>
 <script id="banking-christmas-gift-script">
 (function(){var root=document.getElementById('banking-gift-drop');if(!root)return;var open=document.getElementById('banking-gift-open'),skip=document.getElementById('banking-gift-skip'),replay=document.getElementById('banking-gift-replay');function unwrap(){root.classList.add('is-open');open.hidden=true;skip.hidden=true;replay.hidden=false;}function reset(){root.classList.remove('is-open');open.hidden=false;skip.hidden=false;replay.hidden=true;}open.addEventListener('click',unwrap);skip.addEventListener('click',unwrap);replay.addEventListener('click',reset);})();
