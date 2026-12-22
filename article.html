@@ -41,6 +41,21 @@ body{margin:0;background:#080d18;color:#eef3fb;font-family:Arial,sans-serif}
   mount.innerHTML='<section class="article-reader-status"><h1>Article not found</h1><p>The requested article link is invalid.</p><a href="./#articles">Return to the Articles Library</a></section>';return;
  }
  try{
+  if(id==="article-banking-system"){
+   const response=await fetch("./banking-investigation.html",{cache:"no-cache"});
+   if(!response.ok) throw new Error("Could not load the banking investigation.");
+   const source=await response.text();
+   const parsed=new DOMParser().parseFromString(source,"text/html");
+   parsed.querySelectorAll("style").forEach(style=>document.head.appendChild(style.cloneNode(true)));
+   const original=parsed.getElementById("article-banking-system");
+   if(!original) throw new Error("The banking investigation article was not found.");
+   const article=original.cloneNode(true);
+   article.classList.add("article-reader-content");
+   article.style.display="block";
+   mount.replaceChildren(article);
+   document.title="The American Banking System Under the Microscope | Black Sheep Patriot Media";
+   return;
+  }
   const response=await fetch("./index.html",{cache:"no-cache"});
   if(!response.ok) throw new Error("Could not load the article library.");
   const source=await response.text();
