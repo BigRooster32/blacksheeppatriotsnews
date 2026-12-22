@@ -2692,7 +2692,7 @@ setInterval(loadDailyEarthHealth,60*60*1000);
  const header=container.querySelector(":scope > .header");
  const home=document.getElementById("command-center-home");
  const footer=container.querySelector(":scope > .footer");
- const panels=Array.from(container.children).filter(el=>el!==header&&el!==home&&el!==footer);
+ const panels=Array.from(container.children).filter(el=>el!==header&&el!==home&&el!==footer&&el.id!=="banking-gift-drop");
  panels.forEach(el=>el.classList.add("site-route-panel"));
  const routes={
   home:[],
