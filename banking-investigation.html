@@ -36,9 +36,37 @@ body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opac
 .article .sources a{color:#bce5ff}
 @media(max-width:650px){.article:after{top:15px;right:14px;font-size:10px;letter-spacing:.16em}.holiday-article-banner{font-size:10px}.article-share-row{align-items:flex-start}.article-share-x{width:100%}}
 @media(prefers-reduced-motion:reduce){body:before{animation:none}.article-share-x{transition:none}}
+
+/* INTERACTIVE CHRISTMAS SHARE GIFT — native details interaction, no external assets */
+.article-share-gift{position:relative;margin:0 0 28px;padding:18px 18px 20px;border:1px solid rgba(239,211,151,.42);border-radius:18px;background:radial-gradient(ellipse at 50% 0,rgba(20,112,70,.25),transparent 68%),linear-gradient(135deg,rgba(5,25,19,.96),rgba(32,12,22,.96));text-align:center;overflow:hidden}
+.article-share-gift:before{content:"✦  ❄  ✧  ❄  ✦";display:block;margin:0 0 8px;color:#e9ca82;font:800 12px Arial,sans-serif;letter-spacing:.45em;opacity:.85}
+.article-share-gift summary{display:flex;align-items:center;justify-content:center;gap:18px;min-height:116px;cursor:pointer;list-style:none;color:#f8e7bd;font:900 13px/1.5 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.article-share-gift summary::-webkit-details-marker{display:none}
+.share-gift-icon{position:relative;display:inline-block;flex:0 0 94px;width:94px;height:82px;filter:drop-shadow(0 9px 10px #0009);animation:shareGiftBob 2.8s ease-in-out infinite}
+.share-gift-box{position:absolute;left:8px;right:8px;bottom:0;height:54px;border:2px solid #f3d58f;border-radius:5px 5px 9px 9px;background:linear-gradient(100deg,#075638,#0c9a5d 52%,#075638)}
+.share-gift-box:before{content:"";position:absolute;left:37px;top:0;bottom:0;width:14px;background:linear-gradient(90deg,#a81731,#ff6870,#a81731)}
+.share-gift-lid{position:absolute;z-index:2;left:2px;right:2px;top:19px;height:17px;border:2px solid #f5d995;border-radius:5px;background:linear-gradient(90deg,#06452f,#0b8754,#06452f);transform-origin:12% 100%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.share-gift-lid:before{content:"";position:absolute;left:39px;top:0;bottom:0;width:14px;background:#d52b48}
+.share-gift-bow{position:absolute;z-index:3;left:36px;top:0;width:24px;height:21px;border:6px solid #ef5364;border-radius:90% 90% 15% 90%;transform:rotate(25deg)}
+.share-gift-bow:after{content:"";position:absolute;left:11px;top:-6px;width:24px;height:21px;border:6px solid #ef5364;border-radius:90% 90% 90% 15%;transform:scaleX(-1) rotate(0deg)}
+.article-share-gift[open] .share-gift-icon{animation:none}
+.article-share-gift[open] .share-gift-lid{transform:translate(-7px,-31px) rotate(-24deg)}
+.article-share-gift[open] .share-gift-bow{opacity:0;transform:translateY(-22px) rotate(25deg);transition:all .35s}
+.share-gift-invite{display:block;color:#fff;font-size:14px;letter-spacing:.02em;text-transform:none;font-weight:600}
+.share-gift-reveal{max-width:620px;margin:10px auto 0;padding:18px 12px 2px;border-top:1px solid rgba(239,211,151,.25);animation:shareGiftReveal .55s ease both}
+.share-gift-reveal strong{display:block;color:#ffe6a8;font:900 clamp(19px,3vw,25px)/1.2 Arial,sans-serif}
+.share-gift-reveal p{margin:9px auto 14px;color:#e4eee8;font:500 14px/1.6 Arial,sans-serif}
+.article-share-x{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border:1px solid #f0d58f;border-radius:999px;background:linear-gradient(120deg,#f3d88f,#d9ae58);color:#17150f!important;text-decoration:none!important;font:900 12px/1 Arial,sans-serif;letter-spacing:.08em;box-shadow:0 5px 20px #0006;transition:transform .2s,box-shadow .2s}
+.article-share-x:hover{transform:translateY(-2px);box-shadow:0 9px 26px #0008}
+.article-share-x .x-mark{display:inline-grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#111;color:#fff;font:900 15px/1 Arial,sans-serif}
+@keyframes shareGiftBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes shareGiftReveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.article-share-gift{padding:14px 12px}.article-share-gift summary{gap:12px;min-height:105px;font-size:11px}.share-gift-icon{transform:scale(.88);margin-left:-5px;margin-right:-5px}.article-share-x{width:100%;padding:15px 12px}}
+@media(prefers-reduced-motion:reduce){.share-gift-icon{animation:none}.share-gift-reveal{animation:none}.share-gift-lid,.share-gift-bow,.article-share-x{transition:none}}
+
 </style></head><body><main class="wrap"><header class="top"><span>Black Sheep Patriot Media</span><a class="back" href="./#articles">← Back to Articles</a></header><article class="article" id="article-banking-system">
 <div class="holiday-article-banner"><span>❄ Christmas Special Edition · December 2026</span><span>Independent Reporting · Sturdy We UP</span></div>
-<div class="article-share-row"><span class="article-share-note">Think this investigation deserves a wider audience? Share it on X.</span><a class="article-share-x" href="https://twitter.com/intent/tweet?text=Read%20the%20Black%20Sheep%20Patriot%20Media%20investigation%3A%20The%20American%20Banking%20System%20Under%20the%20Microscope.%20%23SturdyWeUp%20%23IndependentJournalism&url=https%3A%2F%2Fbigrooster32.github.io%2Fblacksheeppatriotsnews%2Farticle.html%3Fid%3Darticle-banking-system" target="_blank" rel="noopener noreferrer" aria-label="Share this investigation on X"><span class="x-mark" aria-hidden="true">X</span> SHARE THIS INVESTIGATION</a></div>
+<details class="article-share-gift"><summary><span class="share-gift-icon" aria-hidden="true"><span class="share-gift-box"></span><span class="share-gift-lid"></span><span class="share-gift-bow"></span></span><span><span class="share-gift-invite">A Christmas gift for independent journalism</span><span>Tap to unwrap & share this investigation</span></span></summary><div class="share-gift-reveal"><strong>Help this investigation reach more people.</strong><p>Unwrapped and ready to share. Post the American Banking System investigation on X and spread the questions every American deserves to ask.</p><a class="article-share-x" href="https://twitter.com/intent/tweet?text=Read%20the%20Black%20Sheep%20Patriot%20Media%20investigation%3A%20The%20American%20Banking%20System%20Under%20the%20Microscope.%20%23SturdyWeUp%20%23IndependentJournalism&url=https%3A%2F%2Fbigrooster32.github.io%2Fblacksheeppatriotsnews%2Farticle.html%3Fid%3Darticle-banking-system" target="_blank" rel="noopener noreferrer" aria-label="Share this investigation on X"><span class="x-mark" aria-hidden="true">X</span> SHARE THIS INVESTIGATION ON X</a></div></details>
 <h1>THE AMERICAN BANKING SYSTEM UNDER THE MICROSCOPE</h1>
 <p class="sub">$26.65 Trillion in Assets, $14.20 Trillion in Loans, Financial Interconnections, and the Regulatory Questions Every American Deserves to Ask</p>
 <p><em>A nationwide examination of banking-system exposures, regulatory actions, and documented institutional failures.</em></p>
