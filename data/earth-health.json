@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:59:10Z",
+  "generated_at": "2026-12-22T16:51:33Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,22 +12,22 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+          "source": "NBC News",
+          "published": "Thu, 01 Jan 1970 00:00:00 GMT"
+        },
+        {
           "title": "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States - U.S. Department of State (.gov)",
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPRzRVYmxoQmtXcGoxR2V0SFpVOGw4SmhXUF9EbUZHN09JVjZxazhhZ1pXdVBPUXRWaThLa3BXNjNUNXFQSXVfblFDTFRkNzkzanY0eGNWeVdXQW5kN2dkYXpsemNzSmZmVXIzTTl1UDFqVk03dXNpNFZyS0dlb2RhMzdBbGFwVkNHTGhpMFQ2b1V6QVdDdDEtMXlqb3ZFRktIaWEtd1JBdlBuYVBJQTF5T1VKbUw3ZFVaU01Oa3FEbzVyQVdKQi1ORWRpNFRXeHlRcExQeVlneDBqMWFPbXVzOUtfZTE2YnVjdjhuMEU1c28zS2NYZTBFOTJ2ZmhYaVo0QkVGVENfcUg2MEtyVWRXdThRQzVZY2Z0ejlJTGFWejFqX1NpVGphc2FQWXZaMExKX05zX1pNajRJQ2JfcTlmNHd0dw?oc=5",
           "source": "U.S. Department of State (.gov)",
           "published": "Sat, 19 Dec 2026 00:49:50 GMT"
         },
         {
-          "title": "HHS Announces Proposed Reforms to Empower Parents, Strengthen Program Integrity, and Reduce Burden in the Child Care and Development Fund - HHS.gov",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNzRWUUZObUNEU0xzWjRzSzFXVEc0OXVFU3Q2UEk4alN3R2pkeEMwTEd2OUVLQVNoQzBKWER6NnFlbEVfdzZ3anprWUR1dlRlM1dmT0xmeTRTUV8tbU5lb2Y1b3NxSWIxVDVlS1JlVzI3SDkxVmhlQ2RRcGoyeExmcldhUHJHVzZuVUIya3lLU016R2FtOWJEcW50SFhGY0VObjI3VjJrRmhXcl84UU1xckFQcUV1MExIYUtET0Fwd1VjZWluRUhBYU1RUVdIYWxqTVJtdFIyWGg5eF9ldmE0Q1RyZF9LRi1B?oc=5",
-          "source": "HHS.gov",
-          "published": "Mon, 21 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
-          "source": "Reuters",
-          "published": "Tue, 22 Dec 2026 04:21:34 GMT"
+          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction - NPR",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5",
+          "source": "NPR",
+          "published": "Tue, 22 Dec 2026 13:30:00 GMT"
         },
         {
           "title": "South Carolina Army National Guard announces promotion of U.S. Army Colonel Alan Wilson to Brigadier General - DVIDS",
@@ -36,28 +36,28 @@
           "published": "Mon, 21 Dec 2026 22:31:00 GMT"
         },
         {
+          "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+          "source": "Reuters",
+          "published": "Tue, 22 Dec 2026 04:21:34 GMT"
+        },
+        {
+          "title": "HHS Announces Proposed Reforms to Empower Parents, Strengthen Program Integrity, and Reduce Burden in the Child Care and Development Fund - HHS.gov",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNzRWUUZObUNEU0xzWjRzSzFXVEc0OXVFU3Q2UEk4alN3R2pkeEMwTEd2OUVLQVNoQzBKWER6NnFlbEVfdzZ3anprWUR1dlRlM1dmT0xmeTRTUV8tbU5lb2Y1b3NxSWIxVDVlS1JlVzI3SDkxVmhlQ2RRcGoyeExmcldhUHJHVzZuVUIya3lLU016R2FtOWJEcW50SFhGY0VObjI3VjJrRmhXcl84UU1xckFQcUV1MExIYUtET0Fwd1VjZWluRUhBYU1RUVdIYWxqTVJtdFIyWGg5eF9ldmE0Q1RyZF9LRi1B?oc=5",
+          "source": "HHS.gov",
+          "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "title": "China decries US disruption of its Latin America ties after visas revoked - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT3daWmdQZlc4NjhuNnY3MHl5MURXMUdQcjFZcnFpbWxYLWZhenRYQXZ6dlp6LVRqN21kR2M1STcxemtjWUI0NzRnd1VuZURfZ0ZHTE1aeGN3N1F4MXpEeGRWeXR5TnRxcWd5ZXJ0MU5PRFdkRGFWRER4MkF3RDlOcjExYmgyV181RnFNY1NzeXpIVVE3TDhBcTFfQWtZb3FMU244WEVfUk50REFZUnhra0VMZ0x2d9IBuwFBVV95cUxOX0pPVk1Wc3VYNHdBdTQ0YXMxZUdIZHBXYW5obEozcDRTTWpzVm40NnVhOEdMNnJBaHBIbXBwTzdWN3FHUG5QalBYZ1ZSUFdyZWNET21rbjJZaTZVVk1qZUoyRE1wQVEyMDBiTWp4UVNWbTBCZUNDRXBJb1Z4LUdGQTA5OXNwdXlSb2prd2ZnS3VTRHBzSkNMZFFPck9ublZQYU1meEx4UHFuWm94OVl5aEdRbEFvMnFJX1kw?oc=5",
+          "source": "Al Jazeera",
+          "published": "Tue, 22 Dec 2026 11:55:25 GMT"
+        },
+        {
           "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests - PBS",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSEZKZ2hGdnBoTlJxRWEwWVltWWc4R3BtMlpqUDA0cXVKWktKVE1NbjA4cUhweUpIa1RLVC12Wm1NWWR1cWkyNEJJRHk5eDVsNHpMSkZFM2hXWkU5SG5NdTZOdkUxdjEtLVVNRDl1V0hhLTJyZVU5WGU3QzI0M255dFU4OGU2WUxoT2RoRGFLN2tkazZZQ25PTmlQUlBHQTBhYVR3VzRzWlZTTkZUZFFSckFwd3hIMC1JNFNmQ1hpQWlyajNOcHlxQ1hn?oc=5",
           "source": "PBS",
           "published": "Mon, 21 Dec 2026 20:10:34 GMT"
-        },
-        {
-          "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team - NPR",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVKUUxKY0ZROU8wYUZVVFdUOF9uSjcyUlVQZHMzcUNzMzRmc1VsMG15TWF3TGF2S0Vya3BYUTZmT2kzU2tFOFJ2SjR1ei1yVzZRZGFSMG5ya3FIbDJnaXlUZWJpSnphWVlwZDhJakJIbTFPaGQwbzFCa1JYNlNJNDJJUUJ3dmhIc29R?oc=5",
-          "source": "NPR",
-          "published": "Mon, 21 Dec 2026 14:02:39 GMT"
-        },
-        {
-          "title": "U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
-          "source": "NBC News",
-          "published": "Tue, 22 Dec 2026 00:23:00 GMT"
-        },
-        {
-          "title": "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952 - U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmxUWmMxdUNBZHFmU01HVnNfb1NPdUJ2c3U1ZFBKSi1LNVVfUUgwS3JGY1JrZ3BfazUzd0NZQ3R5Y1dQRkZJVTJKaU9jajdSX1VnckQwRXlDQVdDdnlSWnQ4Y1dsZGtZMWI0R0IwYjgxTXhoZzNBOXBiQUQzcmpmWmhxQ3I2TU1BRUhrQl9JTW5EUnd6WnFTZWR1YmtSb1hkbUdLdXBaQkI5dw?oc=5",
-          "source": "U.S. News & World Report",
-          "published": "Fri, 18 Dec 2026 22:41:00 GMT"
         }
       ]
     },
@@ -66,10 +66,28 @@
       "url": "https://news.google.com/rss/search?q=world%20news%20international&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "EU remains the world’s largest producer of rapeseed oil - Biofuels International Magazine",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEk3aWdteU9OOFV2VEIwRC12Y0NkSU9hSWw1a0xhNHFpQjR3S2k3eFZ0ek1MUnlkbjdzdDZTb2Y2OVpIenRyNE5UMVNPa2YxTlQ5VlN4aW4yS1J2Z3RwVGRYQS1uTnNHcHB5TGxZR2VydFlKSjNNYURtNXJCWVFjSllUMDJiUU5zdW90N2VTRQ?oc=5",
-          "source": "Biofuels International Magazine",
-          "published": "Mon, 21 Dec 2026 20:47:36 GMT"
+          "title": "The Best International Films of 2026 - Variety",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VGlLQmZHZjVFOWNyZENBTWoyaGVCUjFWYWdjN3Q5ZTVEU2hKUXJINE93bll6amdNQUl5WEI5MFM4VWVWQ3F3ZElKem5lMUx4SDU2cEk1OGVtY3prR210c1NvMjg4Q3M?oc=5",
+          "source": "Variety",
+          "published": "Tue, 22 Dec 2026 14:30:00 GMT"
+        },
+        {
+          "title": "Attorney Christopher A. Marinello Leads Watch Recovery International, a Global Specialist in Stolen Luxury Watch Recovery - en.worldtempus.com",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb3RVRU5FS0RNWE8yZ1hTOXZ5Z0lrYkxiOHJGOGtncldnMWlhZjFwMFdWUXI4X0ZfeVIxOHlKQTZ2ejFYaGNscm42cTE2ZjVRQlF4a2dCQTFFM1RtcnEzaERPcGtfNVdRYUJYZmNzRDRUNlM0NzhKVnBVVVR5eU16bk5JQV9XQU5qOWx5VGYyYXV1aUZpYnhBcjVIZjFVem1uZ3BmdXpjTmRySTBRUjRKRUltNlZoRU5qSUFqeUdIMnh6MC1rMWpMd2NtVjlyZUhOMldrdXVuM056SDZYcDBwSHhGN3VBRzMzV290eTE3YWJ4bHBVVDlVOHVpVUt2Y2tfbGxEeHdR?oc=5",
+          "source": "en.worldtempus.com",
+          "published": "Tue, 22 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "title": "Morocco Secures 85 Electoral Victories in International Organizations in 2026 - Morocco World News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcHhmTXIwU0VvNTlPM29hVnJDS2o4ZWxhWXQ3QWxJcWlGWC16d0xzTXFTbHRTUm9rRkszbkRKTXdKdjJyNmRTa2Z4a3ZPa1JNcFIzTkU0bXpyLTlTNlJVSHpOSHlycGpzXzlVeVR2SlltRFEzdzdiTmdjUWNvZ2ZORWljU08xNEprOU1EeUwwdmU3WmstUkxuaWJOQmNwODRrVGFhcFVwUmU1YjhnNDZLZWxsQzkxNWFPWXVSMEJmdGhxY3Y4?oc=5",
+          "source": "Morocco World News",
+          "published": "Tue, 22 Dec 2026 13:53:32 GMT"
+        },
+        {
+          "title": "Photos of Santa Claus turning up in unexpected places around the world this Christmas - WINK News",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbkJKaWtoOV9aTjhtRnlaekJuZy1IbG9KM0dOeDJ4SDU5ajk4Wjl2NklublRkZUVYZnJUa1JJTTdfR3NhYzE5RDhpSzlfYUR1blUta3VjTS02SUd3S1pTMFBaZDZVNHFlaFZ0bWdRbDBFVnlLR252ZjBkeGI4cEhPeTNfcExrd2JTVThrb1JRY2NFazBUaUE1TFhOWW5aQnNuVE5RUS1kc1NpY3VGUTIzMVE1blNVdVo0Z0szWHFZOGtwblJZcVRnZWI3SzlfMEIyLS0wQnpKMjJsdk1COVN1eXlwM3E0S0xObmZKblBWbnNIOVRxbXFNbHdWZWpXRV9PTGpIV3Nzb1d0Qjg?oc=5",
+          "source": "WINK News",
+          "published": "Tue, 22 Dec 2026 14:09:06 GMT"
         },
         {
           "title": "UN Official Says Lebanon Needs International Support as UNIFIL Mandate Set to End - U.S. News & World Report",
@@ -78,40 +96,22 @@
           "published": "Mon, 21 Dec 2026 20:04:37 GMT"
         },
         {
-          "title": "World must insist Israel resets its policies in line with international law - Arab News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1d1UnZFMDVkTEZEc3BZbGZZR0RHWFc4YTlHUTVsSFEzMnhpWThieFFVVkwyZzNXV25YNWRmZmZ4WGZidXgxY25SSWlWYW9xREFvb2RGOTQ3LVJ4Q0p2a3YzQ0V4QnRKdHhKNzVlTGh1QTlLd3U4Q1VDS3RVLV9oZDEydFBHYWljRnVOUHl3ZV94SDBNd1BZVVZ3TVoxdk9PY2ttN0RuazhiNVpwblN1elM1R3dmTG8?oc=5",
-          "source": "Arab News",
-          "published": "Mon, 21 Dec 2026 12:36:59 GMT"
-        },
-        {
-          "title": "Sun World International Leans Into Category Trends; Elena Hernandez Highlights More Opportunities for Growth - AndNowUKnow",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZFTzdSazNwUFlIQnVSenFwdWF1YzNXeFBvX2lHMlpoQ192UHVhNUZsdHB4SUMxX2xWMmJwVWxZLUxSaHh4clB5UW1mR0JGV0xDTlZWSTd3T3hWdUZHR0ZwdlpyR0NaT0NTYlNESG1udnMybC1DNXFfQTV0V1dKWE1EdEY1d3Zva25WdFVDcGZiRWFYYnRCVXBkbHdnZGlZeXNYZXZBRklncHNCeDM2cmJyTTFPWHJpLXBzaTBrLWpwNm5lQjFrVzhQTVNCdw?oc=5",
-          "source": "AndNowUKnow",
-          "published": "Tue, 22 Dec 2026 04:48:13 GMT"
-        },
-        {
           "title": "Protect College Sports Act’s international athlete limit could dramatically impact several KU sports teams - Lawrence Journal-World",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc2pqTE5xdHRhOFlwMzRyTmhZei1EdnBNeEhoc1k1TE8zeloySnUxMkZON0pqeEtreFJzQTlhOWh2TnBqMXZxWmlwY0xtbFpJRmFyVmxrb2VwOWJFN2gtNEk5dklnSF9IVkk5T1AtY1RvdmlZM3Y0WkNheWg3LVYtZmUzbzBRVlRsODdQa3F3TjRXaWJEMUhOVXNzR1BzQU1UMG95YU5pODNGd0lmSmllWGNIY194MnVOUFRnRmdJZ1BuOTJBbFA3NU5XenNYQm1ZeXRLQ1NSM2JGOWVXN2RLUVlLUlA4TFg5ZEtnUmg5SjZxdw?oc=5",
           "source": "Lawrence Journal-World",
           "published": "Sun, 20 Dec 2026 17:09:00 GMT"
         },
         {
-          "title": "Serbia seeks international help to investigate blasts at an explosives factory - KSAT",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFZMb1ZsQjBxOU9zbUFBbkh3TFF1T3dkb0traXhKUFpXMFI5eWRrRFptMEowUm1zdUVxeVVlTHFmdmhySm5oWlFIQVVrcmVUUE80azVveVdRcVd2enNHQW5DZmp5bzN6V1d0SFNqczBkUkZGUjVVSERGdUpmRWQxU3d1ZUNLODUwdVBjVTFYQzhtV0hULXQyQkRjYzZiNUFZYjRCY0RqSG1adkZUeFJwYTlscmZ5bDl5RFhqdkprQQ?oc=5",
-          "source": "KSAT",
-          "published": "Sat, 19 Dec 2026 18:44:00 GMT"
+          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan | UN News - UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rTnlweDJNRU1SNk9CMHV5OVVacmo5d0FLVF9PWlRUWnBGNkF0RnY1bnR2QUxIS3B2eng2eWxDZHQxZV9jZWJLalh5TXlaalRILWN3YllWQQ?oc=5",
+          "source": "UN News",
+          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "Air India files police complaint against staff over theft of safety-critical plane parts - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5",
-          "source": "Reuters",
-          "published": "Sun, 20 Dec 2026 10:44:00 GMT"
-        },
-        {
-          "title": "BLS International Strengthens Its Global Footprint With Technology-led Services - BW Marketing World",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEkxUGpHUXhtWndZczlxZm9EQ0REQWpXUjNLZFlwRFlleHJCN1YwMEhtMUwtUkNzZ3ptbTRLR19CNHFjSDR1LW52ZlEyai1tSENpbUlHc3hyRWRNdEVRNVpCa3d3Slo2MEtXcGZhU3lESzZ4dkhRaWt1bUhNbWYteHJEbURMcXNzZm9fb1hmVUdteUJ0WjlLS25pUTUxeDg1Z1hSZjZwd1l4Tml1X3NQdFdNNDZqLU5HeE5ISno1NG5VVWNFVWc?oc=5",
-          "source": "BW Marketing World",
-          "published": "Tue, 22 Dec 2026 06:42:35 GMT"
+          "title": "Serbia seeks international help to investigate factory explosion - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5",
+          "source": "BBC",
+          "published": "Sun, 20 Dec 2026 02:00:53 GMT"
         }
       ]
     },
@@ -130,12 +130,6 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43RGQ0VVRIV2pTaG5fdGFQNU5kMkRBQzltQWxDa0JMVjRrcWpKZVNzanRaUDZjY2YyeXp0eVhMSDIxWHFVT0lxeXp0RklwZDZadTdvY3NrSmNjZGNsbGthd0ZEOUMzY0RyNTBjWkh2eXhOQQ?oc=5",
           "source": "Cat Country 107.3",
           "published": "Mon, 21 Dec 2026 13:49:00 GMT"
-        },
-        {
-          "title": "Atlantic City tops Christmas destination rankings by Special Needs Care Network - Shore Local Newsmagazine",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFVtaUJRVzMxbDlQeHFjeU90RDRvSTdISVJ1bEdGUEhpMmhfUUVhamh5c3pobGRFVzB4a1d0Y1hSZmI0ZDNPR2lyc3lweVhWakZPR1ZkOTU4N0tucEFyTDU1Q1ZIRVBaSlJoMGlrZEhTdG9xenNjWXFMOTNLUll2Q1RJdkh6Z0doWWZpdm1MLXRxUDhxdFR6UExkby1YdFpZTEUwZXBLUkFBcWc?oc=5",
-          "source": "Shore Local Newsmagazine",
-          "published": "Thu, 17 Dec 2026 18:20:53 GMT"
         },
         {
           "title": "Atlantic City Beach Erosion Leaves Under 10% of Dunes - SNJ Today",
@@ -157,7 +151,7 @@
         },
         {
           "title": "Video shows how fast Jersey Shore floodwaters rose on Thanksgiving - NJ.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEg2VEtZTmVzdmFMUmp4NXliMTFqWEJtd3hsaTVvSllTdmZIYmQwVDktMl9FSzhjLVRCT3hqYm5rQl80M1ZfVEZHeWxXTWRFUmdiUUNINUM3NUtIbV9YNThTQmdkeWhhaXI2N3BqRHFEcVJpV0pIdFJlcnI2MXkxakROUU1jTUU5ZHZkaVVQQzFMZlIwdkNhWjR2RTZQQ0p3RGxnRWZR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEg2VEtZTmVzdmFMUmp4NXliMTFqWEJtd3hsaTVvSllTdmZIYmQwVDktMl9FSzhjLVRCT3hqYm5rQl80M1ZfVEZHeWxXTWRFUmdiUUNINUM3NUtIbV9YNThTQmdkeWhhaXI2N3BqRHFEcVJpV0pIdFJlcnI2MXkxakROUU1jTUU5ZHZkaVVQQzFMZlIwdkNhWjR2RTZQQ0p3RGxnRWZR0gG6AUFVX3lxTE9lNGVTVDFyb1BONGhEdG1Na0VPZ2U3TkdBbGlqb2V1a0d1dkZHV2pLZDlGV2RYWXRsbGNsZkx4TkN4UDNITEtUNlZLNmt3R2hLeUk3dk5XS1hTOU9JZ21xYWsyRjFqZzBaakxURi12Y0kxR09BWXBWQ2lFU3B3QzdwVDItRUg2UGFtR1hzbDhTX0JvWG40YnNkWGUzZU1rbFd1Nmh6VFl5UUhVamdUc19qVG1rZEhxZWZEUQ?oc=5",
           "source": "NJ.com",
           "published": "Thu, 26 Nov 2026 08:00:00 GMT"
         },
@@ -166,6 +160,12 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGFxUmxxR251aGNteWdZaWZSWjZLQ1U2OHNDZURUOVRITzk2S21LTUZLdllTS3VxWE5qZnJaQUMzMmQ1c2lYMEc2VUhIV1ZTUEI5ZEVyVGV0cDBUenFSN0dFa3UwYUQwaGpqRGxZeld1NUlfU19RNUwzRmFhcHpOdEFzZU1mbkVRMzRXck5NZWVnQW1OcXVoWnBtZDlOck0?oc=5",
           "source": "Patch",
           "published": "Fri, 02 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "N.J. state of emergency: 8 counties brace for nor'easter - ABC7 New York",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkRJOFI2UUpWcU1zbFJrSndGeE9kalFBaWo1SjhPSTItMndzREhsU0J1Um80S3FmM1hBMVNDV0wwVEFBM0w1RFdpM2tVNmFnanZoMTdPUmkwTERKYzcxeURfcVdjQ3lSZ1FUSXoxdmkzcEFSak50OEpYam0yM25laTNMaWdWZTg2SXRPMXkxcWkyUTZNSTU3MmhZaDBsWS1zbDVwUkxMT1ZqbkI5R2c1S9IBtgFBVV95cUxQTHBXTTdCRTdWSWVkV21CNTlHbkZraTl5TG1Ob3J1bXZSNzN4czlMcmRFUHpCNjhscUxibEFCUm1pSndGYzYyV0tJWFh6TkhNSmdJTmlRMnNjX1pDSl9TV3pIR2ZNTHZ2bkhuM2V5UGxzUnJlam1CZVlKVHdxU2prWThDSHNCY1dUMDVCVWNmQllOeG9OU2FlSE9DT2E4VFhEdk1jMjhQellTY1pqcU1UYjNJdGhNdw?oc=5",
+          "source": "ABC7 New York",
+          "published": "Fri, 25 Sep 2026 07:00:00 GMT"
         }
       ]
     },
@@ -228,6 +228,30 @@
       "url": "https://news.google.com/rss/search?q=public%20health%20CDC%20WHO%20health%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States - Centers for Disease Control and Prevention | CDC (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTOF9yVFdhVFJIRWhSalF6dm44WmFrWW1RVF9UNkdmekEzbHFVbnJTUVlQRnhzRjAyRy1jX2ZUNnlFd2VXQXZzbVVDcUlZcmw2b055S1FqQ21saGZxdEE?oc=5",
+          "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "published": "Tue, 22 Dec 2026 03:27:05 GMT"
+        },
+        {
+          "title": "Breaking News: The CDC has announced a plan for the U.S. to regain its measles elimination status after losing it last month. The plan, which could take years, includes boosting vaccination rates and restoring trust in public health. https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html?utm_source=facebook&utm_medium=social&utm_campaign=dhfacebook&utm_content=app.dashsocial.com%2Fnytimes%2Flibrary%2Fmedia%2F764789638&smid=fb-nytimes - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1czQWsyaVhNNHVBZ3o2dmMzMkhkQnZYWF96SHNpeHBhTG9LaGYyaHBOMTNwTWQ0bUExaDhBSF9VVUc3NFBHZnVzdWZCN3puTWc1YmQwR1BKTGQ0Y2hMd2dwUG1DX2UtenJuSHAxNEdFMjc0S3RzZTdueHZiV2hlcEdTX2d2dmVsakttLWZ4ME05ZHplOGc0a05lOXBjUWlUTW84YnFyV21LOUlPdmEzNkVwcDk2ZTZ5R2kwWVdtMUEwbU5PbVFjaElXOWVBOEl5eWFNXw?oc=5",
+          "source": "Facebook",
+          "published": "Tue, 22 Dec 2026 16:48:33 GMT"
+        },
+        {
+          "title": "Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system - STAT",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTc5RDdqSHZVbDdvNWhFVmNTa3dRYVZPMExtSnozUVFkN3d0ZWZTTXdqd2xFUEk5VXdwM2E4a21OZlRBcUMyNUtOY3AtZGZtdnpQeTloT25BeXo1bGRFLVRndl95SmlTajlhTDlWNkpBT0hsUF9EZmxxd0NXeUdhdnV5dFhYMDZqNXhyNmJEdVh6aUlRWFVHejAzNjZQRzNGQllxRk9UbDZwU1NLcVE?oc=5",
+          "source": "STAT",
+          "published": "Tue, 22 Dec 2026 11:03:43 GMT"
+        },
+        {
+          "title": "The US lost its measles elimination status. Here's how the CDC plans to regain it - ABC11 News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEpkNEU1N1dBZUVBaGlKRGlmSnJRRHU2S3h3QndMUjI4UXh3cm5ZU1dWaDdpT2hOTDVZa3YxY2hubFRFbExabklXVzY1VWdlVUNON0t1NmJnVHg5NzlkZEw5cjNrbnNacW5HOVlvOW1ndUdKMF9sQjRjU1ozU0twNThOZUhtTWpla0NFbVczdTVtNlFNZTNqLWsyYnphQW1LWjBNSWU5cDM4OHg0YWx1UUFZZmFSR0dzRjZZNUJfcXFjaHFlcTh2S1FlU1NBMXFTUVEzcS15Vkw?oc=5",
+          "source": "ABC11 News",
+          "published": "Tue, 22 Dec 2026 16:40:56 GMT"
+        },
+        {
           "title": "Reinstatement of Staff at CDC’s Office on Smoking and Health Is Great News for Public Health - Campaign for Tobacco-Free Kids",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWdSMzRVVDJib1Y4S3ZfYWltalRjV1pPOXcxb0tsQWpRd2pHOFZpSHJJLW9EREs4MFNObGhCa3hHMENWa2xKSlY2Vm5KV0dmRVh6NGFEcDRXWEpiOFZrOTdYT1VwdUxiQk83Mng2Rm1JcmdTRllNdzlTNFRzYTFncWt1OVE1X1JfQ2cwSnk5VEpVYmZsUmpTY01NYjFUZWtMa2l6clplMjRHY1o0UVExSHFESXNHb0VaelcycHBuclJ3QjJHQk0zUWdpZXlzZDlreGV5NGJKS1ljR0p6a0hTTHdPaw?oc=5",
           "source": "Campaign for Tobacco-Free Kids",
@@ -240,34 +264,10 @@
           "published": "Tue, 22 Dec 2026 03:51:00 GMT"
         },
         {
-          "title": "Africa CDC Communications Chief Takes Leave, Condemns ‘Witch Hunt’ and Culture of Fear at Agency - Health Policy Watch",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUtxR3d4WkVRVDNvNG5faVRlV0FnMHAwTXo0QWZBcWw1cTJQYld2Zm1nRktyQmk0RktFOWkwbkdQZ3d4bjZfWXJIWnNBbnRUZl91VVBKbEZsT0l2YzBjd3lYQmw0R0M0ZG5zTTZtWXBnZXp2STVmX3pXSEtRN3kzNUJja0U2b0FNYkxNYk8zSERSOXE3VmZqTWtHUUxINkdWYUFDbWpTRjRocUw5V2VqdUFKa0UyNnJiRC14RUhZUGE5NjMw?oc=5",
-          "source": "Health Policy Watch",
-          "published": "Fri, 18 Dec 2026 14:11:15 GMT"
-        },
-        {
-          "title": "CDC director announces some laid-off employees are returning to agency - Federal News Network",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1RHTUpQMmVYdnN3VzhEVGp5bHRmTE1UOERrYnJDRjhWRW1jVWVBMGRBQjIyVnhLVThnUlpzNVhNQkhIYmszb1BJeF9GOFJDZC12aTB3VXhKcERudjZXMWhFdVJReHlZYVBrRTJVeFk0MUxyMWFYa2I5UkJyd3UwTTQwblUzV2FUdDVHeDBZQ2xVVlVYMUlrMFh3aWdrUWVab3J0dmZaT2RoNmdxb1BIUEJMbU1nMUJ2R1h5cQ?oc=5",
-          "source": "Federal News Network",
-          "published": "Fri, 18 Dec 2026 16:47:58 GMT"
-        },
-        {
-          "title": "As measles cases close in on 10,000, CDC begins work to regain control of the virus - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN09FTEMzYlllc3pxR2J0NFNUb2FTbnIyZlUwMmhsTEFwOWhwcWUwVE9tNjBmYzlJdHlwWU5YMjhqV2pEVWFOT0VUeGEwN0hLVTB0b1NJZUxTbTQ0MEdnemZtZktJYTE3OTFiMGdnS0d0bHowTzJ0WUNJd01ndENmNWZIaVRqSEJReXhHUi1GOWNPaVFOYWc?oc=5",
-          "source": "NBC News",
-          "published": "Fri, 18 Dec 2026 20:40:33 GMT"
-        },
-        {
-          "title": "CDC issues advisory urging healthcare professionals to recommend measles vaccine - American Dental Association",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd2xwckNLRlg1dFhlNWV2Slo4VU92MmlEYkZvWjFMZDg0V1VTWDdJTnBFM3dwaTNBWWs3Um9sVkEyQlRnMXNsazBMZjdyR2k3NENWbTE1OXlPajRGRVNialpaRGJxTVNiU1ZVeUNScERTRlM2MDA1aTNieFpjV1AzYkxwRkpNclp6RzVWV3BGQ0hOXzdDdUpmdVZWaURVQV9yY0xnNEtrQWVscHNfV0FrMDlldFNyYVFOcENwY0k1YVVKdjN4YjJv?oc=5",
-          "source": "American Dental Association",
-          "published": "Fri, 18 Dec 2026 19:46:48 GMT"
-        },
-        {
-          "title": "County, CDC Release New Findings on Tijuana River Valley Health Impacts - San Diego County News Center",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY19Zd1FPQ0xlRUUyRTc5V1FfaEVWRW11TkFtZzdMYU1KcnNPSWtUM196a1dGQ2FNMk8zY09uNy1wTnc0bXpYWFFEVkZldlFvNGdvRjV3UzM0ZS1QdVM3NjNlX1VDWkpLdlcwVHBKOEowaFJWajFwUi04d3RaNERTdTV4ZDZOYVBmZmFqYm9XOXN6ZWFCbGpPSG4wNWk3eHlBelhzNV9QY9IBrAFBVV95cUxQaml5WUJDckNmVWw3R3YxQkVNa05kd3JWNWpSQ1BYbm42T0owQjB0UThnei15UjJJVjZBRkRHemhoOHBidlFEMlJEQkNUU1dnakI4YUtWcU95S3BKRGh3S21MeEwzTkdDSmFOZ0pkZ09aOVNaUGstb2pEVEdQUGR3QnZmVGRzSGpoLTRfQVpFN1ZMMWxKNkI4UXE2WldZdzQ5TC1XSG94VEVyU1c4?oc=5",
-          "source": "San Diego County News Center",
-          "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+          "title": "CDC warns of increasing spread of newer monkeypox subclade in United States - Baltimore Sun",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHFiUFdKM0ZiT1hsRzZsOHQ3YkpQeEwzdUtVZkhxUUVZM1BVa2tENVpMNlh2aFZ3eEM1U01GY2ZwXzJjdGxpQzB3dGo4aElSdnJYVDBRVGlLTFlFMnZYT1NHOFloX0dCZUlzMzMwMGJ1UktJbTlJNEdMVE9heEVEbWpxdnRBbHM2SFhkdFZuNkJNdjhKRFhxRkJYUjNyZ3ZqTEt3d1pXb01RQWtPaWFNUVg1eFdkOFk?oc=5",
+          "source": "Baltimore Sun",
+          "published": "Tue, 22 Dec 2026 13:21:08 GMT"
         },
         {
           "title": "CDC issues health advisory after two more U.S. measles deaths reported - American Hospital Association",
@@ -279,7 +279,7 @@
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 30,
+    "earthquakes_24h_m25_count": 33,
     "largest_earthquake_magnitude": 5.5,
     "largest_earthquake_place": "54 km W of Atka, Alaska",
     "local_nws_alert_count": 1,
@@ -287,17 +287,17 @@
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 9.4,
-    "significant_wave_height_m": 0.58,
-    "wind_wave_height_m": 0.08
+    "ocean_surface_temperature_c": 9.5,
+    "significant_wave_height_m": 0.5,
+    "wind_wave_height_m": 0.02
   },
   "environmental_health": {
-    "us_aqi": 29,
-    "european_aqi": 30,
-    "pm2_5": 10.2,
-    "pm10": 13.0,
-    "ozone": 40.0,
-    "nitrogen_dioxide": 16.3,
+    "us_aqi": 37,
+    "european_aqi": 24,
+    "pm2_5": 4.4,
+    "pm10": 5.9,
+    "ozone": 68.0,
+    "nitrogen_dioxide": 5.7,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
