@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:53:38Z",
+  "generated_at": "2026-12-26T00:05:32Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -24,22 +24,10 @@
           "published": "Wed, 23 Dec 2026 18:29:17 GMT"
         },
         {
-          "title": "Trump says weighing whether Cuba military action necessary: NBC - AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGJBQXdMSjN3UW93VGpnVDdlNWxZbVVwdWg1S1lYYi1KSXlrT25YVzdPYzFFc2tHM21UQmFsamFFM3lRUmEzajNleVhXZHZTVXhFTzU3OERFMVFQRF9LUUNVaFBXU2kxWnpMMmNkRWtNSjIzT0F0aWNwaE12RG1yWGM3UzNZbHdES0o2NmxR?oc=5",
-          "source": "AFP.com",
-          "published": "Thu, 24 Dec 2026 23:18:00 GMT"
-        },
-        {
           "title": "Honduran National Unlawfully Residing in the United States Pleads Guilty to Trafficking Fentanyl in Portland - Department of Justice (.gov)",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMlhpZTNkOWNsd0xiaEtJcVBMNEVwRUJkU21EMUpEU3F6TURfdDFmZjJkVFFKUGxKYnlYWTc2QkliUGdaVGlXZzhxSWdGM0paWGg5RmtiY2tFUUh1bS1aeTZtcDhsNm5OSzJueFZGWmlJUkl0NnZ6anctV0lZQVlDdUt2N2E5elozUFAzbHlONk96SERCd1RBQUQ2a1FPNGRVZUNPOXktOTdyQnV5eG9FYlNWcU4xWmpZSm1wRzR3?oc=5",
           "source": "Department of Justice (.gov)",
           "published": "Wed, 23 Dec 2026 00:04:51 GMT"
-        },
-        {
-          "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDZZUm80NC1LclJkSkZPTmgxQ1prRmU3Q1Z4c2xmcXVqa3Z6RXl3a0J6b3NiWkxlZ1JSRFhBRmNiUjh6aDRqZk9UOFpqMmFLWi1RWlpOVHY2Q2huSkhDaElBalV1M1dmMjVVcVlCZ3MxUFU1SWlNMHZNNk9lTjYwaFN4U25QUjVDQzJzX1QzOE1BLXN6?oc=5",
-          "source": "CBS News",
-          "published": "Thu, 24 Dec 2026 23:13:00 GMT"
         },
         {
           "title": "2027 U.S. National Junior Team Roster Announced - Team USA Hockey",
@@ -58,6 +46,18 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcThTMVo2WDlWMXF0aGRtb3hORjM4R0daQXJNODhhM0htYm15cTdrNkdTNlZVN3lwZUpSVkNkQ29IQTdMd0JzNFdBenk0Q2lTQ0xyUzJDODZaT21FR2pXbkU5b0NkV290UXJmS0NSWkhUdzE4bFJES292TFVVdHhvMDYtQlgyTGgyU0ZRQkNTWEJXN0hseHRzSTJDSFVKRTFldWdUX2h6Xy1Qd2Z5MmxhUUU4c3hOTXkybWc?oc=5",
           "source": "U.S. Department of War (.gov)",
           "published": "Thu, 24 Dec 2026 15:27:56 GMT"
+        },
+        {
+          "title": "Trump says weighing whether Cuba military action necessary: NBC - AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGJBQXdMSjN3UW93VGpnVDdlNWxZbVVwdWg1S1lYYi1KSXlrT25YVzdPYzFFc2tHM21UQmFsamFFM3lRUmEzajNleVhXZHZTVXhFTzU3OERFMVFQRF9LUUNVaFBXU2kxWnpMMmNkRWtNSjIzT0F0aWNwaE12RG1yWGM3UzNZbHdES0o2NmxR?oc=5",
+          "source": "AFP.com",
+          "published": "Thu, 24 Dec 2026 23:18:00 GMT"
+        },
+        {
+          "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDZZUm80NC1LclJkSkZPTmgxQ1prRmU3Q1Z4c2xmcXVqa3Z6RXl3a0J6b3NiWkxlZ1JSRFhBRmNiUjh6aDRqZk9UOFpqMmFLWi1RWlpOVHY2Q2huSkhDaElBalV1M1dmMjVVcVlCZ3MxUFU1SWlNMHZNNk9lTjYwaFN4U25QUjVDQzJzX1QzOE1BLXN6?oc=5",
+          "source": "CBS News",
+          "published": "Thu, 24 Dec 2026 23:13:00 GMT"
         }
       ]
     },
@@ -66,10 +66,16 @@
       "url": "https://news.google.com/rss/search?q=world%20news%20international&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - Catholic World Report",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVg3T1Itbjg4THFqZFRpT2ZPUkFfZ0NsUlRzdklIWFZnMDBFUkpZTk5PUjJWNXRRS2Y4anBmMFdDMENhUl9DOTdsd09RZzRSazlRUi01dEN0WWtmNXdDRUhWYmFBakFPcmJiU1VyUnhrSU9wNW1DX2EyTU45N1VOUXdSZmplZGozYTdYYXpfTEk5VTRqRmxYMmpDNE41UkVUaVBOT0RSd1UyN1lOc1hHWGluckRjMUl6R0h0eWs2NHMtLWIydkFsUkFLOVgwQQ?oc=5",
-          "source": "Catholic World Report",
-          "published": "Fri, 25 Dec 2026 15:51:19 GMT"
+          "title": "The biggest international news of 2026 - wng.org",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXbjc4NF9UeVI1MUxBS01PWlBROUdST2ZrN1RSRWVCd2lMUGVjNThlZTQxd2NCOWVDVlVENU1acWRxWGxOYzFwb044eDlSVVZoUDVsaV8zM1oyMGNnSkpEYTkwV0JXeEpkTHJlcm1RTDg2X0pidG11RC1rX3FaRDQ?oc=5",
+          "source": "wng.org",
+          "published": "Fri, 25 Dec 2026 18:51:00 GMT"
+        },
+        {
+          "title": "Urbi et orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - EWTN News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUdHLWRHNzVCNGt1ZkczUzl0SnkxWE5qZkpUQjVIZnZtdk51RWVrSU9qelZ3ZVA1OG1RbmhXVGNLX3g5WXN1c0hVeGdScGVLMnNwcmFzMmhIQ1pEaXN1b05iUWdJRlJLbWh6TEMzeFowNWxnWVhuWFpOZ1lZZks5VlZBakVVSkYySXphRlYzb3dSYmd5ZjNIbm9ESm11d24tVkhPZU51M0ctWVNXaGJDYmhrV3lZa256Znc?oc=5",
+          "source": "EWTN News",
+          "published": "Fri, 25 Dec 2026 11:25:00 GMT"
         },
         {
           "title": "Russia Strikes Kyiv Offices of International Committee of the Red Cross, Ukrainian Minister Says - U.S. News & World Report",
@@ -78,10 +84,22 @@
           "published": "Wed, 23 Dec 2026 19:16:40 GMT"
         },
         {
+          "title": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world - KPAX News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXc4WEc3TXBzQUpZVldqRHlaWU05cklLU2NkZ2hjYmNxYWhLUDBMWjh4NFRxRHRIX2poUG14UlpkbXg3RlhVYVJuTnFZMzhqX3FCSWZPQlV2bjZ2VzA0MEY2TXBISUNlaFhNYkw1TlRQNmd5TVVhVTQxSlhUV1lldko0NWkyWHdVOEQyLTV2bjNSWDQ0LVdaZ1dPTGhhOVJabi1GZlJlUV83enhhVEZiR3I5X1JRQVNLeXZobDlaR2VSWmhHbHF2QnZuUTZ1ZXRaQkgzVw?oc=5",
+          "source": "KPAX News",
+          "published": "Fri, 25 Dec 2026 20:51:25 GMT"
+        },
+        {
           "title": "The Changing World Order: International Law, Diplomacy and the Role of Youth - UNU | United Nations University",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMldpeTRjZVF6cVNLNi0wbDVZRHZ6SG8zQnJOSUdoY3JfcXdhcUtic2w0Vm9LaWRObU90VXNwQ1E4dTRoT3NqZ1R1NW1VQzZZQWRRc3dDSVI0SjF1dFJFNnVVLVdXRVNYSzJuNmVDZnV1ZmpoUGFyQ2xQWGtOVGpTTlZYYS1JRjFKY2RGWnJ1Mlk5RnhfT1JPRnBWRjFsbHA1?oc=5",
           "source": "UNU | United Nations University",
           "published": "Thu, 24 Dec 2026 17:05:45 GMT"
+        },
+        {
+          "title": "Joy to the world does not require empire - www.christiandaily.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGF3X3lVQ1kwOEN1RThLWGJEeFVZSWhMTlJMUG5XVTBxT0NnVVp0WHpCTmZUZW52SDI1ZHdFSjhqdEkyOVE4OGg4dm0xNDY5a1ZfYTNCdk9ONkFmcjZCOXV5QU5mWERCYVZkWjJKUENaYjk0V25uazI3R1BySjNETnh3?oc=5",
+          "source": "www.christiandaily.com",
+          "published": "Fri, 25 Dec 2026 20:51:35 GMT"
         },
         {
           "title": "Pope Leo hopes 'peace of Christmas' will spread around the world - RFI",
@@ -93,25 +111,7 @@
           "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
           "source": "Reuters",
-          "published": "Thu, 24 Dec 2026 17:06:54 GMT"
-        },
-        {
-          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan | UN News - UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rTnlweDJNRU1SNk9CMHV5OVVacmo5d0FLVF9PWlRUWnBGNkF0RnY1bnR2QUxIS3B2eng2eWxDZHQxZV9jZWJLalh5TXlaalRILWN3YllWQQ?oc=5",
-          "source": "UN News",
-          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "China vows to retaliate against US chip export controls - International - World - Ahram Online",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWRHbjBHcGdlM1hlc2xtOWM3QjRyeXdFSzcwWVd5WHltckltc2RDNks4NVNRVWlZNmZ0TzFXM01JZklYeGZhMkF3MEtDdkZCb2pvVmNHVTVoWldXVk50TExxN01GTkd2V2N0ZEwwWXlHRlBWdHRhVWtIVDhtcm1DcFczZDNNenAtLUVHYU1OMFVJM0stVzJyQ2NmWGtTSVQtQzE4bnlCT0ZWWTlfMlE3UlVn?oc=5",
-          "source": "Ahram Online",
-          "published": "Fri, 25 Dec 2026 14:52:43 GMT"
-        },
-        {
-          "title": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing - News4JAX",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2ZhVlo1am5rWm50Y1NQd3d3T1NHeTEwakkxU1Y5UUhOTHhPY2FqWjVaQ3ZSNjhRR3p3OUloVi1DTjRZdDlhdWdFOUUxM0cxUE5XYnc0MTAwSkRiYjVCY2NwakhsTXo5eHpyNFN6MG5RbkR3by1KQzlaRjFPa3BxTTMwanJtXzEtdEpjSEF5QUlWVFE3aWhCdFBNSEVzSmVkMFBCU19ubWdFWXpIczBWUXlYMDlVMUpxUUx4Vy00Vk1KV0dIMFRGQmFrS3NVbVRtWER2elFlQzZtRnI1X2dLRmtR?oc=5",
-          "source": "News4JAX",
-          "published": "Wed, 23 Dec 2026 12:47:43 GMT"
+          "published": "Thu, 24 Dec 2026 08:53:41 GMT"
         }
       ]
     },
@@ -138,7 +138,7 @@
           "published": "Sat, 28 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Nor’easter hits Philadelphia region, bringing high waves, coastal flooding to N.J. and Delaware - WHYY",
+          "title": "Nor’easter hits Philadelphia region: N.J. and Del. see high waves, coastal flooding - WHYY",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkM2QTlUbmIzX2wwZElvVXBBeVkzbW54dXYyVF9COXdTR2dXdmV6UUUzSHpUQTRYMVNHakxoT1Ftb1hKSXp3czJoSDZVbHkyR21KSGQzVGpBTG0xdkhmamEteG9fSHk2dFFLX0ZoUjlpTXJiN01idmFFTFZaRi1aNUdUNGFPTUZndUlTdDBPankyellRQkdmblF3TGxZUmdOYUZKa0xR?oc=5",
           "source": "WHYY",
           "published": "Sat, 26 Sep 2026 07:00:00 GMT"
@@ -234,12 +234,6 @@
           "published": "Tue, 22 Dec 2026 21:11:10 GMT"
         },
         {
-          "title": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTOF9yVFdhVFJIRWhSalF6dm44WmFrWW1RVF9UNkdmekEzbHFVbnJTUVlQRnhzRjAyRy1jX2ZUNnlFd2VXQXZzbVVDcUlZcmw2b055S1FqQ21saGZxdEE?oc=5",
-          "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-          "published": "Tue, 22 Dec 2026 00:01:51 GMT"
-        },
-        {
           "title": "CDC issues health advisory on increased domestic transmission of monkeypox - American Hospital Association",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzUxSnZyMFRwUmxKbkVVSnh2dGtEQ2l5TW9ycGVCcTBhRF9zSmF0THJwblcyR25ZY3JCWTg3SzR6d3ByVGdPTXpobzdhNXBFX3Z0QVEtc2xwRXQ1X21uOUt3b2JJek1VdHBGa1dOTTNwUUlQdENfamszNFpiNGgxR2FOOERfTWxtS2lYYm9DcGNqajc1UnhwRjJJVWNaMnF2aFU3bTlzS2JvUGg5eGdxcktrbw?oc=5",
           "source": "American Hospital Association",
@@ -250,12 +244,6 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
           "source": "The Hill",
           "published": "Thu, 24 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
-          "source": "The New York Times",
-          "published": "Tue, 22 Dec 2026 16:09:59 GMT"
         },
         {
           "title": "Doctors say no cause for major concern after CDC issues mpox health advisory - ABC News - Breaking News, Latest News and Videos",
@@ -270,34 +258,46 @@
           "published": "Tue, 22 Dec 2026 18:16:19 GMT"
         },
         {
+          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
+          "source": "The New York Times",
+          "published": "Tue, 22 Dec 2026 16:09:59 GMT"
+        },
+        {
           "title": "CDC unveils plan to regain measles eliminations status in the U.S. - NPR",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmR0WjY0UFk0N1ZQMUZ1bW1tcUdzZnRBSkNxNkhaVGZhZlNQWFFZTEhUMm9QMEVZTlpwRUdmX0ktWDRCanhXQ3o1cFFGMXE2ejZkd21BQmtlMUwxc3pEVUFTZTk2Wlo2WWlWc1lrS2g2b0dPOGI0LThleldNVVU5VGRfUWU0ZE9RUzZQT3hKUENSWTlFRDlaU0tQU2pIcFdZcFphaWxERWs5Nm53YUww?oc=5",
           "source": "NPR",
           "published": "Wed, 23 Dec 2026 09:41:55 GMT"
+        },
+        {
+          "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
+          "source": "STAT",
+          "published": "Tue, 22 Dec 2026 17:08:43 GMT"
         }
       ]
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 37,
-    "largest_earthquake_magnitude": 5.1,
-    "largest_earthquake_place": "173 km ESE of Gizo, Solomon Islands",
+    "earthquakes_24h_m25_count": 51,
+    "largest_earthquake_magnitude": 5.5,
+    "largest_earthquake_place": "199 km N of Palu, Indonesia",
     "local_nws_alert_count": 0,
     "noaa_space_weather_notice_count": 66,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 9.8,
-    "significant_wave_height_m": 1.78,
-    "wind_wave_height_m": 0.74
+    "ocean_surface_temperature_c": 9.7,
+    "significant_wave_height_m": 1.52,
+    "wind_wave_height_m": 0.56
   },
   "environmental_health": {
-    "us_aqi": 26,
-    "european_aqi": 24,
-    "pm2_5": 5.1,
-    "pm10": 6.6,
-    "ozone": 68.0,
-    "nitrogen_dioxide": 2.8,
+    "us_aqi": 43,
+    "european_aqi": 25,
+    "pm2_5": 5.5,
+    "pm10": 7.5,
+    "ozone": 69.0,
+    "nitrogen_dioxide": 3.5,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
