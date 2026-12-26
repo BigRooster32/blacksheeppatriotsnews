@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:05:32Z",
+  "generated_at": "2026-12-26T05:59:09Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,28 +12,22 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Why are tensions high between the US and Cuba right now? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
-          "source": "BBC",
-          "published": "Fri, 25 Dec 2026 14:55:53 GMT"
-        },
-        {
           "title": "Wyttenbach Named to Final 2027 U.S. National Junior Team Roster - Quinnipiac University Athletics",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHpLUHpRclk2VFRQNEdOU2owcW1Idnp3YlN1R01CZjV3NmpJSnBBSXFGVlBudVJGZWZzMjZKY2hNclFrX2R3ZzVkNzRHU1FDWXh1Y2lnYnJJclB2djFRLU5Vd1dCYVBFckIzemozcHZHYTR6Z2RkVkMwNHRFMUItbUxDZW5LU282R1M1cWVrS2dycEt4ZTRMZlNDdTI5R3hja3R1MmdxV3NOdjdvTjhodzRDZTZEdw?oc=5",
           "source": "Quinnipiac University Athletics",
           "published": "Wed, 23 Dec 2026 18:29:17 GMT"
         },
         {
+          "title": "Why are tensions high between the US and Cuba right now? - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+          "source": "BBC",
+          "published": "Fri, 25 Dec 2026 14:55:53 GMT"
+        },
+        {
           "title": "Honduran National Unlawfully Residing in the United States Pleads Guilty to Trafficking Fentanyl in Portland - Department of Justice (.gov)",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMlhpZTNkOWNsd0xiaEtJcVBMNEVwRUJkU21EMUpEU3F6TURfdDFmZjJkVFFKUGxKYnlYWTc2QkliUGdaVGlXZzhxSWdGM0paWGg5RmtiY2tFUUh1bS1aeTZtcDhsNm5OSzJueFZGWmlJUkl0NnZ6anctV0lZQVlDdUt2N2E5elozUFAzbHlONk96SERCd1RBQUQ2a1FPNGRVZUNPOXktOTdyQnV5eG9FYlNWcU4xWmpZSm1wRzR3?oc=5",
           "source": "Department of Justice (.gov)",
           "published": "Wed, 23 Dec 2026 00:04:51 GMT"
-        },
-        {
-          "title": "2027 U.S. National Junior Team Roster Announced - Team USA Hockey",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BNXV2R0pwRGNfTy03VjZFMDR0WEZ0dDBldGtvMXdiN1pZYllORjJoYmtSVmRPNzdZWEdxekFhWTRQY0laOHJxMXVyQzBkMzk1WlRnaHF4LXd1RkcwdG55UGdRLVNjZw?oc=5",
-          "source": "Team USA Hockey",
-          "published": "Wed, 23 Dec 2026 17:00:00 GMT"
         },
         {
           "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees - PBS",
@@ -54,10 +48,16 @@
           "published": "Thu, 24 Dec 2026 23:18:00 GMT"
         },
         {
-          "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDZZUm80NC1LclJkSkZPTmgxQ1prRmU3Q1Z4c2xmcXVqa3Z6RXl3a0J6b3NiWkxlZ1JSRFhBRmNiUjh6aDRqZk9UOFpqMmFLWi1RWlpOVHY2Q2huSkhDaElBalV1M1dmMjVVcVlCZ3MxUFU1SWlNMHZNNk9lTjYwaFN4U25QUjVDQzJzX1QzOE1BLXN6?oc=5",
-          "source": "CBS News",
-          "published": "Thu, 24 Dec 2026 23:13:00 GMT"
+          "title": "2027 U.S. National Junior Team Roster Announced - Team USA Hockey",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BNXV2R0pwRGNfTy03VjZFMDR0WEZ0dDBldGtvMXdiN1pZYllORjJoYmtSVmRPNzdZWEdxekFhWTRQY0laOHJxMXVyQzBkMzk1WlRnaHF4LXd1RkcwdG55UGdRLVNjZw?oc=5",
+          "source": "Team USA Hockey",
+          "published": "Wed, 23 Dec 2026 17:00:00 GMT"
+        },
+        {
+          "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZVNFTm9EOUpyaVhHSnZpcDBEblNTUXNVb1lGZmJtUVFHV2JtbmMwa1NEcF9vMERQblhZWXBJTENPak42Yy15RTdQaUZOT0dZSUhybVFOSUxCc29XYkVGUGpXQ3BiaHZFTUxlVGdVYUlVTG5GYlRGVjlaOWNvQm9UMms2ZzY1dmFkQVA4bVVjZ1RiNUk?oc=5",
+          "source": "The New York Times",
+          "published": "Thu, 24 Dec 2026 18:16:54 GMT"
         }
       ]
     },
@@ -72,22 +72,10 @@
           "published": "Fri, 25 Dec 2026 18:51:00 GMT"
         },
         {
-          "title": "Urbi et orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - EWTN News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUdHLWRHNzVCNGt1ZkczUzl0SnkxWE5qZkpUQjVIZnZtdk51RWVrSU9qelZ3ZVA1OG1RbmhXVGNLX3g5WXN1c0hVeGdScGVLMnNwcmFzMmhIQ1pEaXN1b05iUWdJRlJLbWh6TEMzeFowNWxnWVhuWFpOZ1lZZks5VlZBakVVSkYySXphRlYzb3dSYmd5ZjNIbm9ESm11d24tVkhPZU51M0ctWVNXaGJDYmhrV3lZa256Znc?oc=5",
-          "source": "EWTN News",
-          "published": "Fri, 25 Dec 2026 11:25:00 GMT"
-        },
-        {
           "title": "Russia Strikes Kyiv Offices of International Committee of the Red Cross, Ukrainian Minister Says - U.S. News & World Report",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRW1HdGlmaC1BRjFaVF9OejNaTldWVHZDYkNsNnh5OEFzaVV3VnRlbnRlbTg2TVREMEdlSnRjT2lDUWN1TjRmb3piV1BYSWQtVFRld2JrQmdQV3ZFLXZQa0poUmlyakVXUmtxenp2YUdyQ2ZQNWFsUldfcWk2LUdreDhHSlpablRnbFMtejBvc0Nzajc2OEFyM0dMOHRQYV9sVTg3c1pKVGdmTkI2cFZoMHVhQTVsbnpYTjdIejRWZWhTZUpoQXZqbWdFMzZFTFJWYzhjQ1liMlBCQ01Eak95d043RQ?oc=5",
           "source": "U.S. News & World Report",
           "published": "Wed, 23 Dec 2026 19:16:40 GMT"
-        },
-        {
-          "title": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world - KPAX News",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXc4WEc3TXBzQUpZVldqRHlaWU05cklLU2NkZ2hjYmNxYWhLUDBMWjh4NFRxRHRIX2poUG14UlpkbXg3RlhVYVJuTnFZMzhqX3FCSWZPQlV2bjZ2VzA0MEY2TXBISUNlaFhNYkw1TlRQNmd5TVVhVTQxSlhUV1lldko0NWkyWHdVOEQyLTV2bjNSWDQ0LVdaZ1dPTGhhOVJabi1GZlJlUV83enhhVEZiR3I5X1JRQVNLeXZobDlaR2VSWmhHbHF2QnZuUTZ1ZXRaQkgzVw?oc=5",
-          "source": "KPAX News",
-          "published": "Fri, 25 Dec 2026 20:51:25 GMT"
         },
         {
           "title": "The Changing World Order: International Law, Diplomacy and the Role of Youth - UNU | United Nations University",
@@ -96,22 +84,34 @@
           "published": "Thu, 24 Dec 2026 17:05:45 GMT"
         },
         {
+          "title": "Urbi et Orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’ - Catholic World Report",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVg3T1Itbjg4THFqZFRpT2ZPUkFfZ0NsUlRzdklIWFZnMDBFUkpZTk5PUjJWNXRRS2Y4anBmMFdDMENhUl9DOTdsd09RZzRSazlRUi01dEN0WWtmNXdDRUhWYmFBakFPcmJiU1VyUnhrSU9wNW1DX2EyTU45N1VOUXdSZmplZGozYTdYYXpfTEk5VTRqRmxYMmpDNE41UkVUaVBOT0RSd1UyN1lOc1hHWGluckRjMUl6R0h0eWs2NHMtLWIydkFsUkFLOVgwQQ?oc=5",
+          "source": "Catholic World Report",
+          "published": "Fri, 25 Dec 2026 15:51:19 GMT"
+        },
+        {
+          "title": "International Wildlife Film Festival marks 50th year by taking Missoula audiences into the wild world - KPAX News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXc4WEc3TXBzQUpZVldqRHlaWU05cklLU2NkZ2hjYmNxYWhLUDBMWjh4NFRxRHRIX2poUG14UlpkbXg3RlhVYVJuTnFZMzhqX3FCSWZPQlV2bjZ2VzA0MEY2TXBISUNlaFhNYkw1TlRQNmd5TVVhVTQxSlhUV1lldko0NWkyWHdVOEQyLTV2bjNSWDQ0LVdaZ1dPTGhhOVJabi1GZlJlUV83enhhVEZiR3I5X1JRQVNLeXZobDlaR2VSWmhHbHF2QnZuUTZ1ZXRaQkgzVw?oc=5",
+          "source": "KPAX News",
+          "published": "Fri, 25 Dec 2026 20:51:25 GMT"
+        },
+        {
           "title": "Joy to the world does not require empire - www.christiandaily.com",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGF3X3lVQ1kwOEN1RThLWGJEeFVZSWhMTlJMUG5XVTBxT0NnVVp0WHpCTmZUZW52SDI1ZHdFSjhqdEkyOVE4OGg4dm0xNDY5a1ZfYTNCdk9ONkFmcjZCOXV5QU5mWERCYVZkWjJKUENaYjk0V25uazI3R1BySjNETnh3?oc=5",
           "source": "www.christiandaily.com",
           "published": "Fri, 25 Dec 2026 20:51:35 GMT"
         },
         {
-          "title": "Pope Leo hopes 'peace of Christmas' will spread around the world - RFI",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSktKWkZMNlVYMUtUTHVGTTBRc3N3UGIyTi1fWDNGZngycHpvUF9vSGxGYWN6aE5Yd0tVV1lEa3lMUkNDUU5aVEpJT0xja0JZa194eWpQcVM3a05xWFFhc0x0TUN6My0xNkNmbnZPaUJKOURoWmNaZ3FmVmd0ZmlRb2VqallqMzEzZlRiTG5IbWJLTzFvSlJJQl9tU2Z0N0JTMUJPVEZR?oc=5",
-          "source": "RFI",
-          "published": "Fri, 25 Dec 2026 06:12:11 GMT"
-        },
-        {
           "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
           "source": "Reuters",
           "published": "Thu, 24 Dec 2026 08:53:41 GMT"
+        },
+        {
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdWQwbFdaSzgtZkZJYjd0THpfbF9BZFN6bXRPV2R2VnU5YktoVTZ5d29LeDh6MHl2anh0TjZTWXFBQ1BCZ1hLNGV5Nk91TXE0a1FYUDlSX0pucms?oc=5",
+          "source": "BBC",
+          "published": "Thu, 24 Dec 2026 20:54:43 GMT"
         }
       ]
     },
@@ -126,12 +126,6 @@
           "published": "Wed, 23 Dec 2026 20:05:38 GMT"
         },
         {
-          "title": "Christmas Eve winter storm forecast snow 2026. See rain, travel impacts - Bergen Record",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObWVmMnp1RVc0VlpNeWE2NXMzel91dzhzUkVham5TWmRaR2oxdUQ3eGtVVl92YjhzQzdWdnNDVXM0YnozVml2UnFjT3htd0wtNURJcnBpbl90bzhtdEJyTGI0bXpHY29VRG85UnZBa0Z3RGduSTBnRVk2bXk1Ym42RHRZS0lLWWFuVGRISUl3dk82S1NETDdBVy1CMVhFYVlrdmNBYUZDRTBKQktmNDVsQTlFam9hLXB5Q19wMVFtNjVQNkcwMjRCM0pWdEJSa2xpejhOU3RLTjVuMFBDNzZBQml2TjJ0Q045?oc=5",
-          "source": "Bergen Record",
-          "published": "Tue, 22 Dec 2026 17:09:00 GMT"
-        },
-        {
           "title": "Atlantic City Beach Erosion Leaves Under 10% of Dunes - SNJ Today",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtUGFaaXRqRkY5YmFBb2pfQzBiLVBES29ZOHoyak45VDMteFNwa0s0eC1Qc2FIWlR1eXZUM1RnTFRjTFU1YlBKbjhxaHIzel8wVy1rT2lOdUpzUjdEaGozWVNwOGFicWZ6TlJkN1FNeGttdjFjZHNLVEFSLVlGZ0E?oc=5",
           "source": "SNJ Today",
@@ -142,6 +136,12 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkM2QTlUbmIzX2wwZElvVXBBeVkzbW54dXYyVF9COXdTR2dXdmV6UUUzSHpUQTRYMVNHakxoT1Ftb1hKSXp3czJoSDZVbHkyR21KSGQzVGpBTG0xdkhmamEteG9fSHk2dFFLX0ZoUjlpTXJiN01idmFFTFZaRi1aNUdUNGFPTUZndUlTdDBPankyellRQkdmblF3TGxZUmdOYUZKa0xR?oc=5",
           "source": "WHYY",
           "published": "Sat, 26 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Jersey Shore road closures mount as Thanksgiving storm slams state - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEhxd1hKMDI3bTE2bE5SUjhjMnRKVE5NTUw2UnkyenVTbldvbVZxTWNxT29IeU9yZmYxYzNlM1BHcjdHSFM5STVUSk5KRUQwWG0xeFUycnFRMmEwaWU1X3RabUkzek1jNV9IbVhhaktfcW5SbjNscUZhQmhlUEhtTGhEUTNJZlJvUGRVdjR3eHhTUnpyTF80Y3htZGI?oc=5",
+          "source": "Yahoo",
+          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "NJ state of emergency for Thanksgiving storm, Atlantic City urges evacuations - NBC10 Philadelphia",
@@ -156,16 +156,16 @@
           "published": "Fri, 25 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Thanksgiving storm floods the Jersey Shore and batters the Philadelphia region - Inquirer.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORTRucWFDMVI0TDc4bkp3ZElCZGtWSld2X1R1aWJuMC1TRVlKX1JRSURjQ1lyWVVzTGN5dER6aDZwb1VwYTJMMUFtUmwyaVhSMVRvQTdHWUxkMnVNcFdTeDNoellaQTdldXFiV1cwaFgzdU04WjMxS2NaX1lsUWNVRXdpVlIxc2EyekdMalQ0YVZIaXRQWm16RHBn?oc=5",
-          "source": "Inquirer.com",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
-        },
-        {
           "title": "Ocean City, New Jersey, streets flood in nor'easter storm - The Weather Channel",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbW5weEFwVWxjYVM0VVpBX05MSDdIUm1nTnlyNHVGNnJuT0FESE0tRGlHaTBHeWtZRVB3enRnYXJJRFg2NE5icmQ0Z1o1bTk5WUlUV0I4bm1mTkx2NDBLYkFSQy05cm4zY0JxWDZzVkN1ekd2MXVwMUd5dXV3MnVqME1vTzVDVnlWajVVNlVOQXI1SXow?oc=5",
           "source": "The Weather Channel",
           "published": "Fri, 25 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Nor'easter delivers blows to South Jersey public transportation - Press of Atlantic City",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdEdQS3Bkd1VVNDdGQzdZM2taN2FVcUVZdnpYY1A2UWg4bmdqOGlhQ002WjVsWEZlTmVuUkRZYmdOSGk4WmlZczdibHJMWV9RSENHd0VHbkx1RG5vMnlpZTMxMHVCYnRkNEpPQUJMcmJKRjl3R2ZVTEQwa2tPdDlmeVowM0lSOVEtbmFuZlZBS0xSdXRqSTRwUWhxcU5wOVhidlE?oc=5",
+          "source": "Press of Atlantic City",
+          "published": "Sun, 27 Sep 2026 07:00:00 GMT"
         }
       ]
     },
@@ -258,16 +258,16 @@
           "published": "Tue, 22 Dec 2026 18:16:19 GMT"
         },
         {
-          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
-          "source": "The New York Times",
-          "published": "Tue, 22 Dec 2026 16:09:59 GMT"
-        },
-        {
           "title": "CDC unveils plan to regain measles eliminations status in the U.S. - NPR",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmR0WjY0UFk0N1ZQMUZ1bW1tcUdzZnRBSkNxNkhaVGZhZlNQWFFZTEhUMm9QMEVZTlpwRUdmX0ktWDRCanhXQ3o1cFFGMXE2ejZkd21BQmtlMUwxc3pEVUFTZTk2Wlo2WWlWc1lrS2g2b0dPOGI0LThleldNVVU5VGRfUWU0ZE9RUzZQT3hKUENSWTlFRDlaU0tQU2pIcFdZcFphaWxERWs5Nm53YUww?oc=5",
           "source": "NPR",
           "published": "Wed, 23 Dec 2026 09:41:55 GMT"
+        },
+        {
+          "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
+          "source": "The New York Times",
+          "published": "Tue, 22 Dec 2026 16:09:59 GMT"
         },
         {
           "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
@@ -279,25 +279,25 @@
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 51,
+    "earthquakes_24h_m25_count": 48,
     "largest_earthquake_magnitude": 5.5,
     "largest_earthquake_place": "199 km N of Palu, Indonesia",
     "local_nws_alert_count": 0,
-    "noaa_space_weather_notice_count": 66,
+    "noaa_space_weather_notice_count": 67,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 9.7,
-    "significant_wave_height_m": 1.52,
-    "wind_wave_height_m": 0.56
+    "ocean_surface_temperature_c": 9.5,
+    "significant_wave_height_m": 1.22,
+    "wind_wave_height_m": 0.38
   },
   "environmental_health": {
-    "us_aqi": 43,
-    "european_aqi": 25,
-    "pm2_5": 5.5,
-    "pm10": 7.5,
-    "ozone": 69.0,
-    "nitrogen_dioxide": 3.5,
+    "us_aqi": 42,
+    "european_aqi": 23,
+    "pm2_5": 6.4,
+    "pm10": 8.6,
+    "ozone": 66.0,
+    "nitrogen_dioxide": 3.9,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
