@@ -2771,5 +2771,87 @@ html body #command-center-home>a.command-module:hover{
 }
 </style>
 
+
+<style id="bspm-command-cards-visual-delivery">
+/* Premium newsroom directory cards — animated visual layer restored and finished */
+html body #command-center-home .command-module-grid>a.command-module{
+  min-height:238px!important;
+  padding:25px 24px 22px 27px!important;
+  border-color:color-mix(in srgb,var(--tile-accent) 55%,transparent)!important;
+  background:
+    radial-gradient(ellipse at 88% 8%,color-mix(in srgb,var(--tile-accent) 20%,transparent),transparent 43%),
+    linear-gradient(145deg,#172b45 0%,#0b172b 62%,#101c31 100%)!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.09),0 12px 28px rgba(0,0,0,.38)!important;
+  transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease!important;
+}
+html body #command-center-home .command-module-grid>a.command-module .newyear-fireworks-canvas{
+  display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+  z-index:0!important;pointer-events:none!important;opacity:.82!important;
+}
+html body #command-center-home .command-module-grid>a.command-module .newyear-card-glow{
+  display:block!important;position:absolute!important;z-index:1!important;right:-52px!important;top:-72px!important;
+  width:190px!important;height:190px!important;border-radius:50%!important;pointer-events:none!important;
+  background:radial-gradient(circle,color-mix(in srgb,var(--tile-accent) 22%,transparent),transparent 68%)!important;
+  filter:blur(8px)!important;opacity:.9!important;animation:bspmCardOrb 7s ease-in-out infinite!important;
+}
+html body #command-center-home .command-module-grid>a.command-module:before{
+  z-index:2!important;width:4px!important;
+  box-shadow:0 0 15px color-mix(in srgb,var(--tile-accent) 58%,transparent)!important;
+}
+html body #command-center-home .command-module-grid>a.command-module:after{
+  z-index:2!important;opacity:.8!important;
+  background:linear-gradient(112deg,transparent 15%,rgba(255,255,255,.055) 42%,transparent 58%)!important;
+  background-size:220% 100%!important;animation:bspmCardSheen 8s ease-in-out infinite!important;
+}
+html body #command-center-home .command-module-grid>a.command-module>span{
+  position:relative!important;z-index:4!important;
+  padding:5px 8px!important;border:1px solid color-mix(in srgb,var(--tile-accent) 40%,transparent)!important;
+  border-radius:4px!important;background:rgba(3,10,22,.68)!important;
+}
+html body #command-center-home .command-module-grid>a.command-module>strong,
+html body #command-center-home .command-module-grid>a.command-module>small,
+html body #command-center-home .command-module-grid>a.command-module>b{z-index:4!important}
+html body #command-center-home .command-module-grid>a.command-module>strong{
+  margin-top:17px!important;font-size:clamp(19px,1.8vw,25px)!important;
+  text-shadow:0 2px 14px rgba(0,0,0,.55)!important;
+}
+html body #command-center-home .command-module-grid>a.command-module>b{
+  margin-top:18px!important;padding:8px 11px!important;
+  background:linear-gradient(100deg,rgba(5,13,25,.92),rgba(18,34,55,.82))!important;
+  transition:background .2s ease,border-color .2s ease!important;
+}
+html body #command-center-home .command-module-grid>a.command-module:hover{
+  transform:translateY(-5px)!important;
+  border-color:var(--tile-accent)!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.13),0 20px 38px rgba(0,0,0,.48),0 0 22px color-mix(in srgb,var(--tile-accent) 17%,transparent)!important;
+}
+html body #command-center-home .command-module-grid>a.command-module:hover>b{
+  background:color-mix(in srgb,var(--tile-accent) 16%,#071326)!important;
+  border-color:var(--tile-accent)!important;
+}
+html body #command-center-home .command-module-grid>a.module-breaking{--tile-accent:#e5bd72!important}
+html body #command-center-home .command-module-grid>a.module-earth{--tile-accent:#70c9df!important}
+html body #command-center-home .command-module-grid>a.module-local{--tile-accent:#75b9ef!important}
+html body #command-center-home .command-module-grid>a.module-economy{--tile-accent:#8bd0a4!important}
+html body #command-center-home .command-module-grid>a.module-politics{--tile-accent:#c4a4ed!important}
+html body #command-center-home .command-module-grid>a.module-sports{--tile-accent:#f09b76!important}
+html body #command-center-home .command-module-grid>a.module-media{--tile-accent:#e4c779!important}
+html body #command-center-home .command-module-grid>a.module-book{--tile-accent:#d6a6c9!important}
+html body #command-center-home .command-module-grid>a.module-video{--tile-accent:#83c8c1!important}
+html body #command-center-home .command-module-grid>a.module-newsletter{--tile-accent:#8db4ed!important}
+html body #command-center-home .command-module-grid>a.module-newyear{--tile-accent:#f4d48c!important}
+html body #command-center-home .command-module-grid>a.module-rooster-si{--tile-accent:#a3b6d6!important}
+html body #command-center-home .command-module-grid>a.module-about{--tile-accent:#d8b28a!important}
+@keyframes bspmCardOrb{0%,100%{transform:translate3d(0,0,0) scale(.94);opacity:.55}50%{transform:translate3d(-12px,12px,0) scale(1.12);opacity:1}}
+@keyframes bspmCardSheen{0%,65%{background-position:130% 0}88%,100%{background-position:-130% 0}}
+@media(max-width:850px){html body #command-center-home .command-module-grid>a.command-module{min-height:220px!important}}
+@media(max-width:620px){html body #command-center-home .command-module-grid>a.command-module{min-height:190px!important;padding:20px!important}}
+@media(prefers-reduced-motion:reduce){
+ html body #command-center-home .command-module-grid>a.command-module,
+ html body #command-center-home .command-module-grid>a.command-module *,
+ html body #command-center-home .command-module-grid>a.command-module:after{animation:none!important;transition:none!important}
+}
+</style>
+
 </body>
 </html>
