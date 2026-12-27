@@ -1378,6 +1378,104 @@ body .section h2,body .section h3,body .card h3,body .command-welcome h1{font-fa
 .command-module .newyear-card-glow{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,rgba(255,220,145,.11),transparent 52%);mix-blend-mode:screen}
 @media(prefers-reduced-motion:reduce){.command-module-grid .command-module{transition:none!important}.command-module-grid .command-module:hover{transform:none!important}}
 </style>
+
+<style id="bspm-premium-fireworks-redesign">
+/* BSPM premium midnight fireworks identity — replaces all leftover gift/present styling */
+.command-module-grid{gap:20px!important;perspective:none!important}
+.command-module-grid .command-module,
+.command-center-home .command-module{
+  --rocket-accent:#f4c96b;
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  min-height:220px!important;padding:24px 24px 22px!important;margin-top:0!important;
+  border:1px solid color-mix(in srgb,var(--rocket-accent) 58%,transparent)!important;
+  border-radius:17px!important;
+  background:
+    radial-gradient(ellipse at 83% 18%,color-mix(in srgb,var(--rocket-accent) 19%,transparent),transparent 34%),
+    linear-gradient(145deg,rgba(20,38,66,.96),rgba(7,14,28,.98) 62%,rgba(13,24,43,.98))!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.13),0 12px 28px rgba(0,0,0,.34)!important;
+  transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease!important;
+}
+.command-module-grid .command-module:nth-child(4n+1){--rocket-accent:#f6c96e}
+.command-module-grid .command-module:nth-child(4n+2){--rocket-accent:#79c9ff}
+.command-module-grid .command-module:nth-child(4n+3){--rocket-accent:#e6a6ff}
+.command-module-grid .command-module:nth-child(4n+4){--rocket-accent:#80dfbd}
+.command-module-grid .command-module:before{
+  content:"↗"!important;position:absolute!important;z-index:1!important;
+  top:18px!important;right:20px!important;left:auto!important;bottom:auto!important;
+  width:auto!important;height:auto!important;transform:none!important;
+  background:none!important;opacity:1!important;
+  color:var(--rocket-accent)!important;font:900 31px/1 Arial,sans-serif!important;
+  text-shadow:0 0 8px var(--rocket-accent),0 0 22px var(--rocket-accent)!important;
+  filter:drop-shadow(0 0 6px var(--rocket-accent))!important;
+}
+.command-module-grid .command-module:after{
+  content:""!important;position:absolute!important;z-index:0!important;
+  top:12px!important;right:12px!important;left:auto!important;bottom:auto!important;
+  width:110px!important;height:110px!important;transform:none!important;
+  background:
+   radial-gradient(circle at 50% 50%,#fff 0 1px,transparent 2px),
+   radial-gradient(circle at 50% 8%,var(--rocket-accent) 0 2px,transparent 3px),
+   radial-gradient(circle at 85% 22%,var(--rocket-accent) 0 1.5px,transparent 3px),
+   radial-gradient(circle at 92% 55%,var(--rocket-accent) 0 2px,transparent 3px),
+   radial-gradient(circle at 72% 86%,var(--rocket-accent) 0 1.5px,transparent 3px),
+   radial-gradient(circle at 27% 83%,var(--rocket-accent) 0 2px,transparent 3px),
+   radial-gradient(circle at 8% 46%,var(--rocket-accent) 0 1.5px,transparent 3px),
+   radial-gradient(circle at 24% 17%,#fff 0 1px,transparent 2px)!important;
+  border-radius:50%!important;opacity:.8!important;filter:drop-shadow(0 0 8px var(--rocket-accent))!important;
+  pointer-events:none!important;
+}
+.command-module-grid .command-module>*{position:relative!important;z-index:2!important}
+.command-module-grid .command-module>span{
+  width:max-content!important;max-width:78%!important;padding:5px 9px!important;
+  border:1px solid color-mix(in srgb,var(--rocket-accent) 60%,transparent)!important;
+  border-radius:4px!important;background:rgba(5,13,26,.82)!important;
+  color:var(--rocket-accent)!important;font:800 10px/1.3 Arial,sans-serif!important;
+  letter-spacing:1.7px!important;text-shadow:none!important
+}
+.command-module-grid .command-module>strong{
+  margin:20px 0 9px!important;padding:0!important;max-width:90%!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  color:#f7f9ff!important;font:800 clamp(18px,1.8vw,24px)/1.2 Arial,sans-serif!important;
+  text-shadow:0 2px 10px #000!important
+}
+.command-module-grid .command-module>small{padding:0!important;border-radius:0!important;background:transparent!important;color:#cbd6e7!important;line-height:1.6!important;text-shadow:none!important}
+.command-module-grid .command-module>b{
+  align-self:flex-start!important;margin-top:17px!important;padding:8px 12px!important;
+  border:1px solid color-mix(in srgb,var(--rocket-accent) 70%,transparent)!important;
+  border-radius:999px!important;background:rgba(6,17,34,.85)!important;
+  color:var(--rocket-accent)!important;font:800 10px Arial,sans-serif!important;
+  letter-spacing:1.1px!important;box-shadow:none!important;text-shadow:none!important
+}
+.command-module-grid .command-module:hover,.command-center-home .command-module:hover{
+  transform:translateY(-5px)!important;border-color:var(--rocket-accent)!important;
+  box-shadow:inset 0 1px 0 #fff3,0 18px 38px #0009,0 0 22px color-mix(in srgb,var(--rocket-accent) 23%,transparent)!important;
+  filter:brightness(1.08)!important
+}
+/* Navigation becomes a refined mission-control rail, not ornaments or gift wrap */
+.command-nav,.nav{
+  gap:8px!important;padding:10px!important;border:1px solid rgba(170,195,230,.24)!important;
+  border-radius:15px!important;background:rgba(5,12,25,.88)!important;
+  box-shadow:0 12px 30px #0006,inset 0 1px 0 #fff1!important;
+  backdrop-filter:blur(16px) saturate(140%)!important
+}
+.command-nav a,.nav a,.tabs a{
+  position:relative!important;overflow:hidden!important;min-width:0!important;min-height:34px!important;
+  padding:9px 13px!important;border:1px solid rgba(178,201,232,.28)!important;
+  border-radius:7px!important;background:linear-gradient(180deg,rgba(32,51,79,.9),rgba(10,20,38,.96))!important;
+  color:#e8effb!important;box-shadow:inset 0 1px 0 #fff1!important;
+  font:800 10px/1.2 Arial,sans-serif!important;letter-spacing:1px!important;
+  text-shadow:none!important;transition:all .2s ease!important
+}
+.command-nav a:before,.nav a:before,.tabs a:before{content:none!important;display:none!important}
+.command-nav a:nth-child(3n){min-width:0!important;min-height:34px!important;border-radius:7px!important;background:linear-gradient(180deg,rgba(32,51,79,.9),rgba(10,20,38,.96))!important;color:#e8effb!important;box-shadow:inset 0 1px 0 #fff1!important}
+.command-nav a:hover,.command-nav a.active-tab,.nav a:hover,.nav a.active-tab,.tabs a:hover{
+  transform:translateY(-2px)!important;border-color:#e9c879!important;
+  background:linear-gradient(110deg,rgba(24,54,88,.98),rgba(112,78,29,.92))!important;
+  color:#fff!important;box-shadow:0 0 18px rgba(231,194,111,.2),inset 0 1px 0 #fff3!important
+}
+@media(max-width:600px){.command-module-grid .command-module{min-height:190px!important;padding:21px!important}.command-nav a,.nav a,.tabs a{font-size:9px!important;padding:8px 10px!important}}
+</style>
+
 </head>
 <body class="breaking-live america-250-mode">
 <div class="patriot-frame-left"></div>
