@@ -148,14 +148,14 @@ body{line-height:1.45}.container{padding-top:18px}.header{padding-top:16px}.sect
 .earth-explore-card:focus-visible,.daily-earth-card:focus-visible{outline:3px solid #ffd700;outline-offset:3px}
 
 /* MEDIA BRAND, VIDEO AND WEEKLY NEWSLETTER FEATURES */
-.christmas-countdown{border-color:rgba(255,215,0,.9);background:linear-gradient(135deg,rgba(100,0,0,.48),rgba(0,0,0,.55),rgba(0,48,110,.48));}
-.christmas-countdown .countdown-title{color:#ffe7a0;text-shadow:0 0 12px rgba(255,215,0,.45)}
+.seasonal-legacy-countdown{border-color:rgba(255,215,0,.9);background:linear-gradient(135deg,rgba(100,0,0,.48),rgba(0,0,0,.55),rgba(0,48,110,.48));}
+.seasonal-legacy-countdown .countdown-title{color:#ffe7a0;text-shadow:0 0 12px rgba(255,215,0,.45)}
 .publisher-credit a{text-decoration:underline;color:#ffe08a;font-weight:900}
 .media-brand-feature,.media-video-feature,.newsletter-feature{margin:20px 0 24px}
 .media-brand-feature .card,.newsletter-feature .card{height:100%}
 .media-video-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:radial-gradient(circle at center,rgba(0,80,35,.5),rgba(0,0,0,.88));aspect-ratio:16/9}.ocean-city-video{display:block;width:min(100%,405px);height:auto;max-height:80vh;margin:0 auto;aspect-ratio:9/16;object-fit:contain;background:#000}
-.christmas-video-placeholder h3{font-size:clamp(22px,4vw,38px);color:#ffe7a0}
-.christmas-video-placeholder p{max-width:700px;margin:12px auto;line-height:1.6}
+.seasonal-legacy-video-placeholder h3{font-size:clamp(22px,4vw,38px);color:#ffe7a0}
+.seasonal-legacy-video-placeholder p{max-width:700px;margin:12px auto;line-height:1.6}
 
 /* COMMAND CENTER / ROUTED NEWSROOM PRESENTATION */
 .command-nav{position:sticky!important;top:18px!important;z-index:10000!important;display:flex!important;justify-content:center!important;gap:8px!important;flex-wrap:wrap!important;margin:12px auto 18px!important;padding:10px!important;background:rgba(3,8,18,.94)!important;border:1px solid rgba(255,255,255,.35)!important;backdrop-filter:blur(14px)!important}
@@ -196,7 +196,7 @@ body:not(.site-page-open) .site-route-panel{display:none!important}
 @media(max-width:900px){.command-module-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.command-quickbar{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:560px){.command-module-grid{grid-template-columns:1fr!important}.command-section-heading{display:block!important}.command-section-heading p{margin-top:4px!important}.command-module{min-height:160px!important}.command-nav{top:12px!important}.command-nav a{font-size:10px!important;padding:8px!important}}
 .module-rooster-si{--module-accent:#ff704d;background:linear-gradient(145deg,rgba(90,20,12,.28),rgba(0,0,0,.42))!important}
-/* SITE-WIDE CHRISTMAS TAKEOVER — seasonal, readable, responsive */
+/* SITE-WIDE seasonal-legacy TAKEOVER — seasonal, readable, responsive */
 body{background-color:#07150f!important;background-image:radial-gradient(ellipse at 12% 8%,rgba(17,104,58,.24),transparent 38%),radial-gradient(ellipse at 88% 12%,rgba(150,15,30,.2),transparent 34%),linear-gradient(180deg,#06130e 0%,#09151b 46%,#100b12 100%)!important}
 .container{position:relative}
 .container:before{content:"✦  ⌂  ✦  ❄  ✦  ⌂  ✦  ❄  ✦  ⌂  ✦";display:block;text-align:center;padding:9px 8px;margin:0 auto 10px;color:#f2d58a;font-size:clamp(11px,1.6vw,16px);letter-spacing:3px;text-shadow:0 0 12px rgba(255,220,130,.4);border-bottom:1px solid rgba(227,190,106,.45);background:linear-gradient(90deg,rgba(5,57,32,.72),rgba(112,8,25,.65),rgba(5,57,32,.72));border-radius:0 0 12px 12px}
@@ -264,10 +264,10 @@ a.button,.button{border-color:rgba(240,211,144,.65)!important}
 .snow-globe .countdown-unit{background:#102d20e8;border:1px solid #f2d58a;border-radius:10px;padding:9px 4px}
 .snow-globe .countdown-number{color:#ffe7a5;font-size:clamp(22px,4vw,32px);text-shadow:0 0 12px #ffdc8a}
 .snow-globe .countdown-unit span:last-child{color:#fff;font-size:11px;text-transform:uppercase}
-.snow-globe #christmasCountdownMessage{color:#ffe7a5;font-weight:700}
-.site-page-open .command-center-home.christmas-focus{display:block!important}
-.command-center-home.christmas-focus>:not(#christmas-countdown){display:none!important}
-.command-center-home.christmas-focus #christmas-countdown{display:block!important}
+.snow-globe #seasonal-legacyCountdownMessage{color:#ffe7a5;font-weight:700}
+.site-page-open .command-center-home.seasonal-legacy-focus{display:block!important}
+.command-center-home.seasonal-legacy-focus>:not(#seasonal-legacy-countdown){display:none!important}
+.command-center-home.seasonal-legacy-focus #seasonal-legacy-countdown{display:block!important}
 @media(max-width:520px){.snow-globe{padding:14px!important}.snow-globe-dome{height:225px}.globe-village{transform:scale(.85);transform-origin:bottom center}.snow-globe .countdown-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 
@@ -373,7 +373,7 @@ body.holiday-route-active #holiday-perimeter{display:block}
 .card h3,
 .command-section-heading h2,
 .book-spotlight h2,
-.christmas-video-placeholder h3,
+.seasonal-legacy-video-placeholder h3,
 .countdown-title {
   font-family: "Great Vibes", "Apple Chancery", "Brush Script MT", cursive !important;
   font-weight: 400 !important;
@@ -422,7 +422,7 @@ body.holiday-route-active #holiday-perimeter{display:block}
 .section h3,
 .card h3,
 .book-spotlight h2,
-.christmas-video-placeholder h3 {
+.seasonal-legacy-video-placeholder h3 {
   font-size: clamp(31px, 4vw, 48px) !important;
 }
 
@@ -443,7 +443,7 @@ body.holiday-route-active #holiday-perimeter{display:block}
   .card h3,
   .command-section-heading h2,
   .book-spotlight h2,
-  .christmas-video-placeholder h3,
+  .seasonal-legacy-video-placeholder h3,
   .countdown-title {
     animation: none !important;
   }
@@ -461,7 +461,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 }
 /* END READABLE LUXURY GOLD HEADINGS */
 
-/* LUXURY CHRISTMAS VILLAGE COMMAND CENTER */
+/* LUXURY seasonal-legacy VILLAGE COMMAND CENTER */
 .command-center-home .command-welcome h1,
 .command-center-home .command-welcome h1 span {
   font-family:'Cinzel',Georgia,serif!important;
@@ -478,7 +478,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
   color:#fff0bd!important;
   -webkit-text-fill-color:#fff0bd!important;
 }
-.christmas-village-showcase {
+.seasonal-legacy-village-showcase {
   position:relative!important;
   display:grid!important;
   grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)!important;
@@ -494,8 +494,8 @@ body h1, body h2, body h3, body .title, body .countdown-title {
     linear-gradient(125deg,#071c16 0%,#102b21 48%,#310e19 100%)!important;
   box-shadow:0 0 0 3px rgba(218,179,91,.09),0 15px 42px rgba(0,0,0,.35),inset 0 0 35px rgba(255,224,151,.07)!important;
 }
-.christmas-village-showcase:before,
-.christmas-village-showcase:after {
+.seasonal-legacy-village-showcase:before,
+.seasonal-legacy-village-showcase:after {
   content:"✦  ·  ✧  ·  ✦  ·  ✧  ·  ✦";
   position:absolute;
   color:#f8df9b;
@@ -505,8 +505,8 @@ body h1, body h2, body h3, body .title, body .countdown-title {
   text-shadow:0 0 9px #f4d58a;
   pointer-events:none;
 }
-.christmas-village-showcase:before{top:10px;left:18px}
-.christmas-village-showcase:after{right:18px;bottom:8px}
+.seasonal-legacy-village-showcase:before{top:10px;left:18px}
+.seasonal-legacy-village-showcase:after{right:18px;bottom:8px}
 .village-copy{position:relative;z-index:2}
 .village-kicker{
   display:block!important;
@@ -543,7 +543,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
   text-decoration:none!important;
   box-shadow:0 0 18px rgba(245,203,112
 
-/* CHRISTMAS GIFT DESTINATION CARDS */
+/* seasonal-legacy GIFT DESTINATION CARDS */
 .command-module-grid{
   gap:22px!important;
   perspective:1100px!important;
@@ -753,7 +753,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
   box-shadow:inset 0 0 25px rgba(247,214,139,.1),0 0 18px rgba(223,186,103,.13)!important;
 }
 @media(max-width:760px){
-  .christmas-village-showcase{grid-template-columns:1fr!important}
+  .seasonal-legacy-village-showcase{grid-template-columns:1fr!important}
   .village-copy{text-align:center}
   .village-copy p{margin-left:auto!important;margin-right:auto!important}
   .village-signoff{font-size:8px!important;letter-spacing:1px!important}
@@ -763,12 +763,12 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 @media(prefers-reduced-motion:reduce){
   .village-button,.command-center-home .command-module{transition:none!important}
 }
-/* END LUXURY CHRISTMAS VILLAGE COMMAND CENTER */
+/* END LUXURY seasonal-legacy VILLAGE COMMAND CENTER */
 
 
-/* PREMIUM CHRISTMAS PRESENT TABS */
+/* PREMIUM seasonal-legacy PRESENT TABS */
 
-/* PREMIUM CHRISTMAS PRESENT TABS */
+/* PREMIUM seasonal-legacy PRESENT TABS */
 .command-module-grid .command-module {
   position:relative!important;
   isolation:isolate!important;
@@ -874,7 +874,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 
 
 
-/* REAL CHRISTMAS GIFT BOX TAB REDESIGN */
+/* REAL seasonal-legacy GIFT BOX TAB REDESIGN */
 .command-module-grid .command-module {
   min-height:245px!important;
   padding:66px 23px 22px!important;
@@ -972,9 +972,9 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 }
 
 
-/* CHRISTMAS LODGE CENTERPIECE */
+/* seasonal-legacy LODGE CENTERPIECE */
 
-/* CHRISTMAS LODGE CENTERPIECE */
+/* seasonal-legacy LODGE CENTERPIECE */
 .holiday-lodge-scene{
   position:relative!important;isolation:isolate!important;overflow:hidden!important;
   margin:22px auto!important;padding:18px clamp(12px,3vw,30px) 16px!important;
@@ -1096,7 +1096,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 
 
 
-/* LUXURY ANIMATED CHRISTMAS PRESENTS */
+/* LUXURY ANIMATED seasonal-legacy PRESENTS */
 .command-module-grid .command-module {
   animation: presentBreath 4.8s ease-in-out infinite;
   transform-origin: center bottom;
@@ -1157,13 +1157,13 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 
 </style>
 <style id="archived-seasonal-animation-style">
-#generated-christmas-chase{position:fixed;z-index:9997;left:0;bottom:clamp(24px,7vh,70px);width:min(560px,76vw);aspect-ratio:16/9;pointer-events:none;opacity:0;transform:translateX(110vw);filter:drop-shadow(0 10px 24px rgba(0,0,0,.65));}
-#generated-christmas-chase.is-flying{opacity:1;animation:generatedChristmasFlight var(--flight-duration,9s) linear forwards}
-#generated-christmas-chase video{display:block;width:100%;height:100%;object-fit:contain;border:2px solid rgba(255,215,120,.85);border-radius:16px;background:rgba(0,0,0,.35)}
-#generated-christmas-chase button{position:absolute;right:8px;top:8px;pointer-events:auto;border:1px solid #f4d58a;border-radius:99px;background:rgba(0,0,0,.78);color:#fff;padding:5px 10px;font-weight:700;cursor:pointer}
-@keyframes generatedChristmasFlight{0%{transform:translateX(110vw) translateY(0) rotate(1deg)}12%{opacity:1}50%{transform:translateX(25vw) translateY(-5vh) rotate(-1deg)}88%{opacity:1}100%{transform:translateX(-115%) translateY(0) rotate(1deg);opacity:0}}
-@media(max-width:600px){#generated-christmas-chase{width:88vw;bottom:8vh}}
-@media(prefers-reduced-motion:reduce){#generated-christmas-chase.is-flying{animation:none!important;transform:none;left:6vw;bottom:8vh;opacity:1}}
+#generated-seasonal-legacy-chase{position:fixed;z-index:9997;left:0;bottom:clamp(24px,7vh,70px);width:min(560px,76vw);aspect-ratio:16/9;pointer-events:none;opacity:0;transform:translateX(110vw);filter:drop-shadow(0 10px 24px rgba(0,0,0,.65));}
+#generated-seasonal-legacy-chase.is-flying{opacity:1;animation:generatedseasonal-legacyFlight var(--flight-duration,9s) linear forwards}
+#generated-seasonal-legacy-chase video{display:block;width:100%;height:100%;object-fit:contain;border:2px solid rgba(255,215,120,.85);border-radius:16px;background:rgba(0,0,0,.35)}
+#generated-seasonal-legacy-chase button{position:absolute;right:8px;top:8px;pointer-events:auto;border:1px solid #f4d58a;border-radius:99px;background:rgba(0,0,0,.78);color:#fff;padding:5px 10px;font-weight:700;cursor:pointer}
+@keyframes generatedseasonal-legacyFlight{0%{transform:translateX(110vw) translateY(0) rotate(1deg)}12%{opacity:1}50%{transform:translateX(25vw) translateY(-5vh) rotate(-1deg)}88%{opacity:1}100%{transform:translateX(-115%) translateY(0) rotate(1deg);opacity:0}}
+@media(max-width:600px){#generated-seasonal-legacy-chase{width:88vw;bottom:8vh}}
+@media(prefers-reduced-motion:reduce){#generated-seasonal-legacy-chase.is-flying{animation:none!important;transform:none;left:6vw;bottom:8vh;opacity:1}}
 </style>
 
 <style id="archived-seasonal-nav-style">
@@ -1243,7 +1243,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 </style>
 
 <style>
-/* SECTION EDITORIAL ART REFRESH — leaves the Christmas homepage and gold script branding untouched. */
+/* SECTION EDITORIAL ART REFRESH — leaves the seasonal-legacy homepage and gold script branding untouched. */
 .detail-section[id]{
   background-repeat:no-repeat!important;
   background-position:center top!important;
@@ -1286,7 +1286,7 @@ body h1, body h2, body h3, body .title, body .countdown-title {
 @media(max-width:760px){.home-newyear-experience{grid-template-columns:1fr}.newyear-countdown-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){.home-newyear-experience *{animation:none!important;scroll-behavior:auto!important}}
 </style>
 <style id="new-year-final-overrides">
-#holiday-perimeter,#generated-christmas-chase,.christmas-village-showcase,.home-christmas-experience,.snow-globe,.christmas-countdown{display:none!important}
+#holiday-perimeter,#generated-seasonal-legacy-chase,.seasonal-legacy-village-showcase,.home-seasonal-legacy-experience,.snow-globe,.seasonal-legacy-countdown{display:none!important}
 .newyear-countdown,.home-newyear-experience{isolation:isolate}.nav a[href="#new-year-2027"]{border-color:#f3d18a!important;color:#ffe3a0!important}.nav a[href="#holiday"]{border-color:#f3d18a!important;color:#ffe3a0!important}
 .nav a[href="#holiday"] .nav-charm{filter:drop-shadow(0 0 5px #f7d68b)}
 @media(prefers-reduced-motion:reduce){.newyear-countdown *,.newyear-shore-guide *{animation:none!important;transition:none!important}}
@@ -1305,11 +1305,23 @@ body{background-color:#071329!important;background-image:radial-gradient(ellipse
 .holiday-ornament-nav{background:rgba(4,10,26,.95)!important;border-color:rgba(245,211,132,.6)!important}
 .holiday-ornament-nav .nav-charm{filter:drop-shadow(0 0 5px rgba(255,209,119,.7))}
 .command-nav a.active-tab{background:linear-gradient(110deg,#9a6b25,#f5d68e,#9a6b25)!important;color:#10172a!important}
-.module-christmas{--module-accent:#f5d68e!important}
-.christmas-countdown,.snow-globe,.home-christmas-experience,#holiday-perimeter,.holiday-village,.snow-globe-dome{display:none!important}
+.module-seasonal-legacy{--module-accent:#f5d68e!important}
+.seasonal-legacy-countdown,.snow-globe,.home-seasonal-legacy-experience,#holiday-perimeter,.holiday-village,.snow-globe-dome{display:none!important}
 #shore-holiday-guide{background:radial-gradient(circle at 50% 0,rgba(40,84,160,.35),transparent 45%),linear-gradient(145deg,#071329,#17102d 55%,#071c32)!important}
 body .section h2,body .section h3,body .card h3,body .command-welcome h1{font-family:Cinzel,Georgia,serif!important;font-style:normal!important}
 @media(prefers-reduced-motion:reduce){.newyear-music-hub *{scroll-behavior:auto!important;transition:none!important}}
+</style>
+<style id="new-year-2027-seasonal-cleanup">
+/* Fully retire the former Christmas look across the command-center cards and seasonal modules. */
+.command-module-grid .command-module{position:relative!important;overflow:hidden!important;min-height:190px!important;padding:24px!important;border:1px solid rgba(245,211,132,.62)!important;border-radius:16px!important;background:linear-gradient(145deg,rgba(22,42,83,.96),rgba(5,14,34,.98) 65%,rgba(36,22,54,.95))!important;box-shadow:0 12px 30px rgba(0,0,0,.28),inset 0 0 24px rgba(255,255,255,.035)!important;animation:none!important;transform:none!important}
+.command-module-grid .command-module:before,.command-module-grid .command-module:after{content:none!important;display:none!important;animation:none!important}
+.command-module-grid .command-module>span{color:#f5d68e!important}
+.command-module-grid .command-module>strong{color:#fff0c9!important}
+.command-module-grid .command-module>small{color:#d6e1f7!important}
+.seasonal-legacy-village-showcase,.holiday-lodge-scene,.holiday-village,.snow-globe,.seasonal-legacy-countdown,.home-seasonal-legacy-experience{display:none!important}
+.newyear-celebration-nav{background:rgba(4,10,26,.96)!important;border-color:rgba(245,211,132,.6)!important}
+.newyear-celebration-nav a{border-color:rgba(245,211,132,.3)!important}
+.newyear-celebration-nav .nav-charm{color:#f5d68e!important;filter:drop-shadow(0 0 5px rgba(255,209,119,.7))}
 </style>
 </head>
 <body class="breaking-live america-250-mode">
@@ -1427,7 +1439,7 @@ body .section h2,body .section h3,body .card h3,body .command-welcome h1{font-fa
   <a class="command-module module-book" href="#book"><span>08 / PUBLISHING</span><strong>32 DOLLARS: THE ROOSTER CODE</strong><small>Discover Zachary J. Blum’s novel and find the IngramSpark-published editions.</small><b>VISIT THE BOOK ROOM ↗</b></a>
   <a class="command-module module-video" href="#video"><span>09 / VIDEO STUDIO</span><strong>Fresh from the Shore</strong><small>Original food, coastal, and Jersey Shore productions.</small><b>WATCH THE COMMERCIAL ↗</b></a>
   <a class="command-module module-newsletter" href="#newsletter"><span>10 / READER ACCESS</span><strong>The Black Sheep Patriot Weekly</strong><small>Weekly headlines, local coverage, Earth updates, and media announcements.</small><b>NEWSLETTER CENTER ↗</b></a>
-  <a class="command-module module-christmas module-newyear" href="#new-year-2027"><span>11 / NEW YEAR SPECIAL</span><strong>New Year 2027</strong><small>Celebrate the arrival of 2027 with fireworks, music, and our rooster couple.</small><b>OPEN THE CELEBRATION ↗</b></a>
+  <a class="command-module module-seasonal-legacy module-newyear" href="#new-year-2027"><span>11 / NEW YEAR SPECIAL</span><strong>New Year 2027</strong><small>Celebrate the arrival of 2027 with fireworks, music, and our rooster couple.</small><b>OPEN THE CELEBRATION ↗</b></a>
   <a class="command-module module-rooster-si" href="#rooster-si"><span>13 / TECHNOLOGY &amp; INNOVATION</span><strong>ROOSTER S.I. — Super Intelligence</strong><small>Our owner-directed, local-first Super Intelligence software project. A public access point will be added after development, security, and hosting are ready.</small><b>VIEW PROJECT • IN DEVELOPMENT ↗</b></a>
   <a class="command-module module-about" href="#about"><span>12 / ABOUT THE OPERATION</span><strong>Mission, Standards &amp; Contact</strong><small>Who we are, how we work, editorial standards, and ways to get involved.</small><b>VIEW NETWORK INFORMATION ↗</b></a>
  </div>
@@ -1721,7 +1733,7 @@ Your browser does not support HTML5 video.
 <style>
 #holiday-perimeter{position:fixed;inset:0;z-index:9996;pointer-events:none;overflow:hidden;display:none}
  body.holiday-route-active #holiday-perimeter{display:block}
-.home-christmas-experience{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 22px;padding:18px 20px;border:1px solid rgba(244,211,140,.8);border-radius:18px;background:linear-gradient(110deg,rgba(8,43,30,.96),rgba(6,15,23,.96),rgba(74,17,26,.96));box-shadow:0 12px 32px rgba(0,0,0,.3),inset 0 0 22px rgba(255,255,255,.05)}.home-christmas-copy{display:flex;flex:1 1 260px;flex-direction:column;gap:5px}.home-christmas-copy span{font-size:10px;font-weight:900;letter-spacing:2px;color:#ffe5a2}.home-christmas-copy strong{font-size:clamp(18px,2.2vw,25px);color:#fff}.home-christmas-copy small{font-size:12px;color:#e8e6dc;line-height:1.5}.home-christmas-guide{flex:0 0 auto;border:1px solid #e6c77a;border-radius:999px;padding:10px 15px;color:#fff4d2!important;font-size:11px;font-weight:900;letter-spacing:.6px;background:#8e1e2b}.home-christmas-experience #home-christmas-music{flex:1 1 320px;min-width:0}.home-christmas-experience .holiday-music-player{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0;padding:10px 12px;border:1px solid rgba(245,216,139,.55);border-radius:14px;background:rgba(2,18,15,.52);min-width:0}.home-christmas-experience .holiday-music-player button{min-height:44px;border:1px solid #f5d88b;border-radius:999px;padding:11px 18px;background:linear-gradient(110deg,#b42d3e,#701723);color:#fff5dc;font-weight:900;letter-spacing:.25px;cursor:pointer;box-shadow:0 5px 16px rgba(0,0,0,.25);transition:transform .18s ease,box-shadow .18s ease}.home-christmas-experience .holiday-music-player button:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.34)}.home-christmas-experience .holiday-music-player button:focus-visible{outline:3px solid #fff0b3;outline-offset:3px}.home-christmas-experience .holiday-music-status{font:12px/1.5 Arial,sans-serif;color:#fff0c8;flex:1 1 170px;min-width:0;max-width:290px}.home-christmas-experience .holiday-audio-credit{flex-basis:100%;font:10px/1.45 Arial,sans-serif;color:#dfd1ad;margin:0 2px}.home-christmas-guide{min-height:44px;display:inline-flex;align-items:center;justify-content:center}@media(max-width:700px){.home-christmas-experience{padding:14px}.home-christmas-guide{width:100%;text-align:center}.home-christmas-experience .holiday-music-status{max-width:none;flex-basis:100%}.home-christmas-experience .holiday-music-player{width:100%}.home-christmas-experience .holiday-music-player button{width:100%}}
+.home-seasonal-legacy-experience{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 22px;padding:18px 20px;border:1px solid rgba(244,211,140,.8);border-radius:18px;background:linear-gradient(110deg,rgba(8,43,30,.96),rgba(6,15,23,.96),rgba(74,17,26,.96));box-shadow:0 12px 32px rgba(0,0,0,.3),inset 0 0 22px rgba(255,255,255,.05)}.home-seasonal-legacy-copy{display:flex;flex:1 1 260px;flex-direction:column;gap:5px}.home-seasonal-legacy-copy span{font-size:10px;font-weight:900;letter-spacing:2px;color:#ffe5a2}.home-seasonal-legacy-copy strong{font-size:clamp(18px,2.2vw,25px);color:#fff}.home-seasonal-legacy-copy small{font-size:12px;color:#e8e6dc;line-height:1.5}.home-seasonal-legacy-guide{flex:0 0 auto;border:1px solid #e6c77a;border-radius:999px;padding:10px 15px;color:#fff4d2!important;font-size:11px;font-weight:900;letter-spacing:.6px;background:#8e1e2b}.home-seasonal-legacy-experience #home-seasonal-legacy-music{flex:1 1 320px;min-width:0}.home-seasonal-legacy-experience .holiday-music-player{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0;padding:10px 12px;border:1px solid rgba(245,216,139,.55);border-radius:14px;background:rgba(2,18,15,.52);min-width:0}.home-seasonal-legacy-experience .holiday-music-player button{min-height:44px;border:1px solid #f5d88b;border-radius:999px;padding:11px 18px;background:linear-gradient(110deg,#b42d3e,#701723);color:#fff5dc;font-weight:900;letter-spacing:.25px;cursor:pointer;box-shadow:0 5px 16px rgba(0,0,0,.25);transition:transform .18s ease,box-shadow .18s ease}.home-seasonal-legacy-experience .holiday-music-player button:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.34)}.home-seasonal-legacy-experience .holiday-music-player button:focus-visible{outline:3px solid #fff0b3;outline-offset:3px}.home-seasonal-legacy-experience .holiday-music-status{font:12px/1.5 Arial,sans-serif;color:#fff0c8;flex:1 1 170px;min-width:0;max-width:290px}.home-seasonal-legacy-experience .holiday-audio-credit{flex-basis:100%;font:10px/1.45 Arial,sans-serif;color:#dfd1ad;margin:0 2px}.home-seasonal-legacy-guide{min-height:44px;display:inline-flex;align-items:center;justify-content:center}@media(max-width:700px){.home-seasonal-legacy-experience{padding:14px}.home-seasonal-legacy-guide{width:100%;text-align:center}.home-seasonal-legacy-experience .holiday-music-status{max-width:none;flex-basis:100%}.home-seasonal-legacy-experience .holiday-music-player{width:100%}.home-seasonal-legacy-experience .holiday-music-player button{width:100%}}
 #shore-holiday-guide .holiday-music-player{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:16px auto;padding:14px;border:1px solid #c8aa5e;border-radius:14px;background:#071e19}
 #shore-holiday-guide .holiday-music-player button{border:1px solid #e4c77b;border-radius:24px;padding:11px 18px;background:#a12e38;color:#fff5dc;font-weight:800;cursor:pointer}
 #shore-holiday-guide .holiday-music-status{font:12px/1.5 Arial,sans-serif;color:#f7e7bc}
@@ -1730,7 +1742,7 @@ Your browser does not support HTML5 video.
 
 /* 2026-12-18: disable the obsolete illustrated sleigh-chase animation. */
 #shore-holiday-guide .holiday-chase{display:none!important}
-.home-christmas-experience .home-christmas-copy small{display:none!important}
+.home-seasonal-legacy-experience .home-seasonal-legacy-copy small{display:none!important}
 
 /* Homepage featured original video cards */
 .home-featured-videos {
