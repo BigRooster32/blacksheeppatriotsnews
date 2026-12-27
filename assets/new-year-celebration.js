@@ -69,7 +69,7 @@
         <p><strong>HIM:</strong> Let every dream have room to grow; let kindness be the wealth we know.</p>
         <p><strong>BOTH:</strong> Happy New Year, raise your eyes; peace and love beneath these skies. Strong in spirit, rich in grace; balance and hope in every place.</p>
       </div>
-      <p class="bspm-ny-note">Firework visuals and original synthesized celebration sound are generated on this page. The male/female duet lyrics are an original draft; a sung studio recording has not yet been added.</p>
+      <p class="bspm-ny-note">Firework visuals and launch/explosion sound effects run on this page. Vocal music is visitor-controlled in the Spotify player.</p>
     `;
     host.prepend(panel);
     // Keep the floating player at document level so the section's overflow/isolation cannot clip it or trap its z-index.
