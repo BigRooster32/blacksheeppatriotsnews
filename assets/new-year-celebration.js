@@ -17,6 +17,7 @@
       .bspm-ny-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px 0}
       .bspm-ny-actions button{border:1px solid #f8dfa0;border-radius:999px;padding:13px 20px;background:linear-gradient(135deg,#f6dfa0,#bb8434);color:#17120a;font:900 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 24px #0007}
       .bspm-ny-actions button.secondary{background:#0b1830d9;color:#ffe7ad}
+      .bspm-ny-actions button[data-flyby]{border-color:#8fc9f5;background:linear-gradient(135deg,#244d79,#101d38);color:#eff8ff}
       .bspm-ny-actions button:focus-visible{outline:3px solid #fff;outline-offset:4px}
       .bspm-ny-pillars{margin:20px auto 10px;font:900 clamp(14px,2.2vw,20px) Arial,sans-serif;letter-spacing:.13em;color:#f9df9e}
       .bspm-ny-lyrics{max-width:760px;margin:24px auto 0;padding:18px;border:1px solid #ffffff30;border-radius:18px;background:#050b18b8;text-align:left}
@@ -43,6 +44,7 @@
       </div>
       <div class="bspm-ny-actions">
         <button type="button" data-start>Launch celebration + sound</button>
+        <button type="button" class="secondary" data-flyby>Play the 2027 sky show</button>
         <button type="button" class="secondary" data-mute aria-pressed="false">Sound: on</button>
       </div>
       <div class="bspm-ny-pillars">PEACE&nbsp; • &nbsp;LOVE&nbsp; • &nbsp;WEALTH&nbsp; • &nbsp;BALANCE</div>
@@ -121,6 +123,7 @@
     }
     const start=panel.querySelector('[data-start]');
     start.addEventListener('click',()=>{active=true;audioContext();if(!raf&&!reduce){resize();raf=requestAnimationFrame(frame)}start.textContent='Celebration running';});
+    panel.querySelector('[data-flyby]').addEventListener('click',()=>{window.dispatchEvent(new Event('bspm:newyear-flyby'));});
     panel.querySelector('[data-mute]').addEventListener('click',e=>{muted=!muted;e.currentTarget.textContent=muted?'Sound: off':'Sound: on';e.currentTarget.setAttribute('aria-pressed',String(muted));if(!muted)audioContext()});
     const target=new Date('2027-01-01T00:00:00-05:00').getTime();
     const tick=()=>{let ms=Math.max(0,target-Date.now());const vals={days:Math.floor(ms/86400000),hours:Math.floor(ms%86400000/3600000),minutes:Math.floor(ms%3600000/60000),seconds:Math.floor(ms%60000/1000)};Object.entries(vals).forEach(([k,v])=>{const el=panel.querySelector('[data-unit="'+k+'"]');if(el)el.textContent=String(v).padStart(2,'0')})};
