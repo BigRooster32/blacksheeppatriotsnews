@@ -17,6 +17,55 @@
       @media(prefers-reduced-motion:reduce){#bspm-2027-fireworks-screen{opacity:.6!important}.bspm-rocket-mark,.bspm-tab-rocket{animation:none!important}}
     `;
     document.head.appendChild(style);
+    // Replace the old gift-card silhouette with a clear, premium rocket profile.
+    const rocketDesign = document.createElement("style");
+    rocketDesign.textContent = `
+      #command-center-home .command-module-grid>a.command-module{
+        clip-path:polygon(50% 0%,88% 12%,100% 78%,77% 100%,50% 92%,23% 100%,0 78%,12% 12%)!important;
+        min-height:232px!important;padding:48px 22px 42px!important;
+        border:0!important;border-radius:0!important;
+        background:radial-gradient(ellipse at 50% 13%,rgba(255,226,166,.24),transparent 28%),linear-gradient(155deg,rgba(35,58,105,.98),rgba(5,14,34,.99) 66%,rgba(42,18,46,.98))!important;
+        filter:drop-shadow(0 0 7px rgba(255,194,99,.35)) drop-shadow(0 13px 15px rgba(0,0,0,.34))!important;
+        text-align:center!important;justify-content:center!important;
+      }
+      #command-center-home .command-module-grid>a.command-module:before{
+        content:""!important;display:block!important;position:absolute!important;
+        top:13px!important;left:50%!important;transform:translateX(-50%)!important;
+        width:44px!important;height:44px!important;border-radius:50%!important;
+        background:radial-gradient(circle,#fff7d9 0 7%,#ffc45f 9% 18%,rgba(255,133,69,.38) 34%,transparent 70%)!important;
+        box-shadow:0 0 22px rgba(255,190,91,.7)!important;z-index:2!important;
+      }
+      #command-center-home .command-module-grid>a.command-module:after{
+        content:""!important;display:block!important;position:absolute!important;
+        left:50%!important;bottom:10px!important;transform:translateX(-50%)!important;
+        width:46px!important;height:34px!important;
+        background:linear-gradient(180deg,rgba(255,243,194,.95),rgba(255,151,65,.82) 45%,rgba(255,74,64,.12) 100%)!important;
+        clip-path:polygon(28% 0,72% 0,100% 100%,50% 72%,0 100%)!important;
+        filter:drop-shadow(0 0 8px rgba(255,153,74,.7))!important;z-index:2!important;
+      }
+      #command-center-home .command-module-grid>a.command-module>span,
+      #command-center-home .command-module-grid>a.command-module>strong,
+      #command-center-home .command-module-grid>a.command-module>small,
+      #command-center-home .command-module-grid>a.command-module>b{
+        position:relative!important;z-index:4!important;text-align:center!important;
+      }
+      #command-center-home .command-module-grid>a.command-module>strong{font-size:clamp(15px,1.35vw,19px)!important;line-height:1.2!important}
+      #command-center-home .command-module-grid>a.command-module>small{max-width:230px!important;margin-inline:auto!important;line-height:1.4!important}
+      .command-nav a{
+        clip-path:polygon(0 14%,80% 14%,100% 50%,80% 86%,0 86%,7% 50%)!important;
+        border:0!important;border-radius:0!important;padding:11px 17px 11px 20px!important;
+        background:linear-gradient(105deg,rgba(26,43,79,.98),rgba(8,16,37,.98) 68%,rgba(83,34,42,.96))!important;
+        color:#fff2d1!important;filter:drop-shadow(0 0 5px rgba(255,195,99,.22))!important;
+        font-weight:800!important;letter-spacing:.25px!important;
+      }
+      .command-nav a.active-tab{background:linear-gradient(105deg,#8f1823,#e6b95d 55%,#174c88)!important;color:#fff!important}
+      .command-nav a .bspm-tab-rocket{font-size:15px!important;margin-right:5px!important}
+      @media(max-width:760px){
+        #command-center-home .command-module-grid>a.command-module{min-height:205px!important;padding:42px 16px 37px!important}
+        .command-nav a{padding:9px 13px 9px 15px!important;font-size:10px!important}
+      }
+    `;
+    document.head.appendChild(rocketDesign);
 
     const canvas=document.createElement("canvas");
     canvas.id="bspm-2027-fireworks-screen";
