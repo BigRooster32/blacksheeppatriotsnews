@@ -1,4 +1,4 @@
-/* BSPM New Year 2027 Celebration — self-contained visuals and synthesized firework audio. */
+/* BSPM New Year 2027 Celebration — cinematic fireworks, animated rooster couple overlay, and firework SFX. */
 (() => {
   const init = () => {
     const host = document.getElementById('new-year-2027');
@@ -38,11 +38,11 @@
     panel.setAttribute('aria-label','New Year 2027 celebration');
     panel.innerHTML = `
       <div class="bspm-ny-video-stage" aria-hidden="true">
-        <video data-ny-video="opening" muted playsinline preload="metadata" poster="assets/new-year-2027-celebration.svg?v=6">
-          <source src="https://pikaso.cdnpk.net/private/production/6501383171/P3L7tjD42C-h264.mp4?token=exp=1798588800~hmac=902da0cceea4270bf00d686a106f26f6dcd78073284a73e929be0301ec86b7ef" type="video/mp4">
+        <video data-ny-video="opening" muted playsinline autoplay preload="auto" poster="assets/new-year-2027-celebration.svg?v=6">
+          <source src="https://pikaso.cdnpk.net/private/production/6501380833/2d9563e9-192c-4c62-9aee-ca6dce9be7f7-0.mp4?token=exp=1798588800~hmac=0459c3072002ed1677a55af26b92c4612b76260059a4568d45584d08be2ddc5f" type="video/mp4">
         </video>
         <video data-ny-video="finale" muted playsinline preload="metadata" poster="assets/new-year-2027-celebration.svg?v=6">
-          <source src="https://pikaso.cdnpk.net/private/production/6501383208/KLaHnaAkqp-h264.mp4?token=exp=1798588800~hmac=4a65bd9f051fb6f48ff336ab43ae3c3464dbf85c6a1bba0fc3799e51de14e59e" type="video/mp4">
+          <source src="https://pikaso.cdnpk.net/private/production/6501381060/469442e5-6b84-4f16-91b7-ed48dd0784dc-0.mp4?token=exp=1798588800~hmac=be7466618875445e24225b513c55ce4285a4fd1097342b009afa5baa356a5154" type="video/mp4">
         </video>
         <img class="bspm-ny-couple-overlay" src="assets/new-year-2027-couple-overlay.svg?v=1" alt="" aria-hidden="true"/>
       </div>
