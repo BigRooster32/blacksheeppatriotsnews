@@ -1476,6 +1476,39 @@ body .section h2,body .section h3,body .card h3,body .command-welcome h1{font-fa
 @media(max-width:600px){.command-module-grid .command-module{min-height:190px!important;padding:21px!important}.command-nav a,.nav a,.tabs a{font-size:9px!important;padding:8px 10px!important}}
 </style>
 
+
+<style id="bspm-2027-rocket-fireworks-final">
+/* Fireworks are now actual animated canvas effects inside every newsroom destination card. */
+html body #command-center-home .command-module-grid>a.command-module{isolation:isolate!important;overflow:hidden!important}
+html body #command-center-home .command-module-grid>a.command-module .bspm-fireworks-layer,
+html body #new-year-2027>.bspm-fireworks-layer{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ z-index:1!important;display:block!important;pointer-events:none!important;opacity:.92!important;
+}
+html body #command-center-home .command-module-grid>a.command-module .bspm-card-rocket{
+ position:absolute!important;z-index:4!important;top:15px!important;right:17px!important;
+ display:block!important;font:normal 30px/1 Arial,sans-serif!important;
+ filter:drop-shadow(0 0 7px #ffd77b) drop-shadow(0 0 14px #69caff)!important;
+ transform:rotate(-34deg)!important;animation:bspmRocketLift 2.8s ease-in-out infinite!important;
+ pointer-events:none!important;
+}
+@keyframes bspmRocketLift{0%,100%{translate:0 0;filter:drop-shadow(0 0 5px #ffd77b)}50%{translate:-5px -8px;filter:drop-shadow(0 0 12px #fff) drop-shadow(0 0 20px #69caff)}}
+html body #command-center-home .command-module-grid>a.command-module>span,
+html body #command-center-home .command-module-grid>a.command-module>strong,
+html body #command-center-home .command-module-grid>a.command-module>small,
+html body #command-center-home .command-module-grid>a.command-module>b{position:relative!important;z-index:3!important}
+html body .container .header .nav.command-nav>a .bspm-nav-rocket{
+ display:inline-block!important;margin-right:6px!important;font-size:13px!important;
+ line-height:1!important;filter:drop-shadow(0 0 5px rgba(255,207,111,.55))!important;
+ animation:bspmTabRocket 3.8s ease-in-out infinite!important;
+}
+html body .container .header .nav.command-nav>a:nth-child(3n) .bspm-nav-rocket{animation-delay:-1.2s!important}
+@keyframes bspmTabRocket{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-3px) rotate(8deg)}}
+html body #new-year-2027{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+html body #new-year-2027>.bspm-ny-celebration{position:relative!important;z-index:2!important}
+html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
+@media(prefers-reduced-motion:reduce){html body #command-center-home .bspm-card-rocket,html body .bspm-nav-rocket{animation:none!important}}
+</style>
 </head>
 <body class="breaking-live america-250-mode">
 <div class="patriot-frame-left"></div>
@@ -1522,7 +1555,7 @@ body .section h2,body .section h3,body .card h3,body .command-welcome h1{font-fa
 <div class="nym-kicker">THE BSPM 2027 SOUNDTRACK</div><h2>Turn Up the New Year</h2>
 <p>Party anthems, midnight classics, and songs for a fresh start. Press play inside Spotify to listen. The playlist opens through Spotify's licensed player; this site does not host or redistribute copyrighted recordings.</p>
 <div class="nym-grid">
-<div><iframe title="New Year's Eve Party Bangers Spotify playlist" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1tR5biynin6?utm_source=generator" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div><iframe title="New Year's Eve Party Bangers Spotify playlist" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1tR5biynin6?utm_source=generator&autoplay=1" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <div><div class="nym-tracks">
 <a class="nym-track" href="https://open.spotify.com/search/1999%20Prince" target="_blank" rel="noopener noreferrer"><strong>1999</strong><span>Prince ↗</span></a>
 <a class="nym-track" href="https://open.spotify.com/search/Celebration%20Kool%20%26%20the%20Gang" target="_blank" rel="noopener noreferrer"><strong>Celebration</strong><span>Kool &amp; the Gang ↗</span></a>
@@ -2592,7 +2625,7 @@ setInterval(loadDailyEarthHealth,60*60*1000);
 @media(max-width:650px){#banking-gift-drop{padding:22px 15px!important;border-radius:0 0 16px 16px!important}#banking-gift-drop .gift-breaking-headline{font-size:clamp(1.45rem,7vw,2rem)}}
 </style>
 <script src="assets/new-year-flyby.js?v=4" defer></script>
-<script src="assets/new-year-fireworks.js?v=1" defer></script>
+<script src="assets/new-year-fireworks.js?v=2" defer></script>
 
 <script id="bspm-newyear-fireworks-engine">
 /* BSPM NEW YEAR FIREWORKS EXPERIENCE v1: original canvas fireworks, bottle rockets, roman candles and fountains. */
