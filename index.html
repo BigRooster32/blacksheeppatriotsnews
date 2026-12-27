@@ -1541,6 +1541,10 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
  <section class="newyear-music-hub" id="newyear-music" aria-label="New Year 2027 soundtrack">
 <style>
 .newyear-music-hub{margin:22px 0 28px;padding:clamp(18px,3vw,28px);border:1px solid rgba(245,211,132,.65);border-radius:20px;background:radial-gradient(circle at 50% 0,rgba(55,95,185,.25),transparent 65%),linear-gradient(140deg,#071329,#17102d 60%,#071b32);box-shadow:0 14px 38px #0005}
+
+.newyear-music-hub .bspm-music-launch{display:inline-flex;align-items:center;gap:10px;margin:8px 0 18px;padding:14px 20px;border:1px solid #ffe4a0;border-radius:999px;background:linear-gradient(110deg,#f7d989,#d18b32 55%,#a64a29);color:#17101a;font:900 12px Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;box-shadow:0 8px 26px #0008;cursor:pointer}
+.newyear-music-hub .bspm-music-launch:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.newyear-music-hub .bspm-music-launch:before{content:"🚀";font-size:19px}
 .newyear-music-hub .nym-kicker{color:#f5d68e;font-size:10px;font-weight:900;letter-spacing:2.5px}
 .newyear-music-hub h2{margin:8px 0;color:#fff0c9;font:900 clamp(23px,3vw,34px) Georgia,serif}
 .newyear-music-hub p{color:#dce6ff;font-size:13px;line-height:1.65}
@@ -1552,10 +1556,10 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 .newyear-music-hub .nym-note{font-size:10px;color:#b8c5df;margin-top:10px}
 @media(max-width:760px){.newyear-music-hub .nym-grid{grid-template-columns:1fr}.newyear-music-hub iframe{height:352px}}
 </style>
-<div class="nym-kicker">THE BSPM 2027 SOUNDTRACK</div><h2>Turn Up the New Year</h2>
+<button class="bspm-music-launch" id="bspm-launch-2027-show" type="button">Launch fireworks + play 2027 music</button><div class="nym-kicker">THE BSPM 2027 SOUNDTRACK</div><h2>Turn Up the New Year</h2>
 <p>Party anthems, midnight classics, and songs for a fresh start. Press play inside Spotify to listen. The playlist opens through Spotify's licensed player; this site does not host or redistribute copyrighted recordings.</p>
 <div class="nym-grid">
-<div><iframe title="New Year's Eve Party Bangers Spotify playlist" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1tR5biynin6?utm_source=generator&autoplay=1" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div><iframe title="New Year's Eve Party Bangers Spotify playlist" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1tR5biynin6?utm_source=generator" loading="eager" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <div><div class="nym-tracks">
 <a class="nym-track" href="https://open.spotify.com/search/1999%20Prince" target="_blank" rel="noopener noreferrer"><strong>1999</strong><span>Prince ↗</span></a>
 <a class="nym-track" href="https://open.spotify.com/search/Celebration%20Kool%20%26%20the%20Gang" target="_blank" rel="noopener noreferrer"><strong>Celebration</strong><span>Kool &amp; the Gang ↗</span></a>
@@ -2625,7 +2629,7 @@ setInterval(loadDailyEarthHealth,60*60*1000);
 @media(max-width:650px){#banking-gift-drop{padding:22px 15px!important;border-radius:0 0 16px 16px!important}#banking-gift-drop .gift-breaking-headline{font-size:clamp(1.45rem,7vw,2rem)}}
 </style>
 <script src="assets/new-year-flyby.js?v=4" defer></script>
-<script src="assets/new-year-fireworks.js?v=2" defer></script>
+<script src="assets/new-year-fireworks.js?v=3" defer></script>
 
 <script id="bspm-newyear-fireworks-engine">
 /* BSPM NEW YEAR FIREWORKS EXPERIENCE v1: original canvas fireworks, bottle rockets, roman candles and fountains. */
