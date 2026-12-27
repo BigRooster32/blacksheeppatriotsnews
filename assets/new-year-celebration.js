@@ -74,7 +74,7 @@
 
     // Alternate the two original cinematic firework clips; the site's canvas adds live sparks on top.
     const skyClips = [...panel.querySelectorAll('[data-ny-video]')];
-    if (!reduce && skyClips.length === 2) {
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && skyClips.length === 2) {
       const playSkyClip = index => {
         skyClips.forEach((clip, i) => {
           clip.classList.toggle('is-active', i === index);
