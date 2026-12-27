@@ -6,7 +6,12 @@
     const style = document.createElement('style');
     style.textContent = `
       .bspm-ny-celebration{position:relative;isolation:isolate;overflow:hidden;margin:18px 0 26px;padding:clamp(22px,4vw,48px);border:1px solid rgba(244,211,139,.72);border-radius:26px;background:radial-gradient(ellipse at 50% 0%,#263b69 0%,#111b35 38%,#070b16 78%);box-shadow:0 22px 70px #0009;color:#fff;text-align:center}
-      .bspm-ny-celebration canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}.bspm-ny-celebration>:not(canvas){position:relative;z-index:1}
+      .bspm-ny-video-stage{position:absolute!important;inset:0;z-index:0!important;overflow:hidden;pointer-events:none;background:#050b1c}
+      .bspm-ny-video-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}
+      .bspm-ny-video-stage video.is-active{opacity:.56}
+      .bspm-ny-video-stage:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,8,22,.46),rgba(3,8,22,.18) 38%,rgba(3,8,22,.76)),radial-gradient(ellipse at center,transparent 18%,rgba(3,8,22,.32) 100%)}
+      .bspm-ny-celebration canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}.bspm-ny-celebration>:not(canvas):not(.bspm-ny-video-stage){position:relative;z-index:2}
+      .bspm-ny-mascots{display:block;width:min(100%,650px);height:auto;margin:20px auto 14px;border:1px solid rgba(255,226,168,.8);border-radius:18px;box-shadow:0 18px 42px rgba(0,0,0,.5),0 0 24px rgba(245,205,122,.22)}
       .bspm-ny-eyebrow{font:900 11px/1.4 Arial,sans-serif;letter-spacing:.24em;color:#f5d98c;text-transform:uppercase}
       .bspm-ny-title{margin:10px 0 8px;font:900 clamp(2.5rem,8vw,6.5rem)/.98 Arial,sans-serif;letter-spacing:.04em;color:#ffe7a8;text-shadow:0 4px 24px #d99b32aa,0 2px 5px #000}
       .bspm-ny-sub{max-width:760px;margin:0 auto 22px;color:#edf2ff;font:500 clamp(14px,2vw,19px)/1.6 Arial,sans-serif}
@@ -25,17 +30,26 @@
       .bspm-ny-lyrics p{margin:7px 0;color:#e8edf8;font:500 14px/1.65 Arial,sans-serif}
       .bspm-ny-note{margin:14px auto 0;max-width:760px;color:#cbd5e7;font:500 11px/1.6 Arial,sans-serif}
       @media(max-width:520px){.bspm-ny-count{gap:6px}.bspm-ny-unit{padding:10px 3px}.bspm-ny-unit span{font-size:8px;letter-spacing:.1em}.bspm-ny-actions button{width:100%;max-width:290px}}
-      @media(prefers-reduced-motion:reduce){.bspm-ny-celebration *{scroll-behavior:auto!important}}
+      @media(prefers-reduced-motion:reduce){.bspm-ny-celebration *{scroll-behavior:auto!important}.bspm-ny-video-stage video{display:none!important}}
     `;
     document.head.appendChild(style);
     const panel = document.createElement('section');
     panel.className = 'bspm-ny-celebration';
     panel.setAttribute('aria-label','New Year 2027 celebration');
     panel.innerHTML = `
+      <div class="bspm-ny-video-stage" aria-hidden="true">
+        <video data-ny-video="opening" muted playsinline preload="metadata" poster="assets/new-year-2027-celebration.svg?v=6">
+          <source src="https://pikaso.cdnpk.net/private/production/6501383171/P3L7tjD42C-h264.mp4?token=exp=1798588800~hmac=902da0cceea4270bf00d686a106f26f6dcd78073284a73e929be0301ec86b7ef" type="video/mp4">
+        </video>
+        <video data-ny-video="finale" muted playsinline preload="metadata" poster="assets/new-year-2027-celebration.svg?v=6">
+          <source src="https://pikaso.cdnpk.net/private/production/6501383208/KLaHnaAkqp-h264.mp4?token=exp=1798588800~hmac=4a65bd9f051fb6f48ff336ab43ae3c3464dbf85c6a1bba0fc3799e51de14e59e" type="video/mp4">
+        </video>
+      </div>
       <canvas aria-hidden="true"></canvas>
       <div class="bspm-ny-eyebrow">Black Sheep Patriot Media presents</div>
       <h2 class="bspm-ny-title">HELLO 2027</h2>
       <p class="bspm-ny-sub">A new year. A fresh beginning. A world with more peace, more love, lasting prosperity, and balance.</p>
+      <img class="bspm-ny-mascots" src="assets/new-year-2027-celebration.svg?v=6" alt="The Black Sheep Patriot Media rooster and hen celebrating beneath fireworks over the city skyline" loading="lazy" decoding="async"/>
       <div class="bspm-ny-count" aria-label="Countdown to January 1, 2027">
         <div class="bspm-ny-unit"><strong data-unit="days">--</strong><span>DAYS</span></div>
         <div class="bspm-ny-unit"><strong data-unit="hours">--</strong><span>HOURS</span></div>
@@ -57,6 +71,29 @@
       <p class="bspm-ny-note">Firework visuals and original synthesized celebration sound are generated on this page. The male/female duet lyrics are an original draft; a sung studio recording has not yet been added.</p>
     `;
     host.prepend(panel);
+
+    // Alternate the two original cinematic firework clips; the site's canvas adds live sparks on top.
+    const skyClips = [...panel.querySelectorAll('[data-ny-video]')];
+    if (!reduce && skyClips.length === 2) {
+      const playSkyClip = index => {
+        skyClips.forEach((clip, i) => {
+          clip.classList.toggle('is-active', i === index);
+          if (i !== index) { try { clip.pause(); } catch (_) {} }
+        });
+        const activeClip = skyClips[index];
+        try { activeClip.currentTime = 0; } catch (_) {}
+        const playAttempt = activeClip.play();
+        if (playAttempt && typeof playAttempt.catch === 'function') playAttempt.catch(() => {});
+      };
+      skyClips[0].addEventListener('ended', () => playSkyClip(1));
+      skyClips[1].addEventListener('ended', () => playSkyClip(0));
+      skyClips.forEach(clip => clip.addEventListener('error', () => {
+        if (skyClips.every(item => item.error || item.networkState === HTMLMediaElement.NETWORK_NO_SOURCE)) {
+          panel.classList.add('bspm-ny-video-unavailable');
+        }
+      }));
+      playSkyClip(0);
+    }
 
     const canvas = panel.querySelector('canvas');
     const ctx = canvas.getContext('2d');
