@@ -1523,7 +1523,8 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 @media(prefers-reduced-motion:reduce){#bspm-audio-entry *{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body class="breaking-live america-250-mode">\n<div id="bspm-audio-entry" role="dialog" aria-modal="true" aria-labelledby="bspm-entry-title"><div class="entry-panel"><div class="entry-kicker">BLACK SHEEP PATRIOT MEDIA • NEW YEAR 2027</div><h1 id="bspm-entry-title">THE CELEBRATION STARTS HERE</h1><p>Step inside the BSPM New Year experience. Turn on the original celebration soundtrack and launch the fireworks with one click.</p><button id="bspm-enter-with-sound" type="button">ENTER BSPM • SOUND ON</button><p class="entry-foot">Licensed popular vocal songs are available in the Spotify soundtrack player once you enter. Press Play there to start them.</p></div></div>
+<body class="breaking-live america-250-mode">\n<audio id="bspm-public-domain-anthem" preload="none" loop src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Auld_Lang_Syne.ogg"></audio>
+<div id="bspm-audio-entry" role="dialog" aria-modal="true" aria-labelledby="bspm-entry-title"><div class="entry-panel"><div class="entry-kicker">BLACK SHEEP PATRIOT MEDIA • NEW YEAR 2027</div><h1 id="bspm-entry-title">THE CELEBRATION STARTS HERE</h1><p>Step inside the BSPM New Year experience. Start a public-domain vocal recording of Auld Lang Syne alongside the original 2027 celebration soundtrack and fireworks.</p><button id="bspm-enter-with-sound" type="button">ENTER BSPM • SOUND ON</button><p class="entry-foot">Includes a historic public-domain vocal performance of Auld Lang Syne. Your one-click entrance starts the original BSPM 2027 instrumental theme and fireworks too.</p></div></div>
 <div class="patriot-frame-left"></div>
 <div class="patriot-frame-right"></div>
 <div class="patriot-frame-bottom"></div>
@@ -1569,7 +1570,7 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 .newyear-music-hub .nym-note{font-size:10px;color:#b8c5df;margin-top:10px}
 @media(max-width:760px){.newyear-music-hub .nym-grid{grid-template-columns:1fr}.newyear-music-hub iframe{height:352px}}
 </style>
-<button class="bspm-music-launch" id="bspm-launch-2027-show" type="button">LAUNCH FIREWORKS SHOW</button><div class="nym-kicker">THE BSPM 2027 SOUNDTRACK</div><h2>Turn Up the New Year</h2>
+<button class="bspm-music-launch" id="bspm-launch-2027-show" type="button">LAUNCH FIREWORKS SHOW</button><div class="nym-kicker">THE BSPM 2027 SOUNDTRACK</div><div class="nym-track"><strong>Public-domain vocal classic: Auld Lang Syne</strong><span>Frank C. Stanley • 1910 recording • 2:22 • Public domain in the U.S. <a href="https://commons.wikimedia.org/wiki/File:Auld_Lang_Syne.ogg" target="_blank" rel="noopener noreferrer">Source &amp; rights ↗</a></span></div><p class="nym-note">The 2027 instrumental celebration theme is original BSPM browser-generated music. For a newer 2027-themed candidate, <a href="https://pixabay.com/music/christmas-new-year-happy-new-year-music-655669/" target="_blank" rel="noopener noreferrer">preview GR0ZA’s New Year track on Pixabay</a>. It is free under Pixabay’s Content License, but is not yet hosted in this site player.</p><h2>Turn Up the New Year</h2>
 <p>Sing-along New Year anthems and big vocal hits. First press Play in the Spotify player below; once the song starts, launch the fireworks. Spotify keeps the licensed vocals playing while the fireworks and live sound effects run. Your browser will not allow this site to start copyrighted songs automatically.</p>
 <div class="nym-grid">
 <div><iframe title="New Year's Eve Party Bangers Spotify playlist" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1tR5biynin6?utm_source=generator" loading="eager" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -2903,5 +2904,9 @@ html body #command-center-home .command-module-grid>a.module-about{--tile-accent
 }
 </style>
 
+
+<script id="bspm-sound-on-entry">
+(()=>{const enter=document.getElementById("bspm-enter-with-sound"),gate=document.getElementById("bspm-audio-entry"),replay=document.getElementById("bspm-site-audio-control");if(!enter||!gate)return;const playAnthem=()=>{const anthem=document.getElementById("bspm-public-domain-anthem");if(anthem){anthem.volume=.62;const p=anthem.play();if(p&&p.catch)p.catch(e=>console.warn("BSPM anthem playback blocked",e));}};const launch=()=>{gate.hidden=true;document.body.classList.add("bspm-audio-enabled");playAnthem();window.dispatchEvent(new Event("bspm:newyear-launch"));const fire=document.getElementById("bspm-launch-2027-show");if(fire)fire.textContent="2027 MUSIC + FIREWORKS PLAYING";};enter.addEventListener("click",launch);if(replay)replay.addEventListener("click",()=>{playAnthem();window.dispatchEvent(new Event("bspm:newyear-launch"));});})();
+</script>
 </body>
 </html>
