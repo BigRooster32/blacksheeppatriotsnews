@@ -1,49 +1,56 @@
-/* BSPM 2027 page-wide rocket and fireworks show. Audio starts only after a visitor presses Launch, as browsers require a gesture. */
+/* BSPM 2027: unmistakable full-screen fireworks, animated rocket directory cards, and original musical fanfare. */
 (() => {
   const boot = () => {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const cards = [...document.querySelectorAll("#command-center-home .command-module-grid > a.command-module")];
-    const nav = document.querySelector(".newyear-celebration-nav");
-    if (nav && !nav.querySelector(".bspm-nav-rocket")) {
-      nav.querySelectorAll("a").forEach((a,i) => {
-        const mark=document.createElement("span");
-        mark.className="bspm-nav-rocket";
-        mark.setAttribute("aria-hidden","true");
-        mark.textContent=["🚀","🎆","✨","🌎","🌊","💫","⚡","🏆","🎇","📚","⭐","✉","🎆"][i]||"🚀";
-        a.prepend(mark);
-      });
+    if (window.__bspm2027ShowInstalled) return;
+    window.__bspm2027ShowInstalled = true;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const style = document.createElement("style");
+    style.textContent = `
+      #bspm-2027-fireworks-screen{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;z-index:9998!important;display:block!important;pointer-events:none!important;opacity:.88!important}
+      #command-center-home .command-module-grid>a.command-module{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+      #command-center-home .command-module-grid>a.command-module .bspm-card-fireworks{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:1!important;pointer-events:none!important;opacity:.95!important}
+      #command-center-home .command-module-grid>a.command-module .bspm-rocket-mark{position:absolute!important;z-index:5!important;right:17px!important;top:14px!important;font:normal 29px/1 Arial!important;filter:drop-shadow(0 0 8px #ffd477) drop-shadow(0 0 14px #ff9a52)!important;animation:bspmRocketRise 2.2s ease-in-out infinite!important;pointer-events:none!important}
+      #command-center-home .command-module-grid>a.command-module>*:not(canvas):not(.bspm-rocket-mark){position:relative!important;z-index:3!important}
+      #command-center-home .command-module-grid>a.command-module .newyear-fireworks-canvas{display:none!important}
+      .command-nav a .bspm-tab-rocket{display:inline-block!important;margin-right:6px!important;font-size:14px!important;filter:drop-shadow(0 0 6px #ffcf72)!important;animation:bspmRocketRise 2.6s ease-in-out infinite!important}
+      @keyframes bspmRocketRise{0%,100%{transform:translateY(2px) rotate(-12deg)}50%{transform:translateY(-7px) rotate(10deg)}}
+      @media(prefers-reduced-motion:reduce){#bspm-2027-fireworks-screen{opacity:.6!important}.bspm-rocket-mark,.bspm-tab-rocket{animation:none!important}}
+    `;
+    document.head.appendChild(style);
+
+    const canvas=document.createElement("canvas");
+    canvas.id="bspm-2027-fireworks-screen";
+    canvas.setAttribute("aria-hidden","true");
+    document.body.appendChild(canvas);
+    const ctx=canvas.getContext("2d");
+    let w=0,h=0,last=0,nextLaunch=0,raf=0;
+    const rockets=[],sparks=[];
+    const colors=["#fff2bd","#ffc45f","#ff6e91","#7ed4ff","#d6a4ff","#8cf0c5","#ffffff","#ff875b"];
+    const resize=()=>{const d=Math.min(devicePixelRatio||1,1.5);w=innerWidth;h=innerHeight;canvas.width=Math.max(1,Math.round(w*d));canvas.height=Math.max(1,Math.round(h*d));ctx.setTransform(d,0,0,d,0,0)};
+    function launch(x){const px=x??w*(.08+Math.random()*.84);rockets.push({x:px,y:h+10,target:h*(.12+Math.random()*.52),vx:(Math.random()-.5)*.7,vy:-(5+Math.random()*3.2),color:colors[Math.floor(Math.random()*colors.length)],tail:[]})}
+    function explode(x,y,color){const n=75+Math.floor(Math.random()*65),angle=Math.random()*Math.PI*2;for(let i=0;i<n;i++){const a=angle+Math.PI*2*i/n+(Math.random()-.5)*.08,spd=1.5+Math.random()*4.1;sparks.push({x,y,vx:Math.cos(a)*spd,vy:Math.sin(a)*spd,life:1,decay:.008+Math.random()*.009,size:.8+Math.random()*2.1,color:Math.random()<.2?"#fff":color,gravity:.035+Math.random()*.025})}for(let i=0;i<18;i++)sparks.push({x,y,vx:(Math.random()-.5)*2.4,vy:(Math.random()-.5)*2.4,life:1,decay:.02+Math.random()*.025,size:1+Math.random()*2.2,color:"#fff",gravity:.025})}
+    function frame(t){raf=requestAnimationFrame(frame);const dt=Math.min(2,(t-(last||t))/16.67);last=t;ctx.clearRect(0,0,w,h);if(t>nextLaunch){launch();if(Math.random()<.58)setTimeout(()=>launch(),120);nextLaunch=t+(reduced?1500:560+Math.random()*620)}
+      for(let i=rockets.length-1;i>=0;i--){const r=rockets[i];r.tail.push({x:r.x,y:r.y});if(r.tail.length>14)r.tail.shift();r.x+=r.vx*dt;r.y+=r.vy*dt;r.vy+=.045*dt;r.tail.forEach((p,j)=>{ctx.globalAlpha=(j/r.tail.length)*.78;ctx.fillStyle=r.color;ctx.shadowColor=r.color;ctx.shadowBlur=9;ctx.beginPath();ctx.arc(p.x,p.y,1.2+j*.055,0,Math.PI*2);ctx.fill()});ctx.globalAlpha=1;ctx.fillStyle="#fff";ctx.shadowColor=r.color;ctx.shadowBlur=16;ctx.beginPath();ctx.arc(r.x,r.y,2.7,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;if(r.y<=r.target||r.vy>-.1){explode(r.x,r.y,r.color);rockets.splice(i,1)}}
+      for(let i=sparks.length-1;i>=0;i--){const p=sparks[i];p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.988;p.vy=p.vy*.988+p.gravity*dt;p.life-=p.decay*dt;if(p.life<=0){sparks.splice(i,1);continue}ctx.globalAlpha=Math.max(0,p.life);ctx.fillStyle=p.color;ctx.shadowColor=p.color;ctx.shadowBlur=9;ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,Math.PI*2);ctx.fill()}
+      ctx.globalAlpha=1;ctx.shadowBlur=0;
     }
-    const colors=["#ffe7a0","#ffb85c","#ff789c","#77caff","#d6a5ff","#8df0cf","#ffffff"];
-    const attachCanvas = (host,full=false) => {
-      if(host.querySelector(":scope > canvas.bspm-fireworks-layer"))return;
-      const canvas=document.createElement("canvas");
-      canvas.className="bspm-fireworks-layer";
-      canvas.setAttribute("aria-hidden","true");
-      host.prepend(canvas);
-      const ctx=canvas.getContext("2d");
-      let w=0,h=0,raf=0,last=0,rockets=[],sparks=[],active=true;
-      const resize=()=>{const r=host.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);w=r.width;h=r.height;canvas.width=Math.max(1,Math.round(w*d));canvas.height=Math.max(1,Math.round(h*d));ctx.setTransform(d,0,0,d,0,0)};
-      const launch=()=>{const x=w*(.12+Math.random()*.76),target=h*(.12+Math.random()*.56),color=colors[Math.floor(Math.random()*colors.length)];rockets.push({x,y:h+5,target,vy:-(3.4+Math.random()*2.5),color,trail:[]})};
-      const explode=(x,y,color)=>{const count=34+Math.floor(Math.random()*30);for(let i=0;i<count;i++){const a=Math.PI*2*i/count,v=1+Math.random()*3.4;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:40+Math.random()*35,max:75,color:Math.random()<.18?"#fff":color,size:.8+Math.random()*1.8})}};
-      const frame=t=>{if(!active||reduce)return;raf=requestAnimationFrame(frame);const dt=Math.min(2,(t-(last||t))/16.67);last=t;if(t-(host._lastLaunch||0)>(full?520:850)){host._lastLaunch=t;launch();if(full&&Math.random()<.55)launch()}
-        ctx.clearRect(0,0,w,h);
-        for(let i=rockets.length-1;i>=0;i--){const r=rockets[i];r.trail.push({x:r.x,y:r.y});if(r.trail.length>12)r.trail.shift();r.y+=r.vy*dt;r.vy+=.035*dt;r.trail.forEach((p,j)=>{ctx.globalAlpha=(j/r.trail.length)*.8;ctx.fillStyle=r.color;ctx.beginPath();ctx.arc(p.x,p.y,1.2+j*.04,0,Math.PI*2);ctx.fill()});ctx.globalAlpha=1;ctx.fillStyle="#fff";ctx.shadowColor=r.color;ctx.shadowBlur=12;ctx.beginPath();ctx.arc(r.x,r.y,2,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;if(r.y<=r.target||r.vy>-.1){explode(r.x,r.y,r.color);rockets.splice(i,1)}}
-        for(let i=sparks.length-1;i>=0;i--){const p=sparks[i];p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.985;p.vy=p.vy*.985+.025*dt;p.life-=dt;ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.fillStyle=p.color;ctx.shadowColor=p.color;ctx.shadowBlur=8;ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,Math.PI*2);ctx.fill();if(p.life<=0)sparks.splice(i,1)}
-        ctx.globalAlpha=1;ctx.shadowBlur=0;
-      };
-      const io=new IntersectionObserver(entries=>{const visible=entries.some(e=>e.isIntersecting);if(visible&&!active){active=true;if(!reduce)raf=requestAnimationFrame(frame)}else if(!visible&&active){active=false;cancelAnimationFrame(raf);ctx.clearRect(0,0,w,h)}});
-      resize();window.addEventListener("resize",resize,{passive:true});io.observe(host);if(!reduce)raf=requestAnimationFrame(frame);
-      host._bspmShow={launch:()=>{for(let i=0;i<3;i++)setTimeout(launch,i*180)}};
-    };
-    cards.forEach((card,i)=>{
-      card.style.setProperty("--rocket-card-hue",String(i%7));
-      if(!card.querySelector(".bspm-card-rocket")){const rocket=document.createElement("span");rocket.className="bspm-card-rocket";rocket.setAttribute("aria-hidden","true");rocket.textContent="🚀";card.prepend(rocket)}
-      attachCanvas(card);
-    });
-    const hero=document.querySelector("#new-year-2027");
-    if(hero)attachCanvas(hero,true);
-    const launchBtn=document.querySelector("#new-year-2027 [data-start]");
-    if(launchBtn)launchBtn.addEventListener("click",()=>{cards.forEach(c=>c._bspmShow?.launch());hero?._bspmShow?.launch()});
+    resize();addEventListener("resize",resize,{passive:true});raf=requestAnimationFrame(frame);
+
+    const cards=[...document.querySelectorAll("#command-center-home .command-module-grid>a.command-module")];
+    cards.forEach((card,i)=>{if(!card.querySelector(".bspm-rocket-mark")){const mark=document.createElement("span");mark.className="bspm-rocket-mark";mark.setAttribute("aria-hidden","true");mark.textContent=["🚀","🎆","🚀","✨","🎇","🚀"][i%6];card.appendChild(mark)}if(!card.querySelector(".bspm-card-fireworks")){const c=document.createElement("canvas");c.className="bspm-card-fireworks";c.setAttribute("aria-hidden","true");card.prepend(c);const g=c.getContext("2d");let cw=0,ch=0,cl=0,ct=0,cr=[],cs=[];const rs=()=>{const d=Math.min(devicePixelRatio||1,1.2),r=card.getBoundingClientRect();cw=r.width;ch=r.height;c.width=Math.max(1,cw*d);c.height=Math.max(1,ch*d);g.setTransform(d,0,0,d,0,0)};const b=(x,y,col)=>{for(let k=0;k<34;k++){const a=Math.PI*2*k/34,v=1+Math.random()*2.7;cs.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1,col})}};const tick=t=>{if(!card.isConnected)return;cl=requestAnimationFrame(tick);if(!ct)ct=t;g.clearRect(0,0,cw,ch);if(t-ct>(reduced?2200:950+Math.random()*650)){ct=t;cr.push({x:cw*(.2+Math.random()*.6),y:ch+2,ty:ch*(.18+Math.random()*.35),vy:-2.8-Math.random()*1.6,col:colors[(i+Math.floor(Math.random()*colors.length))%colors.length]})}for(let k=cr.length-1;k>=0;k--){const p=cr[k];p.y+=p.vy;if(p.y<p.ty){b(p.x,p.y,p.col);cr.splice(k,1)}else{g.fillStyle=p.col;g.shadowBlur=9;g.shadowColor=p.col;g.fillRect(p.x,p.y,2,4)}}for(let k=cs.length-1;k>=0;k--){const p=cs[k];p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.life-=.025;if(p.life<=0){cs.splice(k,1);continue}g.globalAlpha=p.life;g.fillStyle=p.col;g.shadowBlur=5;g.shadowColor=p.col;g.fillRect(p.x,p.y,2,2)}g.globalAlpha=1;g.shadowBlur=0};new ResizeObserver(rs).observe(card);rs();cl=requestAnimationFrame(tick)}});
+    const nav=document.querySelector(".command-nav");
+    if(nav)nav.querySelectorAll("a").forEach((a,i)=>{if(!a.querySelector(".bspm-tab-rocket")){const mark=document.createElement("span");mark.className="bspm-tab-rocket";mark.setAttribute("aria-hidden","true");mark.textContent=["🚀","🎆","✨","🌎","🚀","⚡","🎇"][i%7];a.prepend(mark)}});
+
+    // Browser audio policy requires a direct visitor gesture. This is an original celebratory melody,
+    // separate from the licensed Spotify playlist embedded in the soundtrack panel.
+    let ac=null,musicTimer=null,musicStep=0,musicOn=false;
+    const melody=[523.25,659.25,783.99,1046.5,987.77,783.99,659.25,783.99,880,1046.5,1318.51,1174.66,1046.5,880,783.99,659.25];
+    const chords=[[261.63,329.63,392],[196,246.94,293.66],[220,261.63,329.63],[174.61,220,261.63]];
+    function note(freq,start,duration,volume,wave="sine"){const o=ac.createOscillator(),gain=ac.createGain(),filter=ac.createBiquadFilter();o.type=wave;o.frequency.setValueAtTime(freq,start);filter.type="lowpass";filter.frequency.value=2200;gain.gain.setValueAtTime(.0001,start);gain.gain.exponentialRampToValueAtTime(volume,start+.035);gain.gain.exponentialRampToValueAtTime(.0001,start+duration);o.connect(filter).connect(gain).connect(ac.destination);o.start(start);o.stop(start+duration+.04)}
+    function musicBeat(){if(!musicOn||!ac)return;const now=ac.currentTime;const n=melody[musicStep%melody.length];note(n,now,.34,.07,"triangle");if(musicStep%4===0)chords[Math.floor(musicStep/4)%4].forEach(f=>note(f,now,.85,.022,"sine"));if(musicStep%2===0)note(n/2,now,.22,.025,"sine");musicStep++;musicTimer=setTimeout(musicBeat,340)}
+    function startShow(){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ac=ac||new AC();if(ac.state==="suspended")ac.resume();if(!musicOn){musicOn=true;musicBeat()}for(let i=0;i<6;i++)setTimeout(()=>launch(w*(.12+.15*i)),i*150);const btn=document.querySelector("#new-year-2027 [data-start]");if(btn)btn.textContent="2027 music + fireworks playing";}catch(e){console.warn("BSPM audio could not start",e)}}
+    document.addEventListener("click",e=>{if(e.target.closest("#new-year-2027 [data-start],#bspm-launch-2027-show"))startShow()});
+    window.addEventListener("bspm:newyear-launch",startShow);
   };
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot,{once:true});else boot();
 })();
