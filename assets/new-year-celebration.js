@@ -6,7 +6,7 @@
     const style = document.createElement('style');
     style.textContent = `
       .bspm-ny-celebration{position:relative;isolation:isolate;overflow:hidden;margin:18px 0 26px;padding:clamp(22px,4vw,48px);border:1px solid rgba(244,211,139,.72);border-radius:26px;background:radial-gradient(ellipse at 50% 0%,#263b69 0%,#111b35 38%,#070b16 78%);box-shadow:0 22px 70px #0009;color:#fff;text-align:center}
-      .bspm-ny-celebration canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+      .bspm-ny-celebration canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}.bspm-ny-celebration>:not(canvas){position:relative;z-index:1}
       .bspm-ny-eyebrow{font:900 11px/1.4 Arial,sans-serif;letter-spacing:.24em;color:#f5d98c;text-transform:uppercase}
       .bspm-ny-title{margin:10px 0 8px;font:900 clamp(2.5rem,8vw,6.5rem)/.98 Arial,sans-serif;letter-spacing:.04em;color:#ffe7a8;text-shadow:0 4px 24px #d99b32aa,0 2px 5px #000}
       .bspm-ny-sub{max-width:760px;margin:0 auto 22px;color:#edf2ff;font:500 clamp(14px,2vw,19px)/1.6 Arial,sans-serif}
