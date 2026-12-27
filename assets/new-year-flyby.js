@@ -39,7 +39,7 @@
     layer.id="bspm-newyear-flyby";
     layer.setAttribute("aria-hidden","true");
     const card=document.createElement("div");card.className="ny-flyby-card";
-    const img=document.createElement("img");img.src="assets/new-year-2027-celebration.svg?v=4";img.alt="";img.decoding="async";
+    const img=document.createElement("img");img.src="assets/new-year-2027-celebration.svg?v=5";img.alt="";img.decoding="async";
     const trail=document.createElement("div");trail.className="ny-trail";
     const caption=document.createElement("div");caption.className="ny-flyby-caption";caption.innerHTML="<strong>HAPPY NEW YEAR 2027</strong><span>PEACE • LOVE • WEALTH • BALANCE</span>";
     const close=document.createElement("button");close.className="ny-close";close.type="button";close.textContent="×";close.setAttribute("aria-label","Dismiss New Year celebration animation");
