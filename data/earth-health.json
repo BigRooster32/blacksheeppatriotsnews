@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:16:27Z",
+  "generated_at": "2026-12-27T20:47:19Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -11,6 +11,18 @@
       "status": "ok",
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
+        {
+          "title": "Trump targets Somali remittances in new national security move - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZkQwbkVLV2FSd2d3ZzU5dHdsb2tTY1BDN1J1RUxHcnp6N2Y5bGQxRXIxT1EtRDhsaVo3aHhoR1pzUGg1WERRYUVmQVYwNkVfdTFtdjE3UnNCSEttY1FQTGNyNXV5ZVFKX2VVd3h5U0pyTUg2dnd2aXFzSnQ4WkFSUXBGTVB4c2FCR0JVZWtvb3RzUnNmNUxyVVc0SkJrbDBVT1E?oc=5",
+          "source": "PBS",
+          "published": "Sun, 27 Dec 2026 20:01:16 GMT"
+        },
+        {
+          "title": "US Navy warship spotted near Cuba amid mounting tensions - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1dxUUE5QnRhTGNhNTBXMnREa2NOeFZTREZqdjN0ZW1zcm10eC00em9OZWZnbkxnTm44eEctMlB5aW1IaE9FZjJVczFzLVRBSXdicDlUcGU5b3RvU0pDb1FueTNFWkpoZzB3RFpGcF8xVlVGdzVrczd5UjNYcWlBbDJuTm1tZ0NzWm9F0gGQAUFVX3lxTE8zRm1DMkZycWV0aTEzX3VjRXZaYlp3aXhtb3ZvcmhSYkhYcXk5WXlLWDlMZ1hUQ2pUdGFZRkJrUzZrdVdfcGhYUTNyZTFOOXA4ZkJJQUVIb3EtNnpYS2dzMUdEZjV3aGhyNnJqdFg0Nk1vUHR2VVF2QkRpeEdqZmYwZWgtT0RxdWE0OG9IX3k0bA?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "Sun, 27 Dec 2026 20:41:09 GMT"
+        },
         {
           "title": "U.S. Navy ship spotted off Cuba’s coast as Trump weighs military options - WPBF",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWtKeEtKRVBUakJDbUtreWNOZDNwc0JrUnZacnAwTzNKRlhtSFRQaWkyWjlselVaWElPcnF3VlVCOWk2eUtlYlpHMFc2cS1WZDczVUtkSGpCcEVnN0ppRWc0UTJBMEVzSE5laW1fbXFMUERhZWhVMVpGaVBDZ21RZV9lUlVRMEg2eGtkZWZiX3JRLXFxWmstdWY3Y1ZreUxL?oc=5",
@@ -24,28 +36,16 @@
           "published": "Sun, 27 Dec 2026 08:33:11 GMT"
         },
         {
-          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
-          "source": "Al Jazeera",
-          "published": "Sat, 26 Dec 2026 21:51:25 GMT"
-        },
-        {
-          "title": "Opinion | Chinese car ban is US protectionism disguised as national security - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnBTbkRnWG5EVkZqMlBtdGJNZ1BFVFFCTjYtUnVPaW5nYnVrbm5qQ3BFT1pCS0c0UzdoSGVHbFZudENGcS1ZZGpIVUx4bUpScGE0RFl5Q0U1bDFHYTZZX2pmTVlYSy1Yblg4cmR1cFlRQjFVMW9iZVpfY3VfclFEQ0JsNEhQVWt0cC0yZnhnWUVUWU14cHEtSm1GSkhCZVF5b1BFck5NWVphcEJSWDdndmtzTWJjaGJBa2xJ0gG7AUFVX3lxTE12TUt2R0tQOUNZUG9zYUY5MUxrVEw0RFJ3MnJxTDNzTFE5ZUtsY2piY0xsdGJjaGtvZlJ1U1Y2NFd5ZzNTbTloMXlRbENLZlJIN3h0NlprVzZOSmZCbUFZTVBtLWpoVThCWmNHSWhqYXdhanVxMkRTSmx2MFQ3aF9zbHVTNUVFcHNhUHcySXl4NER0TWNtSXNvU1FYWFB1RjhVbjZNLWdMZGpsR2lPbmFXZ1duMDVwbFgzUjg?oc=5",
-          "source": "South China Morning Post",
-          "published": "Sun, 27 Dec 2026 08:30:06 GMT"
-        },
-        {
-          "title": "New Strategy Positions Cyber as Tool for National Power - U.S. Department of War (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcThTMVo2WDlWMXF0aGRtb3hORjM4R0daQXJNODhhM0htYm15cTdrNkdTNlZVN3lwZUpSVkNkQ29IQTdMd0JzNFdBenk0Q2lTQ0xyUzJDODZaT21FR2pXbkU5b0NkV290UXJmS0NSWkhUdzE4bFJES292TFVVdHhvMDYtQlgyTGgyU0ZRQkNTWEJXN0hseHRzSTJDSFVKRTFldWdUX2h6Xy1Qd2Z5MmxhUUU4c3hOTXkybWc?oc=5",
-          "source": "U.S. Department of War (.gov)",
-          "published": "Thu, 24 Dec 2026 15:27:56 GMT"
-        },
-        {
           "title": "The Obscure Federal Program That May Shape the Future of U.S. Science - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYSHRhOXRMdGttdWoxTWFKWFFqWG41VkNWREVLODV2YmxOdVloOWRSd25KcWt3ZDdXSlM3MG11SzY2ZGFsY1B2enNMQzhyR1RaeUZjWHplSHhLWWhlRDZnM1dlX1JmbFoxOGQyanlPTkJHcUhyZlZ2bi1abTlDdw?oc=5",
           "source": "The New York Times",
-          "published": "Sun, 27 Dec 2026 00:47:05 GMT"
+          "published": "Sun, 27 Dec 2026 13:25:00 GMT"
+        },
+        {
+          "title": "As the US threatens Cuba, what are the possible scenarios? - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9ZZkV5R056ODZ6TEhmS2tzbVFYQk9jdWM4bTJTaXJ2NG9WeTNtTzBkOGxkRFlMTlR0dlFoMXhlLUpuc3hwM1J3NS03andNbm5DQm8zaW9PMEhUbTJkV1NINTdJamZIakhJaTZuVmFXMXJjX2NjN0dPWGE4ODF0Z05acmw2OWt5RzNkT1lRSXNaMUFyT0RRcFJuWGZ3WmfSAaQBQVVfeXFMTWlfTnZ4azlSUHFjLVEyTU1HVG93b0w4MHdETzhSeHktdFh3aWpBbjBlS2lJR3FxbThDNXFqemtXTEJucWdVdHN1aGFsWW1PNWlZanZvVnZWaUZPMkczdk1wdlQ2eXhHX1lUaFA3YUk4Ym5NSFk1cWdhcHVzdkdZTTJnUlJfM18wRm5GZXk3ZGZCWm9DNnh5RzB1eVh4UjdvS3N4eGo?oc=5",
+          "source": "Al Jazeera",
+          "published": "Sat, 26 Dec 2026 12:25:02 GMT"
         },
         {
           "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba - The Hill",
@@ -54,10 +54,10 @@
           "published": "Sat, 26 Dec 2026 13:08:00 GMT"
         },
         {
-          "title": "U.S. military to provide planes, National Guard troops to support Trump's deportation efforts, Pentagon memos reveal - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDZZUm80NC1LclJkSkZPTmgxQ1prRmU3Q1Z4c2xmcXVqa3Z6RXl3a0J6b3NiWkxlZ1JSRFhBRmNiUjh6aDRqZk9UOFpqMmFLWi1RWlpOVHY2Q2huSkhDaElBalV1M1dmMjVVcVlCZ3MxUFU1SWlNMHZNNk9lTjYwaFN4U25QUjVDQzJzX1QzOE1BLXN6?oc=5",
-          "source": "CBS News",
-          "published": "Thu, 24 Dec 2026 23:13:00 GMT"
+          "title": "Lawmakers warn Trump administration against preemptive strike on Cuba - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWi1WMlhxWU1KV3ZQeDVtd2FJcjZINU1Nd1NVME91TFljNktlNmlGbldIamZnU29SUFJXRWtJMHQ1OWNvbDF3QVJNMHlER0Vqb3pZMmVXQWJ2dWxtcUM3OFZEaGRHNVN5cU9nMFlqNVFvQUJ3Q05ybDZMb3Z2TjJFWm82dDhmSW1TV1d2QzE5ZnRyRnZjNTBnVVEzZWo1S3J3a0VaVzNxbkFGcWhBWkhqUGo3X2pudzA2Wkc5TE5BZjlyNVpmNWc?oc=5",
+          "source": "The Washington Post",
+          "published": "Sat, 26 Dec 2026 17:00:45 GMT"
         }
       ]
     },
@@ -72,12 +72,6 @@
           "published": "Sun, 27 Dec 2026 06:02:00 GMT"
         },
         {
-          "title": "Critical mission underway at International Space Station - Central Oregon Daily",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2RSU3pPY0VsLVVpQVp4a2Z1UER3UENJZEFBOUxiel9VYzh0dl94c2tkUDg3Nnh0SU90QTBPZFJtajFReGRCMFBFV1FKMTRLYTVVSVYzTS1JUG9TMzlzUmN0d2cwUTNWd25hNW5FRGZpa1Q3aC0yamMwaERPV2ZLLXBCeHRSREk3OVZ0U3FLNy1XZHV6VTM0LXo4RDloTEF1QVZBdS1wTU5HSERzMDBSRTMwMHAyYmFaT29Uc0lXLUluUDZWdDlCMk02V21sekVEYkhkMnczZXY0SmVVNXdZby0weXhrcUl0M0ZqLUh3?oc=5",
-          "source": "Central Oregon Daily",
-          "published": "Sun, 27 Dec 2026 15:41:02 GMT"
-        },
-        {
           "title": "11 Of The World’s Best Whiskies Of 2026, According To Multiple International Competitions - Forbes",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMEpqMUhpUWRnSnZZMDZNSWtqaE9jVGt6Nm1KSk1Udm1GNTgyMGJGaGpoa01RM0xQbGVpN1VJSjRURXFrZnZMNmNVTGh6YndvT0owVDlnZUsyTWY1QzJKWUp6LXZKSnQtLURPRnRhdkxHZzhNZ3FNenUtb1Q0UVA2TnpvVGpxMmd5Yl9vamJaUlM3WnIyY1N4dWlOU0s1VUhFdnVMR296WnJWWjN5dDhycGR2S3FhVFJZMEFrakp6WkYwNDF6WHNUV2ZPdXU5NjlDNG5BMVpB?oc=5",
           "source": "Forbes",
@@ -90,28 +84,34 @@
           "published": "Fri, 25 Dec 2026 18:51:00 GMT"
         },
         {
+          "title": "Critical mission underway at International Space Station - Central Oregon Daily",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2RSU3pPY0VsLVVpQVp4a2Z1UER3UENJZEFBOUxiel9VYzh0dl94c2tkUDg3Nnh0SU90QTBPZFJtajFReGRCMFBFV1FKMTRLYTVVSVYzTS1JUG9TMzlzUmN0d2cwUTNWd25hNW5FRGZpa1Q3aC0yamMwaERPV2ZLLXBCeHRSREk3OVZ0U3FLNy1XZHV6VTM0LXo4RDloTEF1QVZBdS1wTU5HSERzMDBSRTMwMHAyYmFaT29Uc0lXLUluUDZWdDlCMk02V21sekVEYkhkMnczZXY0SmVVNXdZby0weXhrcUl0M0ZqLUh3?oc=5",
+          "source": "Central Oregon Daily",
+          "published": "Sun, 27 Dec 2026 15:41:02 GMT"
+        },
+        {
           "title": "College Hockey Players Take International Stage at World Juniors - College Hockey, Inc.",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
           "source": "College Hockey, Inc.",
           "published": "Sat, 26 Dec 2026 15:52:10 GMT"
         },
         {
-          "title": "Daily life around the world, in photos - WINK News",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWVBFTXVWZmFnLXlMT2ZzczVzRzM2R0RRRDcteWVrTXp1bm0zdEJoTGFjVmliTHotcVgxekJxY1BvLVZERFZPU0x0RjBCWnVCMW1uSUhVVHR0ZmFlU3FIVm4tNGRCSGpYSzZpOHdsNlQ1VzNoVUZOakRLVlZzcERHbzZFSXRqSHhidWZLMXpNZDJWbG9ncnd0VTN3TTdpX0FZSm0xWU91eXZsNktGcGJrZjhweTJaa1NSdEtVZElvRHRtUVVBa1g5SE9tcw?oc=5",
-          "source": "WINK News",
-          "published": "Sat, 26 Dec 2026 19:32:47 GMT"
+          "title": "Suzuki International Series Wraps Up In Style - Roadracing World",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYlpYMG9XT2RnaFZSdllaQ282M1JjQzRMVS1ncURZeG8tem1aSm9OUVJiRjRLTXJJWUR5bXllYWtnTFZnUUY5SzBrY1piQjVsTG5qRS12SWRXbmVOc0JJR3AwU1lWYW1NUTREYXhUUmpHOWdSaDEzem84dE1rcEROOUN0TjRNc3VpaGww?oc=5",
+          "source": "Roadracing World",
+          "published": "Sun, 27 Dec 2026 14:13:47 GMT"
+        },
+        {
+          "title": "2 astronauts make second spacewalk to fix ISS's cooling system - upi",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcFg0TkU4Q0wycHNiM0wtYXlPRlRZemJzUXR4b1BZQ3RDRzNnaXlvMTR5ak5PV0FSSzhhSjJObW85aFlfa2ViZmtUZGxxWUNOMk92TW1pajByYzFBQU5UZFBSOGVMbXNzMFRNbkhEa2NOWTVrM1htUEYwckFCM0xuRHQyaFJNbE96dlBRM3ZRek02VTNjRWl1TU9Kdkxpa0tiZzBmb2VsTU5IRzZYMWlHOEJQSGh4QdIBuwFBVV95cUxQUmhvenh0R1BwTzlyT3V6Zmd4Z1BwUDVGRlFCQ0Nmc1k5bWp4QnFUWm1PUTFnbUdUOThHVTBjeXhrYXdNbW9sQ1BtMDR2V1V1czlacHRkLW5ZazY1RklaZVFxSy13QXZ4amRDS0FLUlF4Tk8xNnFSSUpFblpBSFhjOWNDLTBlMXhiS2UtLUdXb09jTFJTV2tQUFJOY0hyQTRpdjRIVjVUUml6MURTdGRITmxWelFVRjBHSGFJ?oc=5",
+          "source": "upi",
+          "published": "Sun, 27 Dec 2026 19:08:41 GMT"
         },
         {
           "title": "Elections 2027: votes in over 40 countries to reshape world politics - Euronews.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
           "source": "Euronews.com",
           "published": "Sat, 26 Dec 2026 14:59:27 GMT"
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
-          "source": "BBC",
-          "published": "Fri, 25 Dec 2026 14:01:20 GMT"
         }
       ]
     },
@@ -119,12 +119,6 @@
       "status": "ok",
       "url": "https://news.google.com/rss/search?q=Ocean%20City%20New%20Jersey%20Atlantic%20City%20South%20Jersey%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
-        {
-          "title": "Ocean City Under Flood Watch, Wind Advisory Ahead Of Christmas Storm - Patch",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1c2eHJUVlRIcnBwWEFabFJTcUtGbmM3c0F5YmtXX0NmQkRfbGowd3ktR2hKdWRkTkg0QVJxMDMyTFh0bVF0eXlvRV81RTBJazJWTFkzOFhZbll6NHEzX2wxMmV1QkRDSmNNSlZtcVRsZXk2dXBzWUN3RzlUVUR4M0FRZll6djVlalNJd0xWU1NCOUVTLTdKQXRQQjZINXMwYWxPcl9B0gG7AUFVX3lxTE51Tm91U0NzU0o5Vm5CdHhWcm1BR1VoemdNd2gzZWlNWnZqa0tIb3B0ZFpXeUZkbDE3eElxRHYtSm9lWjk5Y2RUS1NJQUlxWWhiaHFrTlQ3aFBIUHNOUjlkYlRzZlhRa1gzczByQTQtUjF5ZFRXM1VXeVpXaU1VUTF3ZzNvSG9jLVg5VEJJZHhYcWE5ZXZodUc3ZGxLekFOTG9MWUc4OEpoVFc3bGhEWU9TSkVRSmppRUJtZk0?oc=5",
-          "source": "Patch",
-          "published": "Wed, 23 Dec 2026 20:05:38 GMT"
-        },
         {
           "title": "Nor’easter hits Philadelphia region: N.J. and Del. see high waves, coastal flooding - WHYY",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkM2QTlUbmIzX2wwZElvVXBBeVkzbW54dXYyVF9COXdTR2dXdmV6UUUzSHpUQTRYMVNHakxoT1Ftb1hKSXp3czJoSDZVbHkyR21KSGQzVGpBTG0xdkhmamEteG9fSHk2dFFLX0ZoUjlpTXJiN01idmFFTFZaRi1aNUdUNGFPTUZndUlTdDBPankyellRQkdmblF3TGxZUmdOYUZKa0xR?oc=5",
@@ -156,6 +150,12 @@
           "published": "Wed, 25 Nov 2026 08:00:00 GMT"
         },
         {
+          "title": "Van Drew Tours Shore Damage With FEMA, Army Corps After Nor'easter - Patch",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGFxUmxxR251aGNteWdZaWZSWjZLQ1U2OHNDZURUOVRITzk2S21LTUZLdllTS3VxWE5qZnJaQUMzMmQ1c2lYMEc2VUhIV1ZTUEI5ZEVyVGV0cDBUenFSN0dFa3UwYUQwaGpqRGxZeld1NUlfU19RNUwzRmFhcHpOdEFzZU1mbkVRMzRXck5NZWVnQW1OcXVoWnBtZDlOck0?oc=5",
+          "source": "Patch",
+          "published": "Fri, 02 Oct 2026 07:00:00 GMT"
+        },
+        {
           "title": "N.J. state of emergency: 8 counties brace for nor'easter - ABC7 New York",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkRJOFI2UUpWcU1zbFJrSndGeE9kalFBaWo1SjhPSTItMndzREhsU0J1Um80S3FmM1hBMVNDV0wwVEFBM0w1RFdpM2tVNmFnanZoMTdPUmkwTERKYzcxeURfcVdjQ3lSZ1FUSXoxdmkzcEFSak50OEpYam0yM25laTNMaWdWZTg2SXRPMXkxcWkyUTZNSTU3MmhZaDBsWS1zbDVwUkxMT1ZqbkI5R2c1S9IBtgFBVV95cUxQTHBXTTdCRTdWSWVkV21CNTlHbkZraTl5TG1Ob3J1bXZSNzN4czlMcmRFUHpCNjhscUxibEFCUm1pSndGYzYyV0tJWFh6TkhNSmdJTmlRMnNjX1pDSl9TV3pIR2ZNTHZ2bkhuM2V5UGxzUnJlam1CZVlKVHdxU2prWThDSHNCY1dUMDVCVWNmQllOeG9OU2FlSE9DT2E4VFhEdk1jMjhQellTY1pqcU1UYjNJdGhNdw?oc=5",
           "source": "ABC7 New York",
@@ -170,19 +170,68 @@
       ]
     },
     "Earth and Environment": {
-      "status": "unavailable",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=Earth%20environment%20climate%20science%20NASA%20NOAA&hl=en-US&gl=US&ceid=US:en",
-      "items": []
+      "items": [
+        {
+          "title": "NASA, NOAA 2026 Ozone Hole Update - NASA Science (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVXc1WTIwbi1fcXFXN0dscmhEWEFJeXlZd1k2c29GUVBZcnU5RXFzaUk5V3hfVDZzZllIWE5aM1dZN2xKRnR5WmJZTDY3OWtsQVRFaXAta3hDWWMydHJtdk5ubXF6YlBOQ1ZUNjF1NGM5UQ?oc=5",
+          "source": "NASA Science (.gov)",
+          "published": "Wed, 04 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Scientists track ‘global warming’ and ‘climate change’ separately, even though they are deeply connected - Earth.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVNSME1wNzJ5SXFiRVpqQ1I5TkFVQzE0R1E0T3I5RGZKNFZXN0ZPaEpHTVFJSkZxbHJ2NlhWWlQ4M3dheVBXZmx1TDZTT3hpQjd0Vi0teDlSMGdYNjRDWXNSS1k1emMwbnprVWxEZC02ems4U1NSejRUbnNyTTdxRmFYYVJpYkQ1b1kwTUJkRzZIbVlvWlMxZTdNb25FQ1BaLUNZVjctdGpxeTYtalM4VmtJV0hhUlhaZlJBRy1Kc0xRYzk2VXVjWjQwUlBLeW8?oc=5",
+          "source": "Earth.com",
+          "published": "Fri, 16 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Climate Change | Pros, Cons, Debate, Arguments, Global Warming, & Environmental Activism - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VeGdEOURQaFgzdkcwWjJzRTRGYmczdm52ZFRYMjBKVE9jWm9GM29BQ0lrdzhoZ2Q0NDBBaHhLVmFCdHRPSU1yM0Q5TGZsQ1FqUGVwczdXRVNvNU9jOTdwUDVSODFsUQ?oc=5",
+          "source": "Britannica",
+          "published": "Fri, 30 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "NASA, NOAA to Hold Joint Session at 23rd Symposium on Operational Environmental Satellite Systems - NASA Science (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRWcyN3FwbWtic0JWbGZoYjlLNTN6OGJmeVFWMWhXMXU0V1VrdkpGdFhUUk1lMTJER3lmSVJON2NEMjN0cV9JdVlDSmNqbEl4bzB2UnNNdzZPN3dPSTAyZm1ZdWpBXzlwZEJkSzE4WUVlaG5DVFBWb21DVVg0ZkdRMmc5bUN1MGdNc3hpbjkyUE04aUV6YTlkbnhmYThpT3JXZHdTdFQ2QmtNdGJmSm56dElpdm0xM2htWDZCTkJzVmUzWGVoS3lHVlVjclVJa3hOMERFVEVtR0JGc0paaV9rSFJNbjRRdlVS?oc=5",
+          "source": "NASA Science (.gov)",
+          "published": "Wed, 10 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "title": "NASA reveals Earth's ozone hole has grown to a size not seen in a decade - Science Daily",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96c2oyOF94QzBHU3ZNbjlQLThvdlNtT1BvbjVBTjhuUjdPLVZPRFFrLUVjUkhidVFiclJBWW9oeFJOUHQ5dXpoYkJFbTBUaGtIREZoaGw3VkZlQVFUbFlselp1bDYyMVpYM3hVUExQNA?oc=5",
+          "source": "Science Daily",
+          "published": "Wed, 11 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "NASA Awards 90M NOAA NEON Satellite Contract - CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3NwT0lic1VUWFlmR3ItSV8xcGJZMDZmaVlDeS1WRFFUX3lSUkdMOFZ5bXF5RTBUdlVUbzdaR3pzRlRxMzlUOUJScTJNeUF6ZHphbk9LZG1RNWU0WjZwcU5tU2QxZ3llM1Nxdjh3WDBPek1od3JYMDJIenhfOEZSaGJWdlRHZmVTdnpxcUJKZlM?oc=5",
+          "source": "CASRAI",
+          "published": "Tue, 24 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "A History of Environmental Satellite Systems - NOAA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGN2VWlueWYxNU9TTHVnSmpQUzd1bnkwZll0aXNTUWcxT2paaHU4LW1kOHdBVGhyY21UYXJVNnRXc2U4cWthUEkzOUw3Q0xaSnlJSm44VTg3SHFvbjFEbUFWZmVkY0xENFdHZHFUZVBlVzJoRUxpdVNRU3JsRG1BdVVQbmdmV3J3WkZPQjh1dTQtM0gxNFRFOA?oc=5",
+          "source": "NOAA (.gov)",
+          "published": "Tue, 16 Sep 2025 07:00:00 GMT"
+        },
+        {
+          "title": "Climate change: global temperature - NOAA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3dtUGlTaEg5T01NQS00dzNvQmVVTUUtTkpYclRfYjNzbDc5aEhIV3JpbVMzSE5RWEVVVVBUeHZ4ZkFkalYzRm1XdEM1czI2UnRLUUtQWXA2c1VMdWw0VElXYVdmMGwydFlaQnFmQlZ5d0RsTTNEMjBRRkJDTFdiTDJaQTdXR0Y2TlJydGlXVmJPMlgwU1UwSw?oc=5",
+          "source": "NOAA (.gov)",
+          "published": "Thu, 29 May 2025 07:00:00 GMT"
+        }
+      ]
     },
     "Health": {
       "status": "ok",
       "url": "https://news.google.com/rss/search?q=public%20health%20CDC%20WHO%20health%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "CDC issues health alert for mpox as different strain gains foothold in the U.S. - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTFsSlhscG5NOG9neFdIdkRXWUotR25wZFZXdl83QXJGeERSclprNkpsaWJvdC14QlZ2RHNlS1R2b1dKcnU0d3lDbzY5dTFrLWNUX3BsNDlBazhUQkFDTnV0SVFZUS02VF9zR1Z5d1ctWndWdlowY3NCanBjbGlTREdHM1V1ZzZBeVZ5Zk5wb2NYZVdWaWtKSFMwT2JUZEZDOW1hQ2o5anZkRFd3d2t5S19tZF90bW5s?oc=5",
-          "source": "NBC News",
-          "published": "Tue, 22 Dec 2026 21:11:10 GMT"
+          "title": "CDC director seeks to restore Americans’ faith in public health agencies post-COVID - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9saTdITzNnZHp6dXRRLWJaNWoyUlpRdkpBV0V0X1ZINXBnaWE4cFZrZE9IakNyemZYOURyS0ppWjc5RXBCSlNfdXNRblp6a2xQZ2dKcGFR?oc=5",
+          "source": "Fox News",
+          "published": "Sun, 27 Dec 2026 02:56:06 GMT"
         },
         {
           "title": "Public health officials warn RFK Jr. could undermine CDC’s measles plan - The Hill",
@@ -203,16 +252,16 @@
           "published": "Wed, 23 Dec 2026 21:22:41 GMT"
         },
         {
-          "title": "CDC director seeks to restore Americans’ faith in public health agencies post-COVID - Fox News",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9saTdITzNnZHp6dXRRLWJaNWoyUlpRdkpBV0V0X1ZINXBnaWE4cFZrZE9IakNyemZYOURyS0ppWjc5RXBCSlNfdXNRblp6a2xQZ2dKcGFR?oc=5",
-          "source": "Fox News",
-          "published": "Sun, 27 Dec 2026 02:56:06 GMT"
-        },
-        {
           "title": "CDC releases a measles-response plan short on specifics - PBS",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVdiT21KU1RXMUM4bjBwdW5STXl5aEtUYVRpQmQ4YTN4cU1ldl9YcFE4a29WZ1RoS25jUDRTMXViaWtQUXZRNTRXQ2V0X1ZPOXZyWkNRM3dST01XaFoxRDFfalpKZ2JCNmU1bm5xWnZFQVRPVmxCQnR2M2MzcV8yYXJQcVBzLWQwNkstaVlOckZEYTQwcFE?oc=5",
           "source": "PBS",
           "published": "Tue, 22 Dec 2026 18:16:19 GMT"
+        },
+        {
+          "title": "CDC issues health alert for mpox as different strain gains foothold in the U.S. - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTFsSlhscG5NOG9neFdIdkRXWUotR25wZFZXdl83QXJGeERSclprNkpsaWJvdC14QlZ2RHNlS1R2b1dKcnU0d3lDbzY5dTFrLWNUX3BsNDlBazhUQkFDTnV0SVFZUS02VF9zR1Z5d1ctWndWdlowY3NCanBjbGlTREdHM1V1ZzZBeVZ5Zk5wb2NYZVdWaWtKSFMwT2JUZEZDOW1hQ2o5anZkRFd3d2t5S19tZF90bW5s?oc=5",
+          "source": "NBC News",
+          "published": "Tue, 22 Dec 2026 21:11:10 GMT"
         },
         {
           "title": "CDC director seeks to restore Americans’ faith in public health agencies post-COVID - Yahoo",
@@ -230,25 +279,25 @@
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 44,
+    "earthquakes_24h_m25_count": 39,
     "largest_earthquake_magnitude": 5.5,
     "largest_earthquake_place": "190 km SSE of Baubau, Indonesia",
     "local_nws_alert_count": 3,
     "noaa_space_weather_notice_count": 68,
-    "mauna_loa_co2_ppm": null,
-    "mauna_loa_co2_year": null,
-    "mauna_loa_co2_month": null,
+    "mauna_loa_co2_ppm": 429.18,
+    "mauna_loa_co2_year": 2026,
+    "mauna_loa_co2_month": 11,
     "ocean_surface_temperature_c": 9.3,
-    "significant_wave_height_m": 0.7,
+    "significant_wave_height_m": 0.66,
     "wind_wave_height_m": 0.0
   },
   "environmental_health": {
-    "us_aqi": 50,
-    "european_aqi": 29,
-    "pm2_5": 9.5,
-    "pm10": 13.1,
-    "ozone": 64.0,
-    "nitrogen_dioxide": 4.1,
+    "us_aqi": 52,
+    "european_aqi": 32,
+    "pm2_5": 10.9,
+    "pm10": 15.8,
+    "ozone": 68.0,
+    "nitrogen_dioxide": 3.5,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
@@ -282,7 +331,7 @@
       "url": "https://marine-api.open-meteo.com/v1/marine?latitude=39.2776&longitude=-74.5746&current=wave_height,wind_wave_height,sea_surface_temperature&timezone=America%2FNew_York"
     },
     "noaa_co2": {
-      "status": "unavailable",
+      "status": "ok",
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt"
     },
     "who_health_updates": {
