@@ -6,8 +6,8 @@
     const style = document.createElement('style');
     style.textContent = `
       .bspm-ny-celebration{position:relative;isolation:isolate;overflow:hidden;margin:18px 0 26px;padding:clamp(22px,4vw,48px);border:1px solid rgba(244,211,139,.72);border-radius:26px;background:radial-gradient(ellipse at 50% 0%,#263b69 0%,#111b35 38%,#070b16 78%);box-shadow:0 22px 70px #0009;color:#fff;text-align:center}
-      .bspm-ny-video-stage{position:fixed!important;right:clamp(12px,2vw,28px);bottom:clamp(72px,9vh,110px);width:min(360px,34vw);aspect-ratio:16/9;height:auto;z-index:99980!important;overflow:hidden;pointer-events:none;background:#050b1c;border:2px solid rgba(245,211,132,.9);border-radius:16px;box-shadow:0 12px 42px #000b,0 0 22px #e5b95c55;}
-      .bspm-ny-video-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}
+      .bspm-ny-video-stage{position:fixed!important;right:clamp(12px,2vw,28px);bottom:clamp(72px,9vh,110px);width:min(360px,34vw);aspect-ratio:16/9;height:auto;z-index:99980!important;overflow:hidden;pointer-events:none;background:#050b1c;border:2px solid rgba(245,211,132,.9);border-radius:16px;box-shadow:0 12px 42px #000b,0 0 22px #e5b95c55;animation:bspmNyFloat 8s ease-in-out infinite alternate;}@keyframes bspmNyFloat{0%{transform:translate3d(0,0,0)}50%{transform:translate3d(-9px,-13px,0)}100%{transform:translate3d(5px,-4px,0)}}
+      .bspm-ny-video-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}.bspm-ny-couple-overlay{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:3;pointer-events:none;filter:drop-shadow(0 2px 8px #0008)}
       .bspm-ny-video-stage video.is-active{opacity:.56}
       .bspm-ny-video-stage:after{content:"";position:absolute;inset:0;border-radius:14px;background:linear-gradient(180deg,rgba(3,8,22,.10),transparent 40%,rgba(3,8,22,.20))}@media(max-width:640px){.bspm-ny-video-stage{right:10px;bottom:70px;width:min(220px,43vw);border-radius:11px}}
       .bspm-ny-celebration canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}.bspm-ny-celebration>:not(canvas):not(.bspm-ny-video-stage){position:relative;z-index:2}
@@ -44,6 +44,7 @@
         <video data-ny-video="finale" muted playsinline preload="metadata" poster="assets/new-year-2027-celebration.svg?v=6">
           <source src="https://pikaso.cdnpk.net/private/production/6501383208/KLaHnaAkqp-h264.mp4?token=exp=1798588800~hmac=4a65bd9f051fb6f48ff336ab43ae3c3464dbf85c6a1bba0fc3799e51de14e59e" type="video/mp4">
         </video>
+        <img class="bspm-ny-couple-overlay" src="assets/new-year-2027-couple-overlay.svg?v=1" alt="" aria-hidden="true"/>
       </div>
       <canvas aria-hidden="true"></canvas>
       <div class="bspm-ny-eyebrow">Black Sheep Patriot Media presents</div>
@@ -72,7 +73,7 @@
     `;
     host.prepend(panel);
 
-    // Alternate the two original cinematic firework clips; the site's canvas adds live sparks on top.
+    // Alternate cinematic fireworks footage beneath the animated rooster-and-hen overlay; the site canvas adds live sparks.
     const skyClips = [...panel.querySelectorAll('[data-ny-video]')];
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && skyClips.length === 2) {
       const playSkyClip = index => {
