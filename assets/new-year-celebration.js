@@ -64,38 +64,50 @@
     const resize=()=>{const r=panel.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.7);w=r.width;h=r.height;canvas.width=Math.max(1,Math.round(w*d));canvas.height=Math.max(1,Math.round(h*d));ctx.setTransform(d,0,0,d,0,0)};
     const colors=['#ffe6a1','#ffbd62','#f58db8','#80c8ff','#d9b4ff','#ffffff','#8cf0d0'];
     function audioContext(){if(!audio){const AC=window.AudioContext||window.webkitAudioContext;if(AC)audio=new AC()}if(audio&&audio.state==='suspended')audio.resume();return audio}
+    function noiseBurst(ac,when,duration,volume,filterType,frequency,q=0.8){
+      const length=Math.max(1,Math.floor(ac.sampleRate*duration));
+      const buffer=ac.createBuffer(1,length,ac.sampleRate),data=buffer.getChannelData(0);
+      for(let i=0;i<length;i++){
+        const t=i/length;
+        const envelope=Math.pow(1-t,1.25);
+        data[i]=(Math.random()*2-1)*envelope*(.72+.28*Math.random());
+      }
+      const src=ac.createBufferSource(),filter=ac.createBiquadFilter(),gain=ac.createGain();
+      src.buffer=buffer;filter.type=filterType;filter.frequency.setValueAtTime(frequency,when);
+      filter.Q.value=q;gain.gain.setValueAtTime(.0001,when);
+      gain.gain.exponentialRampToValueAtTime(Math.max(.0002,volume),when+.003);
+      gain.gain.exponentialRampToValueAtTime(.0001,when+duration);
+      src.connect(filter).connect(gain).connect(ac.destination);src.start(when);src.stop(when+duration+.02);
+    }
     function launchSound(){
       if(muted)return;const ac=audioContext();if(!ac)return;const now=ac.currentTime;
-      const osc=ac.createOscillator(),filter=ac.createBiquadFilter(),gain=ac.createGain();
-      osc.type='sawtooth';osc.frequency.setValueAtTime(260,now);osc.frequency.exponentialRampToValueAtTime(1050,now+.62);
-      filter.type='lowpass';filter.frequency.setValueAtTime(650,now);filter.frequency.linearRampToValueAtTime(2100,now+.55);
-      gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.055,now+.08);gain.gain.exponentialRampToValueAtTime(.0001,now+.68);
-      osc.connect(filter).connect(gain).connect(ac.destination);osc.start(now);osc.stop(now+.7);
-      const hiss=ac.createBuffer(1,Math.floor(ac.sampleRate*.55),ac.sampleRate),d=hiss.getChannelData(0);
-      for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,.8);
-      const src=ac.createBufferSource(),hp=ac.createBiquadFilter(),hg=ac.createGain();src.buffer=hiss;hp.type='highpass';hp.frequency.value=1100;hg.gain.setValueAtTime(.0001,now);hg.gain.linearRampToValueAtTime(.035,now+.1);hg.gain.exponentialRampToValueAtTime(.0001,now+.55);src.connect(hp).connect(hg).connect(ac.destination);src.start(now);
+      // A rising, slightly unstable rocket whistle over a gritty exhaust rush.
+      const osc=ac.createOscillator(),vibrato=ac.createOscillator(),vibGain=ac.createGain();
+      const filter=ac.createBiquadFilter(),gain=ac.createGain();
+      osc.type='sine';osc.frequency.setValueAtTime(430,now);osc.frequency.exponentialRampToValueAtTime(1450,now+.42);osc.frequency.exponentialRampToValueAtTime(760,now+.78);
+      vibrato.type='sine';vibrato.frequency.value=8.5;vibGain.gain.value=24;vibrato.connect(vibGain).connect(osc.frequency);
+      filter.type='bandpass';filter.frequency.setValueAtTime(850,now);filter.frequency.linearRampToValueAtTime(1900,now+.5);filter.Q.value=1.1;
+      gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.045,now+.06);gain.gain.setValueAtTime(.038,now+.35);gain.gain.exponentialRampToValueAtTime(.0001,now+.82);
+      osc.connect(filter).connect(gain).connect(ac.destination);osc.start(now);vibrato.start(now);osc.stop(now+.84);vibrato.stop(now+.84);
+      noiseBurst(ac,now,.72,.028,'highpass',1250,0.55);
     }
     function boom(x,y){
       if(muted)return;const ac=audioContext();if(!ac)return;const now=ac.currentTime;
-      const makeNoise=(duration,volume,cutoff,frequencyEnd,delay=0)=>{
-        const count=Math.floor(ac.sampleRate*duration),buffer=ac.createBuffer(1,count,ac.sampleRate),data=buffer.getChannelData(0);
-        for(let i=0;i<count;i++){const fade=Math.pow(1-i/count,1.45);data[i]=(Math.random()*2-1)*fade;}
-        const src=ac.createBufferSource(),filter=ac.createBiquadFilter(),gain=ac.createGain();src.buffer=buffer;
-        filter.type='lowpass';filter.frequency.setValueAtTime(cutoff,now+delay);filter.frequency.exponentialRampToValueAtTime(frequencyEnd,now+delay+duration);
-        gain.gain.setValueAtTime(.0001,now+delay);gain.gain.exponentialRampToValueAtTime(volume,now+delay+.008);gain.gain.exponentialRampToValueAtTime(.0001,now+delay+duration);
-        src.connect(filter).connect(gain).connect(ac.destination);src.start(now+delay);src.stop(now+delay+duration+.02);
-      };
-      // Deep report-like concussion, bright explosive crack, then a scatter of smaller aerial pops.
-      makeNoise(.72,.34,7200,160,.0);
-      makeNoise(.19,.19,11500,1500,.015);
-      const thump=ac.createOscillator(),tg=ac.createGain();thump.type='sine';thump.frequency.setValueAtTime(92,now);thump.frequency.exponentialRampToValueAtTime(31,now+.48);
-      tg.gain.setValueAtTime(.0001,now);tg.gain.exponentialRampToValueAtTime(.22,now+.012);tg.gain.exponentialRampToValueAtTime(.0001,now+.5);thump.connect(tg).connect(ac.destination);thump.start(now);thump.stop(now+.52);
-      for(let k=0;k<7;k++){
-        const delay=.11+k*.055+Math.random()*.045,osc=ac.createOscillator(),g=ac.createGain();
-        osc.type='triangle';osc.frequency.setValueAtTime(1250+Math.random()*1800,now+delay);osc.frequency.exponentialRampToValueAtTime(280+Math.random()*240,now+delay+.075);
-        g.gain.setValueAtTime(.0001,now+delay);g.gain.exponentialRampToValueAtTime(.055+Math.random()*.025,now+delay+.004);g.gain.exponentialRampToValueAtTime(.0001,now+delay+.09);
-        osc.connect(g).connect(ac.destination);osc.start(now+delay);osc.stop(now+delay+.1);
+      // Sharp report, low pressure thump, bright debris crackle and short outdoor reflections.
+      noiseBurst(ac,now,.95,.34,'lowpass',5800,.55);
+      noiseBurst(ac,now+.006,.22,.23,'highpass',1900,.7);
+      noiseBurst(ac,now+.018,.48,.16,'lowpass',520,.8);
+      const thump=ac.createOscillator(),tg=ac.createGain();
+      thump.type='sine';thump.frequency.setValueAtTime(118,now);thump.frequency.exponentialRampToValueAtTime(34,now+.42);
+      tg.gain.setValueAtTime(.0001,now);tg.gain.exponentialRampToValueAtTime(.30,now+.009);tg.gain.exponentialRampToValueAtTime(.0001,now+.48);
+      thump.connect(tg).connect(ac.destination);thump.start(now);thump.stop(now+.5);
+      for(let k=0;k<13;k++){
+        const delay=.055+k*.043+Math.random()*.075;
+        noiseBurst(ac,now+delay,.055+Math.random()*.075,.035+Math.random()*.035,'bandpass',1250+Math.random()*4200,1.2);
       }
+      // Distant rolling report: progressively quieter, softened echoes.
+      noiseBurst(ac,now+.16,.48,.075,'lowpass',1050,.45);
+      noiseBurst(ac,now+.34,.62,.035,'lowpass',620,.4);
     }
     function burst(x,y){
       const n=72+Math.floor(Math.random()*48),color=colors[Math.floor(Math.random()*colors.length)],style=Math.floor(Math.random()*3);
