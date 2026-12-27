@@ -72,6 +72,9 @@
       <p class="bspm-ny-note">Firework visuals and original synthesized celebration sound are generated on this page. The male/female duet lyrics are an original draft; a sung studio recording has not yet been added.</p>
     `;
     host.prepend(panel);
+    // Keep the floating player at document level so the section's overflow/isolation cannot clip it or trap its z-index.
+    const floatingStage = panel.querySelector('.bspm-ny-video-stage');
+    if (floatingStage) document.body.appendChild(floatingStage);
 
     // Alternate cinematic fireworks footage beneath the animated rooster-and-hen overlay; the site canvas adds live sparks.
     const skyClips = [...panel.querySelectorAll('[data-ny-video]')];
