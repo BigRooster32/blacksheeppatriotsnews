@@ -335,25 +335,29 @@ const installRocketCards=()=>{
   const burst=document.createElement("span");burst.className="bspm-firework-burst burst-"+d.burst;for(let n=0;n<84;n++){const p=document.createElement("i");const ring=n%3;const angle=n*360/28+index*17+(ring*5);p.style.setProperty("--ang",angle+"deg");p.style.setProperty("--dist",(ring===0?78:ring===1?118:158)+(n%5)*7+"px");p.style.setProperty("--p",[d.a,d.b,d.c,"#fff"][n%4]);p.style.setProperty("--delay",(ring*.11+(n%7)*.008)+"s");burst.append(p)}card.append(burst);const showTitle=document.createElement("span");showTitle.className="bspm-show-title";const showHeading=document.createElement("strong");showHeading.textContent=(card.querySelector("strong")?.textContent||d.show).trim();const showMotto=document.createElement("small");showMotto.textContent=d.motto;showTitle.append(showHeading,showMotto);card.append(showTitle);const cardFuse=document.createElement("span");cardFuse.className="bspm-card-rocket-fuse";cardFuse.setAttribute("aria-hidden","true");card.append(cardFuse);const fuseSpark=document.createElement("span");fuseSpark.className="bspm-card-rocket-spark";fuseSpark.setAttribute("aria-hidden","true");card.append(fuseSpark);
   card.addEventListener("click",event=>{
    const href=card.getAttribute("href");
-   if(!href||!href.startsWith("#")||event.defaultPrevented||card.dataset.bspmBusy==="1")return;
-   event.preventDefault();event.stopImmediatePropagation();card.dataset.bspmBusy="1";
+   if(!href||!href.startsWith("#")||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||card.dataset.bspmBusy==="1")return;
+   event.preventDefault();event.stopPropagation();event.stopImmediatePropagation();card.dataset.bspmBusy="1";
    const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
    const title=(card.querySelector("strong")?.textContent||d.show).trim();
    const rect=card.getBoundingClientRect();
-   const overlay=document.createElement("div");overlay.className="bspm-launch-overlay is-igniting";
-   overlay.setAttribute("role","status");overlay.setAttribute("aria-live","assertive");overlay.setAttribute("aria-label","Launching "+title);
-   overlay.innerHTML='<div class="bspm-launch-vignette"></div><div class="bspm-launch-count">FUSE IGNITED <b>3</b></div><div class="bspm-flight-rocket"><i class="flight-nose"></i><i class="flight-body"></i><i class="flight-window"></i><i class="flight-fin left"></i><i class="flight-fin right"></i><i class="flight-flame"></i><i class="flight-fuse"></i><i class="flight-spark"></i></div><div class="bspm-flight-smoke"></div><div class="bspm-flight-burst"></div><div class="bspm-flight-title"><strong></strong><small></small></div><div class="bspm-flight-brand">BLACK SHEEP PATRIOT MEDIA <span>•</span> STURDY WE UP</div>';
-   const rocket=overlay.querySelector(".bspm-flight-rocket");rocket.style.left=(rect.left+rect.width/2)+"px";rocket.style.top=(rect.top+rect.height*.48)+"px";
-   overlay.querySelector(".bspm-flight-title strong").textContent=title;overlay.querySelector(".bspm-flight-title small").textContent=d.motto;
-   const burst=overlay.querySelector(".bspm-flight-burst");
-   for(let n=0;n<108;n++){const particle=document.createElement("i");const ring=n%3,angle=(n*360/36)+(index*19)+(ring*7);particle.style.setProperty("--angle",angle+"deg");particle.style.setProperty("--distance",(ring===0?100:ring===1?155:210)+(n%6)*8+"px");particle.style.setProperty("--particle",[d.a,d.b,d.c,"#ffffff"][n%4]);particle.style.setProperty("--delay",(ring*.08+(n%9)*.006)+"s");burst.append(particle)}
-   document.body.append(overlay);card.classList.add("bspm-ignite");
-   const count=overlay.querySelector(".bspm-launch-count b");const timings=reduced?{two:30,one:60,launch:90,burst:180,finish:650}:{two:420,one:840,launch:1180,burst:2350,finish:3820};
-   window.setTimeout(()=>{count.textContent="2";overlay.querySelector(".bspm-launch-count").firstChild.textContent="FUSE BURNING "},timings.two);
-   window.setTimeout(()=>{count.textContent="1";overlay.querySelector(".bspm-launch-count").firstChild.textContent="IGNITION SEQUENCE "},timings.one);
-   window.setTimeout(()=>{card.classList.remove("bspm-ignite");card.classList.add("bspm-launching");overlay.classList.remove("is-igniting");overlay.classList.add("is-launching");overlay.querySelector(".bspm-launch-count").textContent="LIFTOFF • FULL THRUST"},timings.launch);
-   window.setTimeout(()=>{card.classList.remove("bspm-launching");card.classList.add("bspm-exploding");overlay.classList.remove("is-launching");overlay.classList.add("is-bursting");overlay.querySelector(".bspm-launch-count").textContent="AERIAL BREAK"},timings.burst);
-   window.setTimeout(()=>{overlay.querySelector(".bspm-launch-count").textContent="OPENING "+title.toUpperCase();window.location.hash=href.slice(1);overlay.remove();card.classList.remove("bspm-ignite","bspm-launching","bspm-exploding");card.dataset.bspmBusy="0"},timings.finish);
+   const overlay=document.createElement("div");overlay.className="bspm-mini-flight bspm-card-flight";overlay.setAttribute("role","status");overlay.setAttribute("aria-live","assertive");overlay.setAttribute("aria-label","Launching "+title);
+   const rocket=document.createElement("div");rocket.className="bspm-mini-rocket";rocket.style.setProperty("--sx",(rect.left+rect.width/2)+"px");rocket.style.setProperty("--sy",(rect.top+rect.height/2)+"px");rocket.innerHTML="<i></i>";
+   const count=document.createElement("div");count.className="bspm-mini-count";count.textContent="FUSE IGNITED • 3";
+   const burst=document.createElement("div");burst.className="bspm-mini-burst";
+   const colors=[d.a,d.b,d.c,"#fff","#7de6b3","#c4a1ff"];
+   for(let i=0;i<168;i++){const p=document.createElement("i");p.style.setProperty("--a",i*2.142857+"deg");p.style.setProperty("--r",-(100+(i%8)*27)+"px");p.style.setProperty("--p",colors[i%colors.length]);p.style.setProperty("--d",(1+(i%12)*.014)+"s");burst.append(p)}
+   const titlePanel=document.createElement("div");titlePanel.className="bspm-mini-title";
+   const heading=document.createElement("strong");heading.textContent=title;
+   const subtitle=document.createElement("small");subtitle.textContent="BLACK SHEEP PATRIOT MEDIA • STURDY WE UP";
+   titlePanel.append(heading,subtitle);
+   overlay.append(count,rocket,burst,titlePanel);document.body.append(overlay);
+   card.classList.add("bspm-ignite");
+   const times=reduced?{two:30,one:60,launch:90,burst:180,finish:650}:{two:420,one:840,launch:1080,burst:2050,finish:2950};
+   window.setTimeout(()=>count.textContent="FUSE BURNING • 2",times.two);
+   window.setTimeout(()=>count.textContent="IGNITION SEQUENCE • 1",times.one);
+   window.setTimeout(()=>{card.classList.remove("bspm-ignite");overlay.classList.add("is-launching");count.textContent="LIFTOFF • FULL THRUST"},times.launch);
+   window.setTimeout(()=>{overlay.classList.add("is-bursting");count.textContent="FIREWORKS • "+title.toUpperCase()},times.burst);
+   window.setTimeout(()=>{overlay.remove();card.dataset.bspmBusy="0";window.location.hash=href.slice(1)},times.finish);
   },true);
  });
 };
