@@ -20,7 +20,7 @@ const boot=()=>{
  const quick=document.createElement("nav");
  quick.className="bspm-quickbar";
  quick.setAttribute("aria-label","Featured shortcuts");
- quick.innerHTML='<a href="#news">◉ Top Headlines</a><a href="#earth">🌎 Earth Monitor</a><a href="#local">🌊 Shore Watch</a><a href="#banking">▤ Banking Investigation</a><a href="#celebration">🥂 New Year Celebration</a>';
+ quick.innerHTML='<a href="#daily-news-cycle">◉ Top Headlines</a><a href="#earth-health">🌎 Earth Monitor</a><a href="#local">🌊 Shore Watch</a><a href="#banking-feature">▤ Banking Investigation</a><a href="#new-year-2027">🥂 New Year Celebration</a>';
  discovery.insertAdjacentElement("afterend",quick);
  const cards=[...grid.querySelectorAll("a.command-module")];
  const categories={
