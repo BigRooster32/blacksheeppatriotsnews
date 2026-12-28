@@ -1589,7 +1589,7 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 @media(max-width:680px){#command-center-home .command-preview-launchpad .command-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}#command-center-home .command-preview-launchpad .command-preview-grid>a.command-module{min-height:176px!important}}
 @media(max-width:430px){#command-center-home .command-preview-launchpad .command-preview-grid{grid-template-columns:1fr!important}}
 </style>
-<script src="assets/command-firework-cards.js?v=5" defer></script>\n
+<script src="assets/command-firework-cards.js?v=6" defer></script>\n
 <style id="bspm-command-card-hover-polish">
 #command-center-home .command-module-grid>a.command-module,#command-center-home>a.command-module{will-change:transform;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s,filter .3s!important}
 #command-center-home .command-module-grid>a.command-module .bspm-firework-art,#command-center-home>a.command-module .bspm-firework-art{transform-origin:50% 55%;transition:transform .35s ease,filter .35s ease,opacity .35s ease;opacity:.58}
@@ -3106,6 +3106,6 @@ html body #command-center-home .command-module-grid>a.module-about{--tile-accent
 <script id="bspm-sound-on-entry">
 (()=>{const enter=document.getElementById("bspm-enter-with-sound"),gate=document.getElementById("bspm-audio-entry");if(!enter||!gate)return;let launched=false;const launch=()=>{if(launched)return;launched=true;gate.classList.add("launching");document.body.classList.add("bspm-audio-enabled");window.dispatchEvent(new Event("bspm:newyear-launch"));const fire=document.getElementById("bspm-launch-2027-show");if(fire)fire.textContent="2027 FIREWORKS SHOW LAUNCHED";window.setTimeout(()=>gate.classList.add("fading"),5100);window.setTimeout(()=>{gate.hidden=true;gate.classList.remove("launching","fading");},7600);};enter.addEventListener("click",launch);})();
 </script>
-<script src="assets/command-center-suite.js?v=25" defer></script>
+<script src="assets/command-center-suite.js?v=26" defer></script>
 </body>
 </html>
