@@ -39,7 +39,7 @@ body{margin:0;background:#080d18;color:#eef3fb;font-family:Arial,sans-serif}
 .article-reader-status a{color:inherit}
 .article-reader-content .button{display:inline-block;margin:8px 8px 8px 0}
 @media(max-width:640px){.article-reader-shell{padding:16px 12px 40px}.article-reader-content{padding:20px!important}.article-reader-content p,.article-reader-content li{font-size:1rem}}
-</style>
+.bspm-article-hero{margin:0 auto 28px;max-width:900px;overflow:hidden;border:1px solid rgba(229,194,123,.45);border-radius:18px;background:#07111f;box-shadow:0 18px 48px rgba(0,0,0,.34)}.bspm-article-hero img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:0!important}.bspm-article-hero figcaption{padding:10px 16px;color:#e7d09a;font-size:.76rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}@media(max-width:640px){.bspm-article-hero img{aspect-ratio:16/10}}</style>
 </head>
 <body>
 <main class="article-reader-shell">
@@ -49,6 +49,7 @@ body{margin:0;background:#080d18;color:#eef3fb;font-family:Arial,sans-serif}
 </header>
 <div id="article-reader-mount" aria-live="polite"><section class="article-reader-status">Loading article…</section></div>
 </main>
+<script src="./assets/article-inline-art.js"></script>
 <script>
 (async function(){
  const mount=document.getElementById("article-reader-mount");
@@ -69,6 +70,7 @@ body{margin:0;background:#080d18;color:#eef3fb;font-family:Arial,sans-serif}
    article.classList.add("article-reader-content");
    article.style.display="block";
    mount.replaceChildren(article);
+   window.BSPMArticleArt?.mount(id,mount);
    document.title="The American Banking System Under the Microscope | Black Sheep Patriot Media";
    return;
   }
@@ -90,6 +92,7 @@ body{margin:0;background:#080d18;color:#eef3fb;font-family:Arial,sans-serif}
    a.href=target==="articles"?"./#articles":"./#"+target;
   });
   mount.replaceChildren(article);
+  window.BSPMArticleArt?.mount(id,mount);
   const heading=article.querySelector("h1,h2");
   const title=heading?heading.textContent.trim():"Article";
   document.title=title+" | Black Sheep Patriot Media";
