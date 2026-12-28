@@ -1693,6 +1693,20 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 #command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:hover,#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:focus-visible{border-color:#ffe3a1!important;background:linear-gradient(145deg,rgba(105,55,53,.55),rgba(20,45,69,.98) 54%,rgba(5,14,29,.99))!important;box-shadow:0 0 0 1px rgba(255,226,160,.35),0 0 26px rgba(246,211,137,.22),0 15px 30px rgba(0,0,0,.42)!important}
 </style>
 
+<style id="bspm-launchpad-card-motion">
+@keyframes bspmCardFloat{0%,100%{transform:translateY(0);box-shadow:inset 0 1px rgba(255,255,255,.07),0 8px 18px rgba(0,0,0,.23),0 0 0 rgba(255,220,145,0)}50%{transform:translateY(-3px);box-shadow:inset 0 1px rgba(255,255,255,.1),0 13px 24px rgba(0,0,0,.28),0 0 18px color-mix(in srgb,var(--score-accent) 18%,transparent)}}
+@keyframes bspmDeskGlow{0%,100%{border-color:color-mix(in srgb,var(--score-accent) 32%,rgba(255,255,255,.15))}50%{border-color:color-mix(in srgb,var(--score-accent) 62%,rgba(255,255,255,.2))}}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a{animation:bspmCardFloat 5.2s ease-in-out infinite!important;will-change:transform,box-shadow}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:nth-child(2){animation-delay:.35s!important}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:nth-child(3){animation-delay:.7s!important}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:nth-child(4){animation-delay:1.05s!important}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:nth-child(5){animation-delay:1.4s!important}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:nth-child(6){animation-delay:1.75s!important}
+#command-center-home .bspm-firework-launchpad .bspm-launch-group{animation:bspmDeskGlow 6s ease-in-out infinite}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:hover,#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:focus-visible{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a,#command-center-home .bspm-firework-launchpad .bspm-launch-group{animation:none!important;will-change:auto}}
+</style>
+
 </head>
 <body class="breaking-live america-250-mode">\n
 
