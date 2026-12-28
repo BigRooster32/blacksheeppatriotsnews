@@ -2664,11 +2664,13 @@ setInterval(loadDailyEarthHealth,60*60*1000);
   "new-year-2027":["new-year-2027"],
   holiday:["shore-holiday-guide"],
   about:["bio-preview","biography","about","standards","mission"],
-  "rooster-si":["rooster-si"]
+  "rooster-si":["rooster-si"],
+  banking:["banking-feature"],
+  celebration:["newyear-music"]
  };
  const aliases={};
  Object.entries(routes).forEach(([route,ids])=>ids.forEach(id=>aliases[id]=route));
- const titles={home:"Command Center",news:"News Desk",articles:"Articles",earth:"Earth’s Health Command Center",local:"Ocean City & Local Watch",economy:"Economy & Markets",politics:"Politics & Defense",sports:"Sports Desk",media:"Black Sheep Patriot Media",book:"The Book Room",video:"Video Studio",newsletter:"The Weekly Newsletter","new-year-2027":"New Year 2027",holiday:"Shore Holiday Guide",about:"About the Network","rooster-si":"ROOSTER S.I. — Super Intelligence"};
+ const titles={home:"Command Center",news:"News Desk",articles:"Articles",earth:"Earth’s Health Command Center",local:"Ocean City & Local Watch",economy:"Economy & Markets",politics:"Politics & Defense",sports:"Sports Desk",media:"Black Sheep Patriot Media",book:"The Book Room",video:"Video Studio",newsletter:"The Weekly Newsletter","new-year-2027":"New Year 2027",holiday:"Shore Holiday Guide",about:"About the Network","rooster-si":"ROOSTER S.I. — Super Intelligence",banking:"Banking Investigation",celebration:"New Year Celebration"};
  function navigate(){
   let raw=location.hash.replace(/^#/,"")||"home";
   let route=routes[raw]?raw:(aliases[raw]||"home");
