@@ -66,4 +66,85 @@ const boot=()=>{
  clock();window.setInterval(clock,1000);
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot,{once:true});else boot();
+
+/* Rocket ignition + launch + themed firework reveal */
+const launchThemes=[
+ {key:"gold",colors:["#ffd36d","#fff2b8","#f08a35"],shape:"golden chrysanthemum"},
+ {key:"ocean",colors:["#55d9ff","#a8f1ff","#398dff"],shape:"ocean wave"},
+ {key:"earth",colors:["#75e0a1","#d2ff9a","#3cbf91"],shape:"green aurora"},
+ {key:"shore",colors:["#75c8ff","#f7df9a","#fff"],shape:"shoreline comet"},
+ {key:"sports",colors:["#ff865f","#ffd36d","#fff"],shape:"champion starburst"},
+ {key:"banking",colors:["#e7c46c","#fff0ae","#a6d4ff"],shape:"gold vault burst"},
+ {key:"book",colors:["#e8a9d5","#ffe2f5","#ad91ff"],shape:"storybook sparkle"},
+ {key:"video",colors:["#7de4d0","#c7fff4","#72aaff"],shape:"cinema ring"},
+ {key:"newsletter",colors:["#8dbbff","#e4edff","#ffd36d"],shape:"signal flare"},
+ {key:"celebrate",colors:["#ff6b88","#ffd36d","#76e4d0"],shape:"celebration peony"},
+ {key:"politics",colors:["#b99cff","#e8dcff","#f4c45f"],shape:"purple palm"},
+ {key:"default",colors:["#ffd36d","#ff8b65","#fff"],shape:"crossette"}
+];
+const themeFor=card=>{
+ const cls=card.className||"";
+ if(/banking|economy/.test(cls)||/banking/.test(card.href))return launchThemes[5];
+ if(/earth|health/.test(cls))return launchThemes[2];
+ if(/local/.test(cls))return launchThemes[3];
+ if(/sports/.test(cls))return launchThemes[4];
+ if(/book/.test(cls))return launchThemes[6];
+ if(/video|media/.test(cls))return launchThemes[7];
+ if(/newsletter/.test(cls))return launchThemes[8];
+ if(/newyear|celebrat/.test(cls)||/celebration|newyear/.test(card.href))return launchThemes[9];
+ if(/politics/.test(cls))return launchThemes[10];
+ if(/breaking/.test(cls))return launchThemes[0];
+ return launchThemes[11];
+};
+const rocketStyle=document.createElement("style");
+rocketStyle.textContent=`
+#command-center-home .command-module-grid>a.command-module{--rocket-a:#ffd36d;--rocket-b:#fff2b8;--rocket-c:#f08a35}
+#command-center-home .bspm-rocket-fuse{position:absolute;z-index:8;left:27px;bottom:19px;width:62px;height:3px;border-radius:9px;background:linear-gradient(90deg,#d18a3d,#fff0b0);transform-origin:left center;opacity:0;pointer-events:none}
+#command-center-home .bspm-rocket-fuse:after{content:"";position:absolute;right:-5px;top:-5px;width:12px;height:12px;border-radius:50%;background:#fff4b4;box-shadow:0 0 8px 4px #ff9e42,0 0 20px 9px #ffcf68;animation:bspmFuseSpark .18s steps(2) infinite}
+#command-center-home .bspm-rocket{position:absolute;z-index:12;left:50%;bottom:8px;width:44px;height:70px;opacity:0;transform:translate(-50%,30px) rotate(-8deg);pointer-events:none;filter:drop-shadow(0 0 8px var(--rocket-a))}
+#command-center-home .bspm-rocket svg{width:100%;height:100%;overflow:visible}
+#command-center-home .bspm-rocket-trail{position:absolute;left:50%;top:56px;width:10px;height:58px;transform:translateX(-50%);border-radius:50%;background:linear-gradient(180deg,var(--rocket-a),var(--rocket-c),transparent);filter:blur(5px);opacity:0}
+#command-center-home .bspm-rocket-burst{position:absolute;z-index:14;left:50%;top:38%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%) scale(.1);opacity:0;pointer-events:none}
+#command-center-home .bspm-rocket-burst i{position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:50%;background:var(--particle);box-shadow:0 0 10px var(--particle),0 0 22px var(--particle);animation:bspmRocketParticle 1.05s cubic-bezier(.12,.62,.2,1) forwards}
+#command-center-home .bspm-rocket-label{position:absolute;z-index:13;left:50%;top:17%;transform:translate(-50%,8px);opacity:0;white-space:nowrap;text-align:center;font:900 10px/1.3 Arial,sans-serif;letter-spacing:2px;color:var(--rocket-a);text-shadow:0 0 14px var(--rocket-a);pointer-events:none}
+#command-center-home .command-module-grid>a.command-module.bspm-rocket-sequence .bspm-rocket-fuse{opacity:1;animation:bspmFuseBurn .58s ease-out forwards}
+#command-center-home .command-module-grid>a.command-module.bspm-rocket-sequence .bspm-rocket{opacity:1;animation:bspmRocketLift .9s cubic-bezier(.18,.7,.25,1) .55s forwards}
+#command-center-home .command-module-grid>a.command-module.bspm-rocket-sequence .bspm-rocket-trail{opacity:.9;animation:bspmTrail .85s ease-out .58s forwards}
+#command-center-home .command-module-grid>a.command-module.bspm-rocket-sequence .bspm-rocket-label{animation:bspmRocketLabel .85s ease-out .5s forwards}
+#command-center-home .command-module-grid>a.command-module.bspm-rocket-sequence .bspm-rocket-burst{animation:bspmBurstFlash .45s ease-out 1.28s forwards}
+@keyframes bspmFuseSpark{50%{transform:scale(.55);filter:brightness(1.7)}}
+@keyframes bspmFuseBurn{0%{transform:scaleX(.05);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes bspmRocketLift{0%{transform:translate(-50%,30px) rotate(-8deg);opacity:1}22%{transform:translate(-50%,5px) rotate(0);opacity:1}100%{transform:translate(-50%,-260px) rotate(8deg);opacity:0}}
+@keyframes bspmTrail{0%{opacity:0;transform:translateX(-50%) scaleY(.2)}35%{opacity:.95}100%{opacity:0;transform:translateX(-50%) scaleY(1.7)}}
+@keyframes bspmRocketLabel{20%,75%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-12px)}}
+@keyframes bspmBurstFlash{0%{opacity:0;transform:translate(-50%,-50%) scale(.1);box-shadow:0 0 0 0 var(--rocket-a)}35%{opacity:1;transform:translate(-50%,-50%) scale(1);box-shadow:0 0 0 26px color-mix(in srgb,var(--rocket-a) 25%,transparent),0 0 60px 35px var(--rocket-a)}100%{opacity:0;transform:translate(-50%,-50%) scale(2.4);box-shadow:0 0 0 65px transparent}}
+@keyframes bspmRocketParticle{0%{transform:translate(-50%,-50%) rotate(var(--angle)) translateY(0) scale(1);opacity:1}100%{transform:translate(-50%,-50%) rotate(var(--angle)) translateY(var(--distance)) scale(.12);opacity:0}}
+@media(prefers-reduced-motion:reduce){#command-center-home .bspm-rocket-fuse,#command-center-home .bspm-rocket,#command-center-home .bspm-rocket-trail,#command-center-home .bspm-rocket-label,#command-center-home .bspm-rocket-burst i{animation-duration:.01ms!important}}
+`;
+document.head.appendChild(rocketStyle);
+const installRocketCards=()=>{
+ const cards=[...document.querySelectorAll("#command-center-home .command-module-grid>a.command-module")];
+ cards.forEach(card=>{
+  if(card.dataset.bspmRocketReady==="1")return;
+  card.dataset.bspmRocketReady="1";
+  const theme=themeFor(card);
+  card.style.setProperty("--rocket-a",theme.colors[0]);card.style.setProperty("--rocket-b",theme.colors[1]);card.style.setProperty("--rocket-c",theme.colors[2]);
+  const fuse=document.createElement("span");fuse.className="bspm-rocket-fuse";fuse.setAttribute("aria-hidden","true");
+  const rocket=document.createElement("span");rocket.className="bspm-rocket";rocket.setAttribute("aria-hidden","true");
+  rocket.innerHTML='<span class="bspm-rocket-trail"></span><svg viewBox="0 0 48 82"><path d="M24 3C12 17 11 34 13 53L4 66l13-3 7 15 7-15 13 3-9-13C37 34 36 17 24 3Z" fill="'+theme.colors[0]+'" stroke="#fff4d5" stroke-width="1.8"/><path d="M24 10c-6 10-7 22-6 31h12c1-9 0-21-6-31Z" fill="'+theme.colors[2]+'"/><circle cx="24" cy="45" r="5" fill="#10243c" stroke="#fff" stroke-width="1.6"/><path d="M19 63 24 81 29 63" fill="#fff0b0"/></svg>';
+  const burst=document.createElement("span");burst.className="bspm-rocket-burst";burst.setAttribute("aria-hidden","true");
+  const label=document.createElement("span");label.className="bspm-rocket-label";label.textContent=theme.shape.toUpperCase();label.setAttribute("aria-hidden","true");
+  for(let n=0;n<18;n++){const p=document.createElement("i");const angle=n*20;p.style.setProperty("--angle",angle+"deg");p.style.setProperty("--distance",(48+(n%4)*17)+"px");p.style.setProperty("--particle",theme.colors[n%theme.colors.length]);burst.appendChild(p);}
+  card.append(fuse,rocket,burst,label);
+  card.addEventListener("click",event=>{
+   const href=card.getAttribute("href");if(!href||!href.startsWith("#")||event.defaultPrevented)return;
+   event.preventDefault();event.stopImmediatePropagation();
+   card.classList.remove("bspm-rocket-sequence");void card.offsetWidth;card.classList.add("bspm-rocket-sequence");
+   const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+   window.setTimeout(()=>{window.location.hash=href.slice(1);card.classList.remove("bspm-rocket-sequence");},reduced?180:1850);
+  },true);
+ });
+};
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installRocketCards,{once:true});else installRocketCards();
+
 })();
