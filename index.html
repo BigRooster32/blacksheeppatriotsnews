@@ -1972,37 +1972,83 @@ Your browser does not support HTML5 video.
 </div>
 <section class="section detail-section newyear-shore-guide" id="shore-holiday-guide">
 <style>
-#shore-holiday-guide{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 0,rgba(40,84,160,.35),transparent 45%),linear-gradient(145deg,#071329,#17102d 55%,#071c32)!important;border-color:rgba(245,211,132,.8)!important}
-#shore-holiday-guide .nyg-hero{text-align:center;padding:30px 14px 20px;position:relative;overflow:hidden}
-#shore-holiday-guide .nyg-kicker{font-size:10px;font-weight:900;letter-spacing:3px;color:#f6d991}
-#shore-holiday-guide .nyg-title{font:900 clamp(36px,7vw,70px)/.98 Georgia,serif;color:#fff0c7;text-shadow:0 0 25px rgba(255,197,88,.6);margin:12px 0}
-#shore-holiday-guide .nyg-subtitle{max-width:720px;margin:0 auto;color:#dce6ff;line-height:1.65}
-#shore-holiday-guide .nyg-art{display:block;width:min(100%,950px);margin:18px auto;border:1px solid rgba(245,211,132,.6);border-radius:18px}
-#shore-holiday-guide .nyg-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0}
-#shore-holiday-guide .nyg-actions a{border:1px solid #f3d18a;border-radius:999px;padding:10px 16px;color:#ffe5a4!important;font-size:11px;font-weight:900;letter-spacing:1px;background:rgba(12,23,50,.72)}
-#shore-holiday-guide .nyg-heading{text-align:center;margin:30px 0 18px}
-#shore-holiday-guide .nyg-heading h3{font:900 clamp(24px,4vw,38px) Georgia,serif;color:#ffe6a9;margin:0 0 8px}
-#shore-holiday-guide .nyg-heading p{color:#d3def7;font-size:13px;line-height:1.6}
-#shore-holiday-guide .nyg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-#shore-holiday-guide .nyg-card{padding:18px;border:1px solid rgba(245,211,132,.38);border-radius:16px;background:linear-gradient(145deg,rgba(31,44,84,.78),rgba(5,15,36,.88));box-shadow:inset 0 0 20px rgba(255,255,255,.035);transition:transform .2s,border-color .2s}
-#shore-holiday-guide .nyg-card:hover{transform:translateY(-4px);border-color:#f5d68e}
-#shore-holiday-guide .nyg-card small{font-size:10px;font-weight:900;letter-spacing:1.4px;color:#f5d68e;text-transform:uppercase}
-#shore-holiday-guide .nyg-card h4{font:700 21px Georgia,serif;color:#fff2d2;margin:10px 0}
-#shore-holiday-guide .nyg-card p{font-size:13px;line-height:1.6;color:#dce5f9}
-#shore-holiday-guide .nyg-card a{display:inline-block;margin-top:8px;color:#ffe2a0!important;text-decoration:underline;font-size:12px;font-weight:900}
-#shore-holiday-guide .nyg-note{margin:22px 0;padding:15px;border-left:4px solid #f2cf82;border-radius:0 12px 12px 0;background:rgba(0,0,0,.28);color:#dce5f9;font-size:12px;line-height:1.65}
-@media(max-width:600px){#shore-holiday-guide .nyg-hero{padding:22px 6px}#shore-holiday-guide .nyg-grid{grid-template-columns:1fr}}
+#shore-holiday-guide{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% -5%,rgba(57,111,205,.42),transparent 48%),radial-gradient(ellipse at 90% 65%,rgba(179,82,145,.16),transparent 38%),linear-gradient(145deg,#061126,#11102b 54%,#061c34)!important;border:1px solid rgba(246,214,145,.8)!important;box-shadow:0 22px 65px #0008,inset 0 0 45px #ffffff08!important}
+#shore-holiday-guide:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:53px 53px;mask-image:linear-gradient(#000,transparent 85%)}
+#shore-holiday-guide .shore-hero{text-align:center;padding:clamp(24px,4vw,46px) 14px 22px}
+#shore-holiday-guide .shore-kicker{font:900 10px/1.5 Arial,sans-serif;letter-spacing:.28em;color:#f7d990}
+#shore-holiday-guide .shore-title{margin:12px 0 10px;font:900 clamp(38px,7.4vw,78px)/.94 Georgia,serif;letter-spacing:.015em;color:#fff0c8;text-shadow:0 0 28px #f4c76b88,0 4px 8px #000}
+#shore-holiday-guide .shore-sub{max-width:780px;margin:0 auto;color:#e0eaff;font:500 clamp(14px,1.8vw,17px)/1.7 Arial,sans-serif}
+#shore-holiday-guide .shore-hero-art{display:block;width:min(100%,960px);margin:22px auto 8px;border:1px solid #f5d58c99;border-radius:20px;box-shadow:0 18px 48px #0009,0 0 30px #f6c86c22}
+#shore-holiday-guide .shore-countdown{max-width:700px;margin:22px auto;padding:17px 16px;border:1px solid #f4d58a88;border-radius:18px;background:linear-gradient(120deg,#07152eeF,#1d1a3aee,#07172beF);box-shadow:inset 0 0 24px #ffffff0a}
+#shore-holiday-guide .shore-countdown-label{font:900 10px Arial,sans-serif;letter-spacing:.22em;color:#f5d88f}
+#shore-holiday-guide .shore-clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}
+#shore-holiday-guide .shore-clock div{padding:10px 4px;border:1px solid #f3d38a44;border-radius:12px;background:#030b1bc9}
+#shore-holiday-guide .shore-clock strong{display:block;color:#fff;font:900 clamp(25px,5vw,43px)/1 Arial,sans-serif;font-variant-numeric:tabular-nums}
+#shore-holiday-guide .shore-clock span{display:block;margin-top:6px;color:#e9d8ad;font:800 9px Arial,sans-serif;letter-spacing:.16em}
+#shore-holiday-guide .shore-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px 0 4px}
+#shore-holiday-guide .shore-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 17px;border:1px solid #f5d88e;border-radius:999px;background:linear-gradient(120deg,#a82d43,#243f70);color:#fff2cd!important;text-decoration:none;font:900 10px Arial,sans-serif;letter-spacing:.09em;box-shadow:0 7px 20px #0005}
+#shore-holiday-guide .shore-section-heading{text-align:center;margin:34px auto 17px}
+#shore-holiday-guide .shore-section-heading span{color:#f3d48e;font:900 10px Arial,sans-serif;letter-spacing:.23em}
+#shore-holiday-guide .shore-section-heading h3{margin:8px 0;color:#fff0c8;font:900 clamp(25px,4vw,39px) Georgia,serif}
+#shore-holiday-guide .shore-section-heading p{max-width:760px;margin:0 auto;color:#d5e0f5;font:13px/1.65 Arial,sans-serif}
+#shore-holiday-guide .shore-timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+#shore-holiday-guide .shore-stop{position:relative;min-height:170px;padding:17px 15px;border:1px solid #f3d58a55;border-radius:16px;background:linear-gradient(150deg,#1b315bcc,#09172feF);box-shadow:inset 0 0 24px #ffffff08}
+#shore-holiday-guide .shore-stop b{display:block;color:#f7d991;font:900 10px Arial,sans-serif;letter-spacing:.13em}
+#shore-holiday-guide .shore-stop strong{display:block;margin:11px 0 7px;color:#fff2d3;font:700 19px Georgia,serif}
+#shore-holiday-guide .shore-stop p{margin:0;color:#dce6f9;font:12px/1.6 Arial,sans-serif}
+#shore-holiday-guide .shore-stop a{display:inline-block;margin-top:10px;color:#ffe4a1!important;font:900 11px Arial,sans-serif}
+#shore-holiday-guide .shore-event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px}
+#shore-holiday-guide .shore-event{display:flex;flex-direction:column;align-items:flex-start;padding:19px;border:1px solid #f4d58a55;border-radius:17px;background:linear-gradient(145deg,#1b2e55eF,#08152ceF);box-shadow:inset 0 0 22px #ffffff08;min-height:220px}
+#shore-holiday-guide .shore-event small{color:#f4d58d;font:900 9px Arial,sans-serif;letter-spacing:.16em}
+#shore-holiday-guide .shore-event h4{margin:10px 0 8px;color:#fff0cf;font:700 22px Georgia,serif}
+#shore-holiday-guide .shore-event p{margin:0;color:#dce6f8;font:12px/1.65 Arial,sans-serif}
+#shore-holiday-guide .shore-event a{margin-top:auto;padding-top:14px;color:#ffe4a0!important;font:900 11px Arial,sans-serif}
+#shore-holiday-guide .shore-event .shore-fact{display:inline-block;margin:10px 0 12px;padding:6px 9px;border:1px solid #f4d58a55;border-radius:999px;color:#fff0c6;background:#071329;font:800 9px Arial,sans-serif;letter-spacing:.05em}
+#shore-holiday-guide .shore-plan{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin:24px 0}
+#shore-holiday-guide .shore-plan>div{padding:19px;border:1px solid #f4d58a55;border-radius:16px;background:#071329c9}
+#shore-holiday-guide .shore-plan h4{margin:0 0 10px;color:#ffe6a7;font:700 21px Georgia,serif}
+#shore-holiday-guide .shore-plan p,#shore-holiday-guide .shore-plan li{color:#dce6f8;font:12px/1.7 Arial,sans-serif}
+#shore-holiday-guide .shore-plan ul{padding-left:19px;margin:8px 0}
+#shore-holiday-guide .shore-source-note{margin:20px 0 0;padding:15px;border-left:4px solid #f3d38a;border-radius:0 12px 12px 0;background:#0005;color:#dce6f8;font:11px/1.7 Arial,sans-serif}
+#shore-holiday-guide .shore-source-note a{color:#ffe4a0!important}
+@media(max-width:760px){#shore-holiday-guide .shore-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}#shore-holiday-guide .shore-plan{grid-template-columns:1fr}}
+@media(max-width:480px){#shore-holiday-guide .shore-clock{gap:5px}#shore-holiday-guide .shore-clock div{padding:9px 2px}#shore-holiday-guide .shore-clock span{font-size:7px;letter-spacing:.08em}#shore-holiday-guide .shore-timeline{grid-template-columns:1fr 1fr}#shore-holiday-guide .shore-stop{min-height:0;padding:13px 11px}#shore-holiday-guide .shore-stop strong{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#shore-holiday-guide *{scroll-behavior:auto!important;transition:none!important}}
 </style>
-<div class="nyg-hero"><div class="nyg-kicker">BLACK SHEEP PATRIOT MEDIA • DECEMBER 31, 2026 → JANUARY 1, 2027</div><h2 class="nyg-title">THE SHORE WELCOMES 2027</h2><p class="nyg-subtitle">A midnight celebration of fireworks, music, community, and fresh beginnings. Explore official New Year's Eve information around Ocean City and the South Jersey coast.</p><img class="nyg-art" src="assets/new-year-2027-celebration.svg" alt="Our animated red and white rooster couple toasting beneath fireworks and a glowing 2027 sign"><div class="nyg-actions"><a href="https://www.firstnightocnj.com/" target="_blank" rel="noopener noreferrer">FIRST NIGHT OCEAN CITY ↗</a><a href="https://oceancityvacation.com/resources/events-calendar/" target="_blank" rel="noopener noreferrer">OCEAN CITY EVENTS ↗</a><a href="https://www.visitatlanticcity.com/" target="_blank" rel="noopener noreferrer">ATLANTIC CITY GUIDE ↗</a></div></div>
-<div class="nyg-heading"><h3>Make Your Midnight Count</h3><p>Start with the organizer's current schedule. Confirm tickets, admission, transportation, age restrictions, weather updates, and event changes before heading out.</p></div>
-<div class="nyg-grid">
-<article class="nyg-card"><small>OCEAN CITY • NEW YEAR'S EVE</small><h4>First Night Ocean City</h4><p>A community-wide New Year's Eve celebration. Check the official site for the current event schedule, ticket requirements, venues, and fireworks information.</p><a href="https://www.firstnightocnj.com/" target="_blank" rel="noopener noreferrer">Official event website ↗</a></article>
-<article class="nyg-card"><small>OCEAN CITY • JANUARY 1</small><h4>First Day in Ocean City</h4><p>Welcome 2027 with the resort's New Year's Day community activities. Check the city's event calendar for confirmed times and participation details.</p><a href="https://oceancityvacation.com/resources/events-calendar/" target="_blank" rel="noopener noreferrer">City events calendar ↗</a></article>
-<article class="nyg-card"><small>ATLANTIC CITY • NIGHTLIFE</small><h4>Ring in the New Year</h4><p>Explore official venue announcements and ticket information for New Year's Eve entertainment throughout Atlantic City.</p><a href="https://www.visitatlanticcity.com/" target="_blank" rel="noopener noreferrer">Visit Atlantic City ↗</a></article>
-<article class="nyg-card"><small>SOUTH JERSEY • LOCAL EVENTS</small><h4>Across the Shore</h4><p>Find community celebrations, dining, live entertainment, and local event notices. Confirm each event directly with its organizer.</p><a href="https://shorelocalnews.com/events-and-happenings-211/" target="_blank" rel="noopener noreferrer">Shore Local events ↗</a></article>
+<div class="shore-hero">
+ <div class="shore-kicker">BLACK SHEEP PATRIOT MEDIA PRESENTS • DECEMBER 31, 2026</div>
+ <h2 class="shore-title">THE SHORE<br>WELCOMES 2027</h2>
+ <p class="shore-sub">From Ocean City’s family celebration to Atlantic City’s midnight moments, North Wildwood’s live music, and Cape May’s coastal nightlife — the Jersey Shore is ready to turn the page together.</p>
+ <img class="shore-hero-art" src="assets/new-year-2027-celebration.svg?v=7" alt="Black Sheep Patriot Media rooster couple celebrating New Year 2027 beneath fireworks">
+ <div class="shore-countdown" aria-label="Countdown to New Year's Eve 2027">
+  <div class="shore-countdown-label">THE JERSEY SHORE MIDNIGHT COUNTDOWN</div>
+  <div class="shore-clock"><div><strong data-shore-unit="days">--</strong><span>DAYS</span></div><div><strong data-shore-unit="hours">--</strong><span>HOURS</span></div><div><strong data-shore-unit="minutes">--</strong><span>MINUTES</span></div><div><strong data-shore-unit="seconds">--</strong><span>SECONDS</span></div></div>
+ </div>
+ <div class="shore-actions"><a href="https://www.firstnightocnj.com/" target="_blank" rel="noopener noreferrer">OCEAN CITY FIRST NIGHT ↗</a><a href="https://www.visitatlanticcity.com/" target="_blank" rel="noopener noreferrer">ATLANTIC CITY EVENTS ↗</a><a href="https://shorelocalnews.com/events-and-happenings-211/" target="_blank" rel="noopener noreferrer">SOUTH JERSEY EVENTS ↗</a></div>
 </div>
-<p class="nyg-note"><strong>Plan smart:</strong> Use designated transportation, follow venue safety rules, and check official weather and road advisories. Event schedules can change; this guide links to organizers rather than presenting unverified times as confirmed.</p>
+<div class="shore-section-heading"><span>FOUR COASTAL STOPS • ONE BIG NIGHT</span><h3>Pick Your Shoreline Celebration</h3><p>Explore the confirmed event highlights below, then use each organizer’s link for tickets, full schedules, age rules, weather updates, and last-minute changes.</p></div>
+<div class="shore-timeline">
+ <article class="shore-stop"><b>01 • OCEAN CITY</b><strong>Family First Night</strong><p>Entertainment across town, two music-synchronized drone shows, then midnight fireworks from the beach at Fifth Street.</p><a href="https://www.ocnj.us/news/post/23699/" target="_blank" rel="noopener noreferrer">See the city’s event guide ↗</a></article>
+ <article class="shore-stop"><b>02 • ATLANTIC CITY</b><strong>Boardwalk Countdown</strong><p>Resort celebrations include midnight balloon drops at Tropicana and Harrah’s, plus live entertainment around town.</p><a href="https://www.visitatlanticcity.com/articles/post/atlantic-city-enters-fall-winter-with-new-resort-enhancements-live-entertainment-experiences/" target="_blank" rel="noopener noreferrer">Explore Atlantic City ↗</a></article>
+ <article class="shore-stop"><b>03 • NORTH WILDWOOD</b><strong>Live Music by the Ocean</strong><p>The Inlet’s New Year’s Eve party features MONTY the Band, buffet, champagne toast, and a 21+ admission policy.</p><a href="https://www.theinletnww.com/new-years-eve-north-wildwood/" target="_blank" rel="noopener noreferrer">Event details & tickets ↗</a></article>
+ <article class="shore-stop"><b>04 • CAPE MAY</b><strong>Coastal Night Out</strong><p>Harry’s Ocean Bar &amp; Grille lists New Year’s Eve dinner specials and its “Final Jingle” party in Cape May.</p><a href="https://harryscapemay.com/upcoming_events/the-final-jingle-new-years-eve-dinner-party/" target="_blank" rel="noopener noreferrer">See Cape May details ↗</a></article>
+</div>
+<div class="shore-section-heading"><span>DECEMBER 31 → JANUARY 1</span><h3>The Big Night, At a Glance</h3><p>Key details from event organizers and local destination sources. Times and availability can change — verify before you travel.</p></div>
+<div class="shore-event-grid">
+ <article class="shore-event"><small>OCEAN CITY • FAMILY-FRIENDLY</small><h4>34th Annual First Night</h4><span class="shore-fact">4:00 PM – MIDNIGHT • DEC 31</span><p>One $25 admission button covers the town-wide program; children under age 2 are free. The city lists two drone shows at 6:45 and 9:45 p.m. over Carey Stadium, followed by weather-permitting fireworks at midnight from Fifth Street beach. Free municipal parking and free jitneys for button-holders are planned.</p><a href="https://www.firstnightocnj.com/" target="_blank" rel="noopener noreferrer">Official schedule & buttons ↗</a></article>
+ <article class="shore-event"><small>ATLANTIC CITY • RESORT CELEBRATIONS</small><h4>Midnight Balloon Drops</h4><span class="shore-fact">TROPICANA • HARRAH’S</span><p>Visit Atlantic City lists New Year’s Eve balloon-drop celebrations at Tropicana’s Palm Walk and Harrah’s Waterfront concourse. Check each property for access rules, entertainment, and any guest or age requirements.</p><a href="https://www.visitatlanticcity.com/event/new-years-eve-balloon-drop-at-tropicana/7609/" target="_blank" rel="noopener noreferrer">Tropicana event details ↗</a></article>
+ <article class="shore-event"><small>NORTH WILDWOOD • 21+</small><h4>The Inlet New Year’s Eve</h4><span class="shore-fact">DOORS 6:00 PM • DEC 31</span><p>The Inlet advertises MONTY the Band, buffet, a champagne toast, and a bar package running 8 p.m. to 1 a.m. Tickets are listed at $85; photo ID and 21+ admission apply. Arrange a safe ride before the night begins.</p><a href="https://www.theinletnww.com/new-years-eve-north-wildwood/" target="_blank" rel="noopener noreferrer">Official event & ticket information ↗</a></article>
+ <article class="shore-event"><small>CAPE MAY • DINNER & NIGHTLIFE</small><h4>“The Final Jingle”</h4><span class="shore-fact">DINNER 4–8 PM • PARTY 9 PM–1 AM</span><p>Harry’s Ocean Bar &amp; Grille lists New Year’s Eve dinner specials followed by a DJ party at Jingle Bar. Check the organizer’s page for current package availability, age policy, and reservation details.</p><a href="https://harryscapemay.com/upcoming_events/the-final-jingle-new-years-eve-dinner-party/" target="_blank" rel="noopener noreferrer">Harry’s official event page ↗</a></article>
+</div>
+<div class="shore-plan">
+ <div><h4>Ocean City: Plan the Whole Evening</h4><ul><li>First Night activities run 4 p.m. to midnight; the city lists a 3:45 p.m. kickoff at the Music Pier.</li><li>Free jitneys for button-holders are scheduled from 5 p.m. to 12:30 a.m. between event venues.</li><li>Drone shows are scheduled for 6:45 and 9:45 p.m.; midnight fireworks are weather permitting.</li><li>On January 1, the First Day 5K is scheduled for 1 p.m. and the First Plunge for 2 p.m.</li></ul><a href="https://www.ocnj.us/news/post/23699/" target="_blank" rel="noopener noreferrer">Official city guide and updates ↗</a></div>
+ <div><h4>Make It a Safe Shore Night</h4><p>Check ticket availability, venue access, age restrictions, parking, weather, and road conditions before leaving. Designate a driver or arrange a ride in advance. Follow organizer and public-safety instructions around beaches, boardwalks, and fireworks areas.</p><p><strong>Local-first reminder:</strong> Event details are provided as a planning snapshot, not a guarantee of admission or availability.</p></div>
+</div>
+<p class="shore-source-note"><strong>Sources &amp; verification:</strong> Event details checked against the <a href="https://www.ocnj.us/news/post/23699/" target="_blank" rel="noopener noreferrer">City of Ocean City</a>, <a href="https://www.firstnightocnj.com/" target="_blank" rel="noopener noreferrer">First Night OCNJ</a>, <a href="https://www.visitatlanticcity.com/" target="_blank" rel="noopener noreferrer">Visit Atlantic City</a>, <a href="https://www.theinletnww.com/new-years-eve-north-wildwood/" target="_blank" rel="noopener noreferrer">The Inlet</a>, and <a href="https://harryscapemay.com/upcoming_events/the-final-jingle-new-years-eve-dinner-party/" target="_blank" rel="noopener noreferrer">Harry’s Cape May</a>. Confirm details with organizers on the day of the event.</p>
 <div class="support-actions"><a class="button" href="#new-year-2027">Return to the 2027 Celebration ↗</a><a class="button" href="#home">Back to Command Center ↗</a></div>
+<script>
+(()=>{const root=document.getElementById("shore-holiday-guide");if(!root||root.dataset.shoreClockReady)return;root.dataset.shoreClockReady="1";const target=new Date("2027-01-01T00:00:00-05:00").getTime();const nodes=Object.fromEntries(["days","hours","minutes","seconds"].map(k=>[k,root.querySelector('[data-shore-unit="'+k+'"]')]));function tick(){let left=Math.max(0,target-Date.now());const values={days:Math.floor(left/86400000),hours:Math.floor(left%86400000/3600000),minutes:Math.floor(left%3600000/60000),seconds:Math.floor(left%60000/1000)};for(const [k,node] of Object.entries(nodes))if(node)node.textContent=String(values[k]).padStart(2,"0");if(left===0){const label=root.querySelector(".shore-countdown-label");if(label)label.textContent="HAPPY NEW YEAR 2027 • THE SHORE WELCOMES YOU";}}tick();setInterval(tick,1000);})();
+</script>
 </section>
 <script>
 (function(){const root=document.getElementById('shore-holiday-guide');if(!root||root.dataset.ready)return;root.dataset.ready='1';let cat='all';const cards=[...root.querySelectorAll('.holiday-event')],search=root.querySelector('#holidaySearch');function update(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(cat==='all'||c.dataset.cat.split(' ').includes(cat))&&(c.dataset.search+' '+c.innerText).toLowerCase().includes(q);c.style.display=ok?'flex':'none';if(ok)n++;});root.querySelector('#holidayNoResults').style.display=n?'none':'block';}root.querySelectorAll('#holidayFilters button').forEach(b=>b.addEventListener('click',()=>{root.querySelectorAll('#holidayFilters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.filter;update();}));search.addEventListener('input',update);})();
@@ -2764,7 +2810,7 @@ setInterval(loadDailyEarthHealth,60*60*1000);
   });
 })();
 </script>
-<script src="assets/new-year-celebration.js?v=9" defer></script>
+<!-- Removed obsolete duplicate New Year animation; the current cinematic flyby remains enabled. -->
 
 <style id="bspm-final-section-card-and-nav-fix">
 /* BSPM newsroom finish: actual header navigation and directory tiles */
