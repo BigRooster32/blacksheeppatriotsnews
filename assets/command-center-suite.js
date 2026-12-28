@@ -284,4 +284,40 @@ const installRocketCards=()=>{
  });
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installRocketCards,{once:true});else installRocketCards();
+
+/* Mini sticky navigation rocket tabs: ignite, fly to center, burst, open target */
+const installMiniRocketTabs=()=>{
+ const nav=document.querySelector(".header .nav");if(!nav||nav.dataset.miniRockets==="1")return;nav.dataset.miniRockets="1";
+ const css=document.createElement("style");css.textContent=`
+ .header .nav{position:sticky!important;top:0!important;z-index:10050!important;display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:8px!important;overflow-x:auto!important;overflow-y:visible!important;padding:10px!important;border:1px solid #d9b76a88!important;border-radius:14px!important;background:linear-gradient(180deg,#061326f5,#081a2bf2)!important;backdrop-filter:blur(15px)!important}
+ .header .nav a{position:relative!important;isolation:isolate!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;min-width:112px!important;height:36px!important;padding:0 18px 0 13px!important;clip-path:polygon(0 12%,76% 12%,100% 50%,76% 88%,0 88%,8% 50%)!important;border:0!important;border-radius:0!important;background:linear-gradient(180deg,#fff0bd,#b78239 18%,#173858 34%,#071326 70%,#9d2937 88%,#f5d58d)!important;color:#fff!important;font-size:9px!important;font-weight:950!important;letter-spacing:.6px!important;text-shadow:0 2px 5px #000!important;filter:drop-shadow(0 0 7px var(--glow,#eac16a))!important;white-space:nowrap!important}
+ .header .nav a:before{content:"";position:absolute;left:9px;top:50%;width:7px;height:7px;transform:translateY(-50%);border:2px solid #ffe6aa;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#35bce8 42%,#071a35);box-shadow:0 0 8px var(--glow,#eac16a)}
+ .header .nav a:after{content:"";position:absolute;left:-4px;top:50%;width:14px;height:4px;transform:translateY(-50%);border-radius:50%;background:linear-gradient(90deg,transparent,#ff572b,#fff0a5);filter:drop-shadow(0 0 5px #ff9b32);animation:miniRocketIdle .25s infinite alternate}
+ .header .nav a:hover,.header .nav a.active-tab{filter:drop-shadow(0 0 15px var(--glow)) brightness(1.3)!important;transform:translateY(-2px) scale(1.04)!important}
+ .header .nav a.mini-rocket-ignite{animation:miniRocketShake .08s linear infinite!important;filter:drop-shadow(0 0 20px #ff9d32) brightness(1.5)!important}
+ .bspm-mini-flight{position:fixed;inset:0;z-index:2147483646;pointer-events:none;background:radial-gradient(ellipse at center,#142c4d,#071326 60%,#02050c)}
+ .bspm-mini-rocket{position:absolute;left:var(--sx);top:var(--sy);width:140px;height:44px;transform:translate(-50%,-50%);border:2px solid #ffe5aa;border-radius:40% 18% 18% 40%;background:linear-gradient(180deg,#fff0c1,#b17b35 25%,#173e66 40%,#071326 75%,#9d2937);box-shadow:0 0 24px #ffb43e;animation:miniRocketFly 1s cubic-bezier(.15,.72,.2,1) forwards}
+ .bspm-mini-rocket:before{content:"";position:absolute;right:-27px;top:-2px;border-top:22px solid transparent;border-bottom:22px solid transparent;border-left:34px solid #f1d18d}
+ .bspm-mini-rocket:after{content:"";position:absolute;left:-48px;top:9px;width:55px;height:24px;background:linear-gradient(90deg,transparent,#ff4e26,#ffe8a0,#fff);clip-path:polygon(0 50%,100% 0,100% 100%);filter:drop-shadow(0 0 12px #ff8b29)}
+ .bspm-mini-rocket i{position:absolute;left:45px;top:9px;width:22px;height:22px;border:4px solid #ffe7aa;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#3bc5ef 40%,#09203d);box-shadow:0 0 14px #55dfff}
+ .bspm-mini-title{position:absolute;left:50%;top:50%;width:min(90vw,760px);transform:translate(-50%,-50%) scale(.2);opacity:0;padding:24px 18px;text-align:center;border:1px solid #f5d28b;border-radius:20px;background:linear-gradient(110deg,#06142df2,#142b49f2,#35101cf2);box-shadow:0 0 55px #f2b34d88,inset 0 0 25px #fff2;animation:miniTitleBloom .8s ease-out 1s forwards}
+ .bspm-mini-title strong{display:block;color:#fff1d0;font:1000 clamp(23px,4vw,46px)/1.1 system-ui;text-shadow:0 0 18px #ffc45c}
+ .bspm-mini-title small{display:block;margin-top:9px;color:#dce9fa;font:900 10px system-ui;letter-spacing:.18em}
+ .bspm-mini-burst{position:absolute;left:50%;top:50%;width:1px;height:1px}.bspm-mini-burst i{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--p);box-shadow:0 0 12px 3px var(--p);animation:miniParticle .95s ease-out var(--d) forwards}
+ @keyframes miniRocketIdle{to{opacity:.35;transform:translateY(-50%) scaleX(.55)}}@keyframes miniRocketShake{0%,100%{translate:0 0}25%{translate:-2px 1px}50%{translate:2px -1px}75%{translate:-1px -1px}}
+ @keyframes miniRocketFly{0%{left:var(--sx);top:var(--sy);transform:translate(-50%,-50%) scale(.55)}25%{transform:translate(-50%,-50%) rotate(-5deg) scale(1.1)}100%{left:50%;top:50%;transform:translate(-50%,-50%) scale(1.25);opacity:0}}
+ @keyframes miniParticle{0%{opacity:1;transform:rotate(var(--a)) translateY(0)}100%{opacity:0;transform:rotate(var(--a)) translateY(var(--r)) scale(.08)}}
+ @keyframes miniTitleBloom{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}65%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+ @media(max-width:620px){.header .nav{top:0!important;gap:5px!important;padding:8px!important}.header .nav a{min-width:100px!important;height:34px!important;font-size:8px!important}}
+ `;document.head.append(css);
+ const glows=["#ffd36d","#69d7ff","#ff7f9c","#79e2b4"];[...nav.querySelectorAll("a")].forEach((a,i)=>a.style.setProperty("--glow",glows[i%4]));
+ nav.addEventListener("click",e=>{const a=e.target.closest("a");if(!a||!nav.contains(a))return;const href=a.getAttribute("href");if(!href||!href.startsWith("#"))return;e.preventDefault();e.stopImmediatePropagation();if(nav.dataset.busy==="1")return;nav.dataset.busy="1";a.classList.add("mini-rocket-ignite");
+ const r=a.getBoundingClientRect(),o=document.createElement("div");o.className="bspm-mini-flight";const rocket=document.createElement("div");rocket.className="bspm-mini-rocket";rocket.style.setProperty("--sx",(r.left+r.width/2)+"px");rocket.style.setProperty("--sy",(r.top+r.height/2)+"px");rocket.innerHTML="<i></i>";
+ const burst=document.createElement("div");burst.className="bspm-mini-burst";const colors=["#ffd36d","#69d7ff","#ff718d","#fff","#7de6b3"];for(let i=0;i<112;i++){const p=document.createElement("i");p.style.setProperty("--a",i*3.2+"deg");p.style.setProperty("--r",-(75+(i%6)*27)+"px");p.style.setProperty("--p",colors[i%5]);p.style.setProperty("--d",(1+(i%8)*.018)+"s");burst.append(p)}
+ const title=document.createElement("div");title.className="bspm-mini-title";const strong=document.createElement("strong");strong.textContent=(a.textContent||"Selected section").trim();const small=document.createElement("small");small.textContent="BLACK SHEEP PATRIOT MEDIA • STURDY WE UP";title.append(strong,small);o.append(rocket,burst,title);document.body.append(o);
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;setTimeout(()=>a.classList.remove("mini-rocket-ignite"),reduced?20:650);setTimeout(()=>{o.remove();nav.dataset.busy="0";location.hash=href.slice(1)},reduced?120:2200);
+ },true);
+};
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installMiniRocketTabs,{once:true});else installMiniRocketTabs();
+
 })();
