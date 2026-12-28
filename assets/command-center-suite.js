@@ -173,6 +173,81 @@ rocketCss.textContent+=`
 #command-center-home .command-module-grid>a.command-module.bspm-exploding .bspm-show-title{animation:showCardReveal 2.15s cubic-bezier(.16,.8,.18,1) forwards}
 @keyframes showCardReveal{0%{opacity:0;transform:translate(-50%,-50%) scale(.45) rotate(-5deg);filter:blur(8px)}18%{opacity:1;transform:translate(-50%,-50%) scale(1.08) rotate(1deg);filter:blur(0)}30%,78%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}100%{opacity:0;transform:translate(-50%,-58%) scale(1.12);filter:blur(3px)}}
 `;
+
+/* Whole-card rocket redesign: the card itself is the launch vehicle */
+rocketCss.textContent+=`
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module{
+ position:relative!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;
+ width:100%!important;height:430px!important;min-height:430px!important;margin:12px 0 22px!important;padding:190px 16px 74px!important;
+ overflow:visible!important;clip-path:polygon(50% 0%,68% 10%,81% 23%,84% 73%,100% 100%,65% 91%,50% 100%,35% 91%,0 100%,16% 73%,19% 23%,32% 10%)!important;
+ border:0!important;border-radius:0!important;
+ background:
+  linear-gradient(90deg,transparent 0 17%,#ffffff19 17.5%,transparent 19% 81%,#0007 82%,transparent 84%),
+  linear-gradient(90deg,transparent 0 47%,#fff2 49%,#fff1 51%,transparent 54%),
+  linear-gradient(180deg,var(--rocket-c) 0%,color-mix(in srgb,var(--rocket-c) 75%,var(--rocket-a)) 16%,var(--rocket-a) 23%,color-mix(in srgb,var(--rocket-a) 60%,#14243e) 78%,var(--rocket-c) 100%)!important;
+ box-shadow:inset 0 0 0 5px #fff8,inset 0 0 0 10px #07132699,inset 12px 0 24px #fff2,inset -15px 0 24px #0007,0 16px 28px #000b!important;
+ filter:drop-shadow(0 0 10px color-mix(in srgb,var(--rocket-a) 48%,transparent))!important;
+ transform-origin:50% 85%;transition:filter .25s!important;animation:wholeRocketIdle 3.8s ease-in-out infinite!important;
+}
+#command-center-home .command-module-grid>a.command-module:before{
+ content:""!important;position:absolute!important;inset:8px 10px 22px!important;clip-path:inherit!important;border:0!important;border-radius:0!important;pointer-events:none!important;
+ background:linear-gradient(90deg,#fff3,transparent 18% 76%,#0005),linear-gradient(180deg,#fff2,transparent 20% 76%,#0005)!important;
+ box-shadow:inset 0 0 0 2px #fff9!important;z-index:1!important
+}
+#command-center-home .command-module-grid>a.command-module:after{
+ content:""!important;position:absolute!important;left:50%!important;top:auto!important;bottom:3px!important;width:34%!important;height:54px!important;
+ transform:translateX(-50%)!important;opacity:.85!important;border-radius:0 0 50% 50%!important;
+ background:radial-gradient(ellipse at 50% 0%,#fff 0 8%,#ffe88b 20%,#ff9b32 45%,#ed3e25 65%,transparent 78%)!important;
+ filter:drop-shadow(0 0 14px #ff7b27)!important;pointer-events:none!important;animation:wholeRocketFlame .22s ease-in-out infinite alternate!important;z-index:2!important
+}
+#command-center-home .bspm-real-rocket{display:none!important}
+#command-center-home .bspm-card-rocket-window{
+ position:absolute;z-index:3;left:50%;top:31%;width:64px;height:64px;transform:translateX(-50%);
+ border:7px solid #f8e4ae;border-radius:50%;
+ background:radial-gradient(circle at 34% 28%,#fff 0 4%,#9be8ff 8%,#2378b5 35%,#071c38 72%);
+ box-shadow:0 0 0 5px #13223b,0 0 0 8px #fff9,0 0 26px var(--rocket-b),inset 0 0 13px #fff9
+}
+#command-center-home .bspm-card-rocket-exhaust{position:absolute;z-index:2;left:50%;bottom:0;width:70%;height:72px;transform:translateX(-50%);pointer-events:none}
+#command-center-home .bspm-card-rocket-exhaust i{position:absolute;left:50%;bottom:0;width:18px;height:66px;transform:translateX(-50%);border-radius:50% 50% 65% 65%;background:linear-gradient(180deg,#fff 0%,#fff2a3 20%,#ff9d31 56%,#ed4025 82%,transparent);filter:drop-shadow(0 0 9px #ff8c2a)}
+#command-center-home .bspm-card-rocket-exhaust i:nth-child(2){width:11px;height:48px;left:38%;opacity:.85}
+#command-center-home .bspm-card-rocket-exhaust i:nth-child(3){width:11px;height:48px;left:62%;opacity:.85}
+#command-center-home .command-module-grid>a.command-module>span,
+#command-center-home .command-module-grid>a.command-module>strong,
+#command-center-home .command-module-grid>a.command-module>small,
+#command-center-home .command-module-grid>a.command-module>b{z-index:5!important;position:relative!important;width:84%!important;text-align:center!important}
+#command-center-home .command-module-grid>a.command-module>span{font-size:9px!important;letter-spacing:1.8px!important}
+#command-center-home .command-module-grid>a.command-module>strong{font-size:clamp(15px,1.5vw,20px)!important;line-height:1.1!important;text-wrap:balance!important}
+#command-center-home .command-module-grid>a.command-module>small{font-size:10px!important;line-height:1.3!important}
+#command-center-home .command-module-grid>a.command-module>b{font-size:8px!important;letter-spacing:1.1px!important}
+#command-center-home .command-module-grid>a.command-module:is(:hover,:focus-visible){transform:translateY(-7px) scale(1.025)!important;filter:drop-shadow(0 0 18px var(--rocket-a)) brightness(1.15)!important;outline:0!important}
+#command-center-home .command-module-grid>a.command-module.bspm-ignite{animation:wholeRocketIgnition .12s linear infinite!important;filter:drop-shadow(0 0 22px #ff9d32) brightness(1.2)!important}
+#command-center-home .command-module-grid>a.command-module.bspm-ignite:after{height:95px!important;opacity:1!important;filter:drop-shadow(0 0 24px #ffb23e)!important}
+#command-center-home .command-module-grid>a.command-module.bspm-launching{animation:wholeRocketLaunch 1.4s cubic-bezier(.15,.72,.2,1) forwards!important;z-index:30!important}
+#command-center-home .command-module-grid>a.command-module.bspm-launching:after{height:130px!important;filter:drop-shadow(0 0 30px #fff) drop-shadow(0 0 25px #ff7b27)!important}
+#command-center-home .command-module-grid>a.command-module.bspm-exploding{animation:wholeRocketBurst .55s ease-out forwards!important;filter:brightness(2.2) drop-shadow(0 0 38px var(--rocket-a))!important}
+#command-center-home .command-module-grid>a.command-module.bspm-exploding:after{opacity:0!important}
+#command-center-home .command-module-grid>a.command-module.bspm-exploding .bspm-card-rocket-window{animation:windowFlash .35s ease-out forwards}
+#command-center-home .bspm-launch-status{top:57%!important;max-width:76%!important;font-size:10px!important;letter-spacing:1.1px!important}
+#command-center-home .bspm-show-title{top:66%!important;width:78%!important;padding:10px 8px!important;border-radius:9px!important}
+#command-center-home .bspm-show-title strong{font-size:clamp(13px,1.4vw,17px)!important}
+#command-center-home .bspm-show-title small{font-size:8px!important}
+#command-center-home .bspm-firework-burst{top:17%!important;z-index:22!important}
+@keyframes wholeRocketIdle{0%,100%{translate:0 0;rotate:-.35deg}50%{translate:0 -5px;rotate:.35deg}}
+@keyframes wholeRocketFlame{from{transform:translateX(-50%) scaleY(.78);opacity:.78}to{transform:translateX(-50%) scaleY(1.15);opacity:1}}
+@keyframes wholeRocketIgnition{0%,100%{translate:0 0}25%{translate:-2px 1px}50%{translate:2px -1px}75%{translate:-1px -1px}}
+@keyframes wholeRocketLaunch{0%{transform:translateY(0) scale(1);opacity:1}14%{transform:translateY(18px) scale(1.04)}100%{transform:translateY(-390px) scale(.48);opacity:.15;filter:brightness(2.8) drop-shadow(0 0 38px #fff)}}
+@keyframes wholeRocketBurst{0%{transform:scale(.65);opacity:1}45%{transform:scale(1.08);opacity:1}100%{transform:scale(1.22);opacity:.35}}
+@keyframes windowFlash{0%{filter:brightness(1)}50%{filter:brightness(3)}100%{filter:brightness(1.4)}}
+@media(max-width:640px){
+ #command-center-home .command-preview-launchpad .command-module-grid>a.command-module{height:390px!important;min-height:390px!important;padding:176px 12px 68px!important}
+ #command-center-home .bspm-card-rocket-window{width:54px;height:54px;top:30%}
+ #command-center-home .command-module-grid>a.command-module>span,#command-center-home .command-module-grid>a.command-module>strong,#command-center-home .command-module-grid>a.command-module>small,#command-center-home .command-module-grid>a.command-module>b{width:82%!important}
+}
+@media(prefers-reduced-motion:reduce){
+ #command-center-home .command-preview-launchpad .command-module-grid>a.command-module,
+ #command-center-home .command-module-grid>a.command-module:after{animation:none!important}
+}
+`;
 document.head.appendChild(rocketCss);
 const rocketModels=["<path class=\"rocket-fin\" d=\"M82 178 42 224 83 211Z\"/><path class=\"rocket-fin\" d=\"M138 178 178 224 137 211Z\"/><rect class=\"rocket-shell\" x=\"78\" y=\"77\" width=\"64\" height=\"151\" rx=\"24\"/><path class=\"rocket-nose\" d=\"M78 91 110 20 142 91Z\"/><path d=\"M86 119H134M84 190H136\" stroke=\"var(--rocket-b)\" stroke-width=\"3\" opacity=\".75\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"151\" r=\"17\"/>","<path class=\"rocket-fin\" d=\"M83 174 22 238 79 214Z\"/><path class=\"rocket-fin\" d=\"M137 174 198 238 141 214Z\"/><path class=\"rocket-shell\" d=\"M110 72Q80 85 87 218L110 236 133 218Q140 85 110 72Z\"/><path class=\"rocket-nose\" d=\"M87 92 110 8 133 92Z\"/><path d=\"M96 121H124M94 189H126\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"151\" r=\"14\"/>","<path class=\"rocket-fin\" d=\"M82 176 36 216 82 211Z\"/><path class=\"rocket-fin\" d=\"M138 176 184 216 138 211Z\"/><path class=\"rocket-shell\" d=\"M78 112Q78 74 110 70Q142 74 142 112V204Q142 229 110 236Q78 229 78 204Z\"/><path class=\"rocket-nose\" d=\"M78 117Q79 47 110 18Q141 47 142 117Z\"/><path d=\"M83 128H137M83 190H137\" stroke=\"var(--rocket-b)\" stroke-width=\"4\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"157\" r=\"19\"/>","<path class=\"rocket-fin\" d=\"M78 165 19 235 79 214Z\"/><path class=\"rocket-fin\" d=\"M142 165 201 235 141 214Z\"/><path class=\"rocket-shell\" d=\"M76 89Q110 70 144 89L137 226H83Z\"/><path class=\"rocket-nose\" d=\"M76 94 110 11 144 94Z\"/><path d=\"M84 119 136 119M82 190H138\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"151\" r=\"16\"/>","<path class=\"rocket-fin\" d=\"M76 171 27 225 78 211Z\"/><path class=\"rocket-fin\" d=\"M144 171 193 225 142 211Z\"/><rect class=\"rocket-shell\" x=\"73\" y=\"87\" width=\"74\" height=\"142\" rx=\"16\"/><path class=\"rocket-nose\" d=\"M73 93 110 25 147 93Z\"/><path d=\"M81 112H139M81 188H139\" stroke=\"var(--rocket-b)\" stroke-width=\"4\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"150\" r=\"18\"/><path d=\"M110 96V109\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/>","<path class=\"rocket-fin\" d=\"M80 168 20 230 82 212Z\"/><path class=\"rocket-fin\" d=\"M140 168 200 230 138 212Z\"/><path class=\"rocket-shell\" d=\"M78 83Q110 69 142 83L138 227H82Z\"/><path class=\"rocket-nose\" d=\"M78 88 110 16 142 88Z\"/><path d=\"M86 117H134M84 185H136\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"149\" r=\"16\"/><path d=\"M91 205H129\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/>"];
 const installRocketCards=()=>{
@@ -182,7 +257,7 @@ const installRocketCards=()=>{
   const d=rocketThemes[index%rocketThemes.length];["a","b","c"].forEach(k=>card.style.setProperty("--rocket-"+k,d[k]));
   const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 220 270");svg.setAttribute("class","bspm-real-rocket");svg.setAttribute("aria-hidden","true");
   svg.classList.add("rocket-model-"+(index%6));svg.innerHTML='<path d="M101 220 L110 263 L119 220" fill="#d7dce7" stroke="#fff" stroke-width="2"/>'+rocketModels[index%rocketModels.length]+'<circle cx="104" cy="145" r="5" fill="#fff" opacity=".65"/><path d="M110 28 Q153 14 166 2" class="rocket-fuse"/><circle class="rocket-spark" cx="167" cy="2" r="6"/><path d="M96 226H124" stroke="#fff" stroke-width="5" stroke-linecap="round"/><g class="rocket-flame"><path d="M91 226 Q110 278 129 226 Q110 241 91 226Z" fill="#ff5b27"/><path d="M101 226 Q110 257 119 226 Q110 236 101 226Z" fill="#ffd85d"/><path d="M106 226 Q110 244 114 226Z" fill="#fff"/></g>';
-  card.prepend(svg);const smoke=document.createElement("span");smoke.className="bspm-smoke-trail";for(let m=0;m<12;m++){const puff=document.createElement("i");puff.style.setProperty("--sx",(Math.cos(m*2.4)*45)+"px");puff.style.setProperty("--sy",(45+m*9)+"px");puff.style.animationDelay=(m*.035)+"s";smoke.append(puff)}card.append(smoke);const ring=document.createElement("span");ring.className="bspm-launch-ring";card.append(ring);const status=document.createElement("span");status.className="bspm-launch-status";status.setAttribute("aria-live","polite");status.textContent="READY TO IGNITE";card.append(status);const flash=document.createElement("span");flash.className="bspm-launch-flash";card.append(flash);
+  svg.hidden=true;card.prepend(svg);const rocketWindow=document.createElement("span");rocketWindow.className="bspm-card-rocket-window";rocketWindow.setAttribute("aria-hidden","true");card.append(rocketWindow);const exhaust=document.createElement("span");exhaust.className="bspm-card-rocket-exhaust";exhaust.setAttribute("aria-hidden","true");exhaust.innerHTML='<i></i><i></i><i></i>';card.append(exhaust);const smoke=document.createElement("span");smoke.className="bspm-smoke-trail";for(let m=0;m<12;m++){const puff=document.createElement("i");puff.style.setProperty("--sx",(Math.cos(m*2.4)*45)+"px");puff.style.setProperty("--sy",(45+m*9)+"px");puff.style.animationDelay=(m*.035)+"s";smoke.append(puff)}card.append(smoke);const ring=document.createElement("span");ring.className="bspm-launch-ring";card.append(ring);const status=document.createElement("span");status.className="bspm-launch-status";status.setAttribute("aria-live","polite");status.textContent="READY TO IGNITE";card.append(status);const flash=document.createElement("span");flash.className="bspm-launch-flash";card.append(flash);
   const burst=document.createElement("span");burst.className="bspm-firework-burst burst-"+d.burst;for(let n=0;n<84;n++){const p=document.createElement("i");const ring=n%3;const angle=n*360/28+index*17+(ring*5);p.style.setProperty("--ang",angle+"deg");p.style.setProperty("--dist",(ring===0?78:ring===1?118:158)+(n%5)*7+"px");p.style.setProperty("--p",[d.a,d.b,d.c,"#fff"][n%4]);p.style.setProperty("--delay",(ring*.11+(n%7)*.008)+"s");burst.append(p)}card.append(burst);const showTitle=document.createElement("span");showTitle.className="bspm-show-title";const showHeading=document.createElement("strong");showHeading.textContent=d.show;const showMotto=document.createElement("small");showMotto.textContent=d.motto;showTitle.append(showHeading,showMotto);card.append(showTitle);
   card.addEventListener("click",event=>{const href=card.getAttribute("href");if(!href||!href.startsWith("#")||event.defaultPrevented||card.dataset.bspmBusy==="1")return;event.preventDefault();event.stopImmediatePropagation();card.dataset.bspmBusy="1";card.classList.remove("bspm-ignite","bspm-launching","bspm-exploding");burst.className="bspm-firework-burst burst-"+d.burst;void card.offsetWidth;const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;card.classList.add("bspm-ignite");status.textContent="LAUNCH CONTROL • 3";window.setTimeout(()=>{status.textContent="LAUNCH CONTROL • 2"},reduced?0:350);window.setTimeout(()=>{status.textContent="IGNITION • 1"},reduced?0:700);window.setTimeout(()=>{status.textContent="FUSE LIT • MAIN ENGINES AT FULL THRUST"},reduced?0:950);window.setTimeout(()=>{card.classList.remove("bspm-ignite");card.classList.add("bspm-launching");status.textContent="LIFTOFF • ASCENDING"},reduced?0:1450);window.setTimeout(()=>{card.classList.add("bspm-exploding");status.textContent="AERIAL BREAK • FIREWORKS DISPLAY"},reduced?40:2850);window.setTimeout(()=>{status.textContent="SPARKS FALLING • OPENING YOUR DESK";window.location.hash=href.slice(1);card.classList.remove("bspm-ignite","bspm-launching","bspm-exploding");card.dataset.bspmBusy="0"},reduced?100:4850)},true);
  });
