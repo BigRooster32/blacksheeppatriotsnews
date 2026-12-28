@@ -281,6 +281,48 @@ rocketCss.textContent+="\n/* Whole-card firework rocket silhouette */\n#command-
 ";
 document.head.appendChild(rocketCss);
 const rocketRepairCss=document.createElement("style");rocketRepairCss.textContent="\n .command-nav{position:sticky!important;top:12px!important;z-index:10050!important;overflow-x:auto!important;overflow-y:visible!important}\n .command-nav a{min-width:112px!important;height:38px!important;clip-path:polygon(0 14%,76% 14%,100% 50%,76% 86%,0 86%,8% 50%)!important;border:1px solid #f4d58b!important;border-radius:0!important;background:linear-gradient(180deg,#fff1c6 0%,#bd873d 16%,#21466b 35%,#071326 72%,#a12d3c 88%,#f7d991 100%)!important;box-shadow:inset 0 1px #fff9,0 0 13px var(--glow,#eac16a)!important}\n .command-nav a:before{left:16px!important;width:9px!important;height:9px!important}\n .command-nav a:after{left:-7px!important;width:20px!important;height:6px!important}\n .bspm-mini-count{position:absolute;z-index:8;top:10%;left:50%;transform:translateX(-50%);padding:11px 20px;border:1px solid #f5d28b;border-radius:999px;background:#07172be8;color:#ffe7ad;font:950 12px system-ui;letter-spacing:.18em;white-space:nowrap;box-shadow:0 0 26px #ffae3d77}\n .bspm-mini-flight .bspm-mini-rocket{animation:none!important}\n .bspm-mini-flight .bspm-mini-burst i{animation-play-state:paused!important}\n .bspm-mini-flight:after{animation-play-state:paused!important}\n .bspm-mini-flight .bspm-mini-title{animation:none!important}\n .bspm-mini-flight.is-launching .bspm-mini-rocket{animation:miniRocketFly 1s cubic-bezier(.15,.72,.2,1) forwards!important}\n .bspm-mini-flight.is-bursting .bspm-mini-burst i{animation-play-state:running!important}\n .bspm-mini-flight.is-bursting:after{animation-play-state:running!important}\n .bspm-mini-flight.is-bursting .bspm-mini-title{animation:miniTitleBloom .8s ease-out .12s forwards!important}\n .command-nav a.mini-rocket-ignite{animation:miniRocketShake .08s linear infinite!important;filter:drop-shadow(0 0 22px #ff9d32) brightness(1.6)!important}\n .command-nav a.mini-rocket-ignite:before{animation:miniFuseSpark .12s steps(2,end) infinite!important}\n .command-nav a.mini-rocket-ignite:after{width:30px!important;height:10px!important;animation:miniFuseFlare .08s infinite alternate!important}\n #command-center-home .bspm-real-rocket{display:block!important;visibility:visible!important;opacity:1!important}\n .is-launching .bspm-flight-rocket{top:50%!important}\n .bspm-flight-burst{top:50%!important}\n .bspm-flight-title{top:50%!important}\n";document.head.appendChild(rocketRepairCss);
+
+/* FINAL ROCKET VISIBILITY + PRESENTATION FIX — actual rocket artwork must be visible */
+const bspmRocketFinalCss=document.createElement("style");
+bspmRocketFinalCss.id="bspm-rocket-final-visibility";
+bspmRocketFinalCss.textContent=`
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module{isolation:isolate!important;overflow:visible!important}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket{
+ display:block!important;visibility:visible!important;opacity:1!important;position:absolute!important;
+ left:50%!important;top:3%!important;width:82%!important;height:69%!important;max-width:205px!important;
+ transform:translateX(-50%)!important;z-index:3!important;overflow:visible!important;pointer-events:none!important;
+}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket .rocket-shell{
+ fill:var(--rocket-a,#244c78)!important;stroke:#fff0c4!important;stroke-width:3!important;
+}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket .rocket-nose{
+ fill:var(--rocket-c,#b93645)!important;stroke:#ffe4a4!important;stroke-width:3!important;
+}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket .rocket-fin{
+ fill:var(--rocket-c,#b93645)!important;stroke:#ffe4a4!important;stroke-width:3!important;
+}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket .rocket-window{
+ fill:#38bce9!important;stroke:#fff0bd!important;stroke-width:7!important;
+}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket .rocket-fuse{
+ fill:none!important;stroke:#ffe7ac!important;stroke-width:4!important;stroke-dasharray:6 4!important;
+}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket .rocket-spark{
+ fill:#fff7bd!important;filter:drop-shadow(0 0 7px #ffb52e)!important;
+}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-card-rocket-window{display:none!important}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-card-rocket-fuse,
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-card-rocket-spark{display:none!important}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>span:not(.bspm-card-rocket-exhaust){z-index:8!important}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module>strong{margin-top:2px!important;text-shadow:0 2px 5px #000,0 0 14px #000!important}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module.bspm-ignite>.bspm-real-rocket{animation:rocketCharge .55s ease-in-out infinite alternate!important}
+#command-center-home .command-preview-launchpad .command-module-grid>a.command-module.bspm-launching>.bspm-real-rocket{animation:rocketLaunchElite 1.25s cubic-bezier(.12,.75,.18,1) forwards!important}
+@media(max-width:640px){
+ #command-center-home .command-preview-launchpad .command-module-grid>a.command-module>.bspm-real-rocket{width:86%!important;height:67%!important;top:3%!important}
+}
+`;
+document.head.appendChild(bspmRocketFinalCss);
+
 const rocketModels=["<path class=\"rocket-fin\" d=\"M82 178 42 224 83 211Z\"/><path class=\"rocket-fin\" d=\"M138 178 178 224 137 211Z\"/><rect class=\"rocket-shell\" x=\"78\" y=\"77\" width=\"64\" height=\"151\" rx=\"24\"/><path class=\"rocket-nose\" d=\"M78 91 110 20 142 91Z\"/><path d=\"M86 119H134M84 190H136\" stroke=\"var(--rocket-b)\" stroke-width=\"3\" opacity=\".75\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"151\" r=\"17\"/>","<path class=\"rocket-fin\" d=\"M83 174 22 238 79 214Z\"/><path class=\"rocket-fin\" d=\"M137 174 198 238 141 214Z\"/><path class=\"rocket-shell\" d=\"M110 72Q80 85 87 218L110 236 133 218Q140 85 110 72Z\"/><path class=\"rocket-nose\" d=\"M87 92 110 8 133 92Z\"/><path d=\"M96 121H124M94 189H126\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"151\" r=\"14\"/>","<path class=\"rocket-fin\" d=\"M82 176 36 216 82 211Z\"/><path class=\"rocket-fin\" d=\"M138 176 184 216 138 211Z\"/><path class=\"rocket-shell\" d=\"M78 112Q78 74 110 70Q142 74 142 112V204Q142 229 110 236Q78 229 78 204Z\"/><path class=\"rocket-nose\" d=\"M78 117Q79 47 110 18Q141 47 142 117Z\"/><path d=\"M83 128H137M83 190H137\" stroke=\"var(--rocket-b)\" stroke-width=\"4\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"157\" r=\"19\"/>","<path class=\"rocket-fin\" d=\"M78 165 19 235 79 214Z\"/><path class=\"rocket-fin\" d=\"M142 165 201 235 141 214Z\"/><path class=\"rocket-shell\" d=\"M76 89Q110 70 144 89L137 226H83Z\"/><path class=\"rocket-nose\" d=\"M76 94 110 11 144 94Z\"/><path d=\"M84 119 136 119M82 190H138\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"151\" r=\"16\"/>","<path class=\"rocket-fin\" d=\"M76 171 27 225 78 211Z\"/><path class=\"rocket-fin\" d=\"M144 171 193 225 142 211Z\"/><rect class=\"rocket-shell\" x=\"73\" y=\"87\" width=\"74\" height=\"142\" rx=\"16\"/><path class=\"rocket-nose\" d=\"M73 93 110 25 147 93Z\"/><path d=\"M81 112H139M81 188H139\" stroke=\"var(--rocket-b)\" stroke-width=\"4\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"150\" r=\"18\"/><path d=\"M110 96V109\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/>","<path class=\"rocket-fin\" d=\"M80 168 20 230 82 212Z\"/><path class=\"rocket-fin\" d=\"M140 168 200 230 138 212Z\"/><path class=\"rocket-shell\" d=\"M78 83Q110 69 142 83L138 227H82Z\"/><path class=\"rocket-nose\" d=\"M78 88 110 16 142 88Z\"/><path d=\"M86 117H134M84 185H136\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/><circle class=\"rocket-window\" cx=\"110\" cy=\"149\" r=\"16\"/><path d=\"M91 205H129\" stroke=\"var(--rocket-b)\" stroke-width=\"3\"/>"];
 const installRocketCards=()=>{
  const cards=[...document.querySelectorAll("#command-center-home .command-preview-launchpad .command-module-grid>a.command-module")];
