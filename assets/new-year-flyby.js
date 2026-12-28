@@ -5,6 +5,8 @@
   const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduced) return;
   const mount = () => {
+    // Remove the retired one-pass seasonal fly-through so only the current bouncing New Year video remains.
+    document.querySelectorAll("#generated-seasonal-legacy-chase").forEach(node => node.remove());
     if (document.getElementById("bspm-newyear-flyby")) return;
     const style = document.createElement("style");
     style.id = "bspm-newyear-flyby-style";
@@ -38,6 +40,7 @@
       @media(prefers-reduced-motion:reduce){#bspm-newyear-flyby{display:none!important}}
     `;
     document.head.appendChild(style);
+    document.querySelectorAll("#generated-seasonal-legacy-chase").forEach(node => node.remove());
     const layer=document.createElement("div");
     layer.id="bspm-newyear-flyby";
     const card=document.createElement("div");card.className="ny-flyby-card";
