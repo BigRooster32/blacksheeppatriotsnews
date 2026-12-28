@@ -325,11 +325,13 @@ function installSectionCardFireworks(){
  const palette=["#ffd36d","#69d7ff","#ff718d","#7de6b3","#c4a1ff"];
  document.addEventListener("click",event=>{
   if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
-  const card=event.target.closest("a.card[href^='#']");
-  if(!card||card.closest("#command-center-home")||card.dataset.bspmCardBusy==="1")return;
+  const card=event.target.closest("a.card[href^='#'],a.command-module[href^='#']");
+  if(!card||card.dataset.bspmCardBusy==="1")return;
   const href=card.getAttribute("href");
   if(!href||href.length<2)return;
   event.preventDefault();
+  event.stopPropagation();
+  event.stopImmediatePropagation();
   card.dataset.bspmCardBusy="1";
   const rect=card.getBoundingClientRect(),title=(card.querySelector("h2,h3,strong")?.textContent||card.textContent||"Selected section").trim().replace(/\\s+/g," ").slice(0,100);
   const overlay=document.createElement("div");overlay.className="bspm-mini-flight bspm-card-flight";overlay.setAttribute("role","status");overlay.setAttribute("aria-live","polite");
