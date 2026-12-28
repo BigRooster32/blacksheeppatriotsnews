@@ -428,6 +428,22 @@ const installMiniRocketTabs=()=>{
  @media(max-width:620px){.command-nav,.header .nav{gap:5px!important;padding:7px!important}.command-nav a,.header .nav a{min-width:104px!important;height:36px!important;font-size:8px!important}}
  `;
  document.head.append(css);
+ const rocketMotionCss=document.createElement("style");
+ rocketMotionCss.id="bspm-real-rocket-flight-motion";
+ rocketMotionCss.textContent=`
+ .bspm-mini-rocket{position:absolute!important;left:var(--sx)!important;top:var(--sy)!important;width:64px!important;height:142px!important;transform:translate(-50%,-50%)!important;clip-path:polygon(50% 0,68% 19%,68% 72%,96% 88%,73% 86%,64% 100%,36% 100%,27% 86%,4% 88%,32% 72%,32% 19%)!important;border:1px solid #fff0c2!important;border-radius:0!important;background:linear-gradient(90deg,#8f2637 0 15%,#f3d99d 16% 24%,#1c4b76 25% 75%,#f3d99d 76% 84%,#8f2637 85%)!important;box-shadow:0 0 20px #ffd477,0 0 42px #ff8b3d99!important;filter:drop-shadow(0 0 12px #ffb43e)!important;animation:none!important;opacity:1!important}
+ .bspm-mini-rocket:before{content:""!important;position:absolute!important;left:50%!important;top:36%!important;width:19px!important;height:19px!important;transform:translateX(-50%)!important;border:4px solid #fff0c2!important;border-radius:50%!important;background:radial-gradient(circle at 30% 25%,#fff,#54d9ff 42%,#0b2945)!important;box-shadow:0 0 16px #55dfff!important}
+ .bspm-mini-rocket:after{content:""!important;position:absolute!important;left:50%!important;top:auto!important;bottom:-36px!important;width:30px!important;height:48px!important;transform:translateX(-50%)!important;clip-path:polygon(25% 0,75% 0,100% 52%,50% 100%,0 52%)!important;background:linear-gradient(180deg,#fff9d4,#ffd45a 25%,#ff8b2c 66%,transparent)!important;filter:drop-shadow(0 0 12px #ff8b29)!important}
+ .bspm-mini-rocket i{position:absolute!important;left:50%!important;bottom:-25px!important;width:14px!important;height:35px!important;transform:translateX(-50%)!important;border-radius:50%!important;background:linear-gradient(#fff,#fff1a1 28%,#ff6b25 78%,transparent)!important;filter:blur(2px)!important}
+ .bspm-mini-flight.is-launching .bspm-mini-rocket{animation:miniRocketFly 1s cubic-bezier(.15,.72,.2,1) forwards!important}
+ .bspm-mini-flight.is-bursting .bspm-mini-rocket{opacity:0!important;transform:translate(-50%,-50%) scale(.08)!important}
+ .bspm-mini-flight.is-bursting .bspm-mini-burst i{animation-play-state:running!important}
+ .bspm-mini-flight.is-bursting .bspm-mini-title{animation:miniTitleBloom .8s ease-out .12s forwards!important}
+ .bspm-mini-flight .bspm-mini-burst i{animation-play-state:paused!important}
+ .bspm-mini-flight .bspm-mini-title{animation:none!important;opacity:0!important}
+ @keyframes miniRocketFly{0%{left:var(--sx);top:var(--sy);transform:translate(-50%,-50%) scale(.48) rotate(-5deg);opacity:1}28%{transform:translate(-50%,-50%) scale(.95) rotate(2deg)}72%{transform:translate(-50%,-50%) scale(1.08) rotate(-1deg)}100%{left:50%;top:50%;transform:translate(-50%,-50%) scale(1.12);opacity:1}}
+ `;
+ document.head.append(rocketMotionCss);
  const glows=["#ffd36d","#69d7ff","#ff7f9c","#79e2b4"];
  document.querySelectorAll(".command-nav a,.header .nav a").forEach((a,i)=>a.style.setProperty("--glow",glows[i%4]));
  document.addEventListener("click",e=>{
@@ -443,8 +459,10 @@ const installMiniRocketTabs=()=>{
   const title=document.createElement("div");title.className="bspm-mini-title";const strong=document.createElement("strong");strong.textContent=(a.textContent||"Selected section").trim();const small=document.createElement("small");small.textContent="BLACK SHEEP PATRIOT MEDIA • STURDY WE UP";title.append(strong,small);
   o.append(rocket,burst,title);document.body.append(o);
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  window.setTimeout(()=>a.classList.remove("mini-rocket-ignite"),reduced?20:650);
-  window.setTimeout(()=>{o.remove();a.dataset.bspmRocketBusy="0";if(href.startsWith("#"))window.location.hash=href.slice(1);else window.location.href=href},reduced?120:2200);
+  const timings=reduced?{launch:30,burst:80,finish:180}:{launch:620,burst:1450,finish:2350};
+  window.setTimeout(()=>{o.classList.add("is-launching");a.classList.remove("mini-rocket-ignite")},timings.launch);
+  window.setTimeout(()=>o.classList.add("is-bursting"),timings.burst);
+  window.setTimeout(()=>{o.remove();a.dataset.bspmRocketBusy="0";if(href.startsWith("#"))window.location.hash=href.slice(1);else window.location.href=href},timings.finish);
  },true);
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installMiniRocketTabs,{once:true});else installMiniRocketTabs();
@@ -471,7 +489,9 @@ function installSectionCardFireworks(){
   overlay.append(rocket,burst,reveal);document.body.append(overlay);
   card.classList.add("bspm-card-ignite");
   const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  window.setTimeout(()=>{overlay.remove();card.classList.remove("bspm-card-ignite");card.dataset.bspmCardBusy="0";window.location.hash=href.slice(1)},reduced?150:2300);
+  window.setTimeout(()=>overlay.classList.add("is-launching"),reduced?20:620);
+  window.setTimeout(()=>overlay.classList.add("is-bursting"),reduced?65:1450);
+  window.setTimeout(()=>{overlay.remove();card.classList.remove("bspm-card-ignite");card.dataset.bspmCardBusy="0";window.location.hash=href.slice(1)},reduced?180:2350);
  },false);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installSectionCardFireworks,{once:true});else installSectionCardFireworks();
