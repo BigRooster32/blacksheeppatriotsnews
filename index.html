@@ -3086,6 +3086,6 @@ html body #command-center-home .command-module-grid>a.module-about{--tile-accent
 <script id="bspm-sound-on-entry">
 (()=>{const enter=document.getElementById("bspm-enter-with-sound"),gate=document.getElementById("bspm-audio-entry");if(!enter||!gate)return;let launched=false;const launch=()=>{if(launched)return;launched=true;gate.classList.add("launching");document.body.classList.add("bspm-audio-enabled");window.dispatchEvent(new Event("bspm:newyear-launch"));const fire=document.getElementById("bspm-launch-2027-show");if(fire)fire.textContent="2027 FIREWORKS SHOW LAUNCHED";window.setTimeout(()=>gate.classList.add("fading"),5100);window.setTimeout(()=>{gate.hidden=true;gate.classList.remove("launching","fading");},7600);};enter.addEventListener("click",launch);})();
 </script>
-<script src="assets/command-center-suite.js?v=13" defer></script>
+<script src="assets/command-center-suite.js?v=14" defer></script>
 </body>
 </html>
