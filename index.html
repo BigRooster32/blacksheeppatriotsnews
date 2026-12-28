@@ -1553,7 +1553,25 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
  @media(max-width:600px){#bspm-audio-entry .bspm-bottle-rocket{bottom:65px;width:58px;height:168px}#bspm-audio-entry .bspm-explosion{top:20%}}
  @media(prefers-reduced-motion:reduce){#bspm-audio-entry *{animation:none!important;transition:none!important}#bspm-audio-entry.launching .bspm-explosion{opacity:1;transform:translate(-50%,-50%) scale(3)}}
  </style>
-</head>
+<style id="bspm-command-firework-cards">
+#command-center-home .command-module-grid>a.command-module,#command-center-home>a.command-module{isolation:isolate!important;overflow:hidden!important}
+#command-center-home .bspm-firework-art{position:absolute;z-index:1;right:8px;top:5px;width:clamp(74px,10vw,116px);height:clamp(74px,10vw,116px);opacity:.78;pointer-events:none;filter:drop-shadow(0 0 9px var(--tile-accent))}
+#command-center-home .bspm-firework-art svg{width:100%;height:100%;overflow:visible}
+#command-center-home .fw-stem{fill:none;stroke:var(--tile-accent);stroke-width:2;stroke-linecap:round;opacity:.7}
+#command-center-home .fw-rays{fill:none;stroke:var(--tile-accent);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:7 5;opacity:.85}
+#command-center-home .fw-core{fill:#fff4c9;stroke:var(--tile-accent);stroke-width:3}
+#command-center-home .bspm-firework-rocket{position:absolute;z-index:2;right:54px;top:65px;color:var(--tile-accent);font-size:18px;text-shadow:0 0 12px var(--tile-accent);opacity:0;pointer-events:none}
+#command-center-home .bspm-firework-burst{position:absolute;z-index:5;inset:0;width:100%;height:100%;pointer-events:none;opacity:0}
+#command-center-home .bspm-firework-burst.is-burst{opacity:1}
+#command-center-home .command-module.is-igniting .bspm-firework-art{animation:bspmFireworkIgnite .9s ease-out both}
+#command-center-home .command-module.is-igniting .bspm-firework-rocket{animation:bspmCardRocket .62s ease-in both}
+#command-center-home .command-module.is-igniting{border-color:var(--tile-accent)!important;box-shadow:0 0 0 1px var(--tile-accent),0 0 34px var(--tile-accent)!important}
+@keyframes bspmFireworkIgnite{0%{transform:scale(.35) rotate(-35deg);opacity:.25}35%{transform:scale(1.35) rotate(12deg);opacity:1}100%{transform:scale(1.1);opacity:.95}}
+@keyframes bspmCardRocket{0%{opacity:0;transform:translateY(38px) scale(.5)}35%{opacity:1}100%{opacity:0;transform:translateY(-65px) scale(1.4)}}
+@media(max-width:620px){#command-center-home .bspm-firework-art{width:82px;height:82px;right:2px;top:3px}}
+@media(prefers-reduced-motion:reduce){#command-center-home .bspm-firework-art,#command-center-home .bspm-firework-rocket{animation:none!important}}
+</style>
+\n<script src="assets/command-firework-cards.js?v=1" defer></script>\n</head>
 <body class="breaking-live america-250-mode">\n
 <div id="bspm-audio-entry" role="dialog" aria-modal="true" aria-labelledby="bspm-entry-title"><div class="bspm-rocket-stage" aria-hidden="true"><div class="bspm-bottle"></div><div class="bspm-bottle-rocket"><svg viewBox="0 0 72 205" role="presentation"><defs><linearGradient id="bspmRocketBody" x1="0" x2="1"><stop stop-color="#8f1d2c"/><stop offset=".48" stop-color="#f4d28a"/><stop offset="1" stop-color="#174b80"/></linearGradient><linearGradient id="bspmRocketFire" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff8c9"/><stop offset=".45" stop-color="#ffc04e"/><stop offset="1" stop-color="#ed4c36" stop-opacity="0"/></linearGradient></defs><path d="M36 5 C20 22 18 52 19 105 L8 130 L23 126 L27 151 L45 151 L49 126 L64 130 L53 105 C54 52 52 22 36 5Z" fill="url(#bspmRocketBody)" stroke="#fff0c4" stroke-width="2.4"/><path d="M36 13 C29 29 29 50 29 71 L43 71 C43 50 43 29 36 13Z" fill="#fff4cf" opacity=".88"/><circle cx="36" cy="88" r="9" fill="#10243c" stroke="#fff1c5" stroke-width="3"/><path d="M30 151 L42 151 L47 194 L36 181 L25 194Z" fill="#b8c9dc" stroke="#fff" stroke-width="1.5"/><path class="bspm-rocket-flame" d="M29 151 Q36 165 36 205 Q47 177 43 151Z" fill="url(#bspmRocketFire)"/><path d="M36 151 L36 196" stroke="#ffe8a0" stroke-width="2" stroke-linecap="round"/></svg></div><div class="bspm-explosion"></div><div class="bspm-sparkles"></div><div class="bspm-newyear-reveal" aria-live="polite"><span>✨ HAPPY NEW YEAR ✨</span><strong>2027</strong><small>FROM BLACK SHEEP PATRIOT MEDIA</small><em>STURDY WE UP</em></div></div><div class="entry-panel"><div class="entry-kicker">BLACK SHEEP PATRIOT MEDIA • NEW YEAR 2027</div><h1 id="bspm-entry-title">THE CELEBRATION STARTS HERE</h1><p>Step inside the BSPM New Year experience. Launch the cinematic fireworks, original celebration sound effects, and the Celebratin playlist in the New Year 2027 hub.</p><button id="bspm-enter-with-sound" type="button">LIGHT THE FUSE • ENTER WITH SOUND</button><p class="entry-foot">One click launches the BSPM bottle rocket and brings you into the homepage celebration.</p></div></div>
 <div class="patriot-frame-left"></div>
