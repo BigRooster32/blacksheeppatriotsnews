@@ -1522,7 +1522,7 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
  #bspm-audio-entry p{max-width:560px;margin:12px auto;color:#dce6ff;font-size:14px;line-height:1.7}
  #bspm-audio-entry button{margin-top:18px;padding:16px 28px;border:1px solid #ffe4a5;border-radius:999px;background:linear-gradient(105deg,#9b6420,#f5d68e,#9b6420);color:#10172a;font-weight:1000;letter-spacing:1.5px;cursor:pointer;box-shadow:0 8px 30px #d99c3d55}
  #bspm-audio-entry .entry-foot{font-size:11px;color:#aebedc}
- #bspm-audio-entry .bspm-rocket-stage{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
+ #bspm-audio-entry .bspm-rocket-stage{position:absolute;inset:0;z-index:4;overflow:hidden;pointer-events:none}
  #bspm-audio-entry .bspm-bottle{position:absolute;left:50%;bottom:-26px;width:88px;height:120px;transform:translateX(-50%);border:3px solid #9db8cf;border-radius:22px 22px 12px 12px;background:linear-gradient(90deg,#102e50,#4d7192 48%,#183554);box-shadow:inset 0 0 0 7px #ffffff10,0 0 35px #6cbaff38}
  #bspm-audio-entry .bspm-bottle:before{content:"";position:absolute;left:25px;top:-24px;width:32px;height:27px;border:3px solid #c6d7e7;border-bottom:0;border-radius:8px 8px 0 0;background:#284d6b}
  #bspm-audio-entry .bspm-bottle:after{content:"BSPM";position:absolute;left:0;right:0;top:42px;color:#ffe4a0;font:900 12px Arial;letter-spacing:2px}
@@ -1540,11 +1540,11 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
  #bspm-audio-entry .bspm-newyear-reveal strong{display:block;margin:3px 0;font:900 clamp(76px,17vw,172px)/.92 Georgia,serif;letter-spacing:.04em;background:linear-gradient(180deg,#fff 0%,#fff5c8 25%,#ffd36a 58%,#c98727 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px #fff0b0;filter:drop-shadow(0 0 10px #ffd36a) drop-shadow(0 0 30px #ffb52e)}
  #bspm-audio-entry .bspm-newyear-reveal small{display:block;margin-top:12px;color:#fff8df;font:900 clamp(10px,1.8vw,16px)/1.4 Arial,sans-serif;letter-spacing:.2em;text-shadow:0 0 10px #fff,0 0 22px #e9ae43}
  #bspm-audio-entry .bspm-newyear-reveal em{display:block;margin-top:9px;color:#ffe7a4;font:900 10px Arial,sans-serif;letter-spacing:.34em;font-style:normal;text-shadow:0 0 12px #ffd36a}
- #bspm-audio-entry.launching .bspm-newyear-reveal{animation:bspmNewYearReveal 3.15s cubic-bezier(.16,.8,.22,1) 2.35s forwards}
+ #bspm-audio-entry.launching .bspm-newyear-reveal{animation:bspmNewYearReveal 4.8s cubic-bezier(.16,.8,.22,1) 2.15s forwards}
  @keyframes bspmNewYearReveal{0%{opacity:0;transform:translate(-50%,-42%) scale(.55);filter:brightness(2) drop-shadow(0 0 35px #fff)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}25%,76%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-58%) scale(1.08);filter:brightness(1.5) drop-shadow(0 0 45px #ffd36a)}}
  @media(max-width:600px){#bspm-audio-entry .bspm-newyear-reveal{top:35%;width:96vw}#bspm-audio-entry .bspm-newyear-reveal small{letter-spacing:.1em}}
  @media(prefers-reduced-motion:reduce){#bspm-audio-entry.launching .bspm-newyear-reveal{animation:none;opacity:1;transform:translate(-50%,-50%)}}
- #bspm-audio-entry.launching .bspm-sparkles{animation:bspmSparkleShower 2.2s ease-out 2.45s forwards}
+ #bspm-audio-entry.launching .bspm-sparkles{animation:bspmSparkleShower 3.6s ease-out 2.2s forwards}
  @keyframes bspmBottleRocketRise{0%{opacity:1;transform:translate(-50%,0) scale(.72)}12%{transform:translate(-50%,-8vh) scale(.8)}75%{opacity:1;transform:translate(-50%,-61vh) scale(1.05)}100%{opacity:0;transform:translate(-50%,-68vh) scale(.88)}}
  @keyframes bspmFlameFlicker{from{transform:scaleY(.8) scaleX(.88)}to{transform:scaleY(1.25) scaleX(1.12)}}
  @keyframes bspmRocketBurst{0%{opacity:0;transform:translate(-50%,-50%) scale(.05)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.4)}45%{opacity:1;transform:translate(-50%,-50%) scale(7)}100%{opacity:0;transform:translate(-50%,-50%) scale(10)}}
@@ -3001,7 +3001,7 @@ html body #command-center-home .command-module-grid>a.module-about{--tile-accent
 
 
 <script id="bspm-sound-on-entry">
-(()=>{const enter=document.getElementById("bspm-enter-with-sound"),gate=document.getElementById("bspm-audio-entry"),replay=document.getElementById("bspm-site-audio-control");if(!enter||!gate)return;let launched=false;const stopOldMusic=()=>{const anthem=document.getElementById("bspm-public-domain-anthem");if(anthem){anthem.pause();anthem.removeAttribute("src");anthem.load();}};const launch=()=>{if(launched)return;launched=true;gate.classList.add("launching");document.body.classList.add("bspm-audio-enabled");stopOldMusic();window.dispatchEvent(new Event("bspm:newyear-launch"));const fire=document.getElementById("bspm-launch-2027-show");if(fire)fire.textContent="2027 MUSIC + FIREWORKS PLAYING";window.setTimeout(()=>gate.classList.add("fading"),5100);window.setTimeout(()=>{gate.hidden=true;gate.classList.remove("launching","fading");},6450);};enter.addEventListener("click",launch);if(replay)replay.addEventListener("click",()=>{stopOldMusic();window.dispatchEvent(new Event("bspm:newyear-launch"));});})();
+(()=>{const enter=document.getElementById("bspm-enter-with-sound"),gate=document.getElementById("bspm-audio-entry"),replay=document.getElementById("bspm-site-audio-control");if(!enter||!gate)return;let launched=false;const stopOldMusic=()=>{const anthem=document.getElementById("bspm-public-domain-anthem");if(anthem){anthem.pause();anthem.removeAttribute("src");anthem.load();}};const launch=()=>{if(launched)return;launched=true;gate.classList.add("launching");document.body.classList.add("bspm-audio-enabled");stopOldMusic();window.dispatchEvent(new Event("bspm:newyear-launch"));const fire=document.getElementById("bspm-launch-2027-show");if(fire)fire.textContent="2027 MUSIC + FIREWORKS PLAYING";window.setTimeout(()=>gate.classList.add("fading"),5100);window.setTimeout(()=>{gate.hidden=true;gate.classList.remove("launching","fading");},7600);};enter.addEventListener("click",launch);if(replay)replay.addEventListener("click",()=>{stopOldMusic();window.dispatchEvent(new Event("bspm:newyear-launch"));});})();
 </script>
 </body>
 </html>
