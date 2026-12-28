@@ -45,7 +45,7 @@
     const card=document.createElement("div");card.className="ny-flyby-card";
     const video=document.createElement("video");
     video.src="https://pikaso.cdnpk.net/private/production/6501493684/a390a37f-f187-48be-9e30-2634dd8dc791-0.mp4?token=exp=1798848000~hmac=cad71aedfea8ca7b23264f626643d5d3713286f49fa617bf253fe5c1fc5a3f50";
-    video.autoplay=true;video.muted=true;video.loop=true;video.playsInline=true;video.controls=true;video.preload="auto";
+    video.poster="assets/new-year-2027-celebration.svg?v=6";video.autoplay=true;video.muted=true;video.loop=true;video.playsInline=true;video.controls=true;video.preload="metadata";
     video.setAttribute("aria-label","Black Sheep Patriot Media New Year 2027 rooster and hen boardwalk celebration");
     const title=document.createElement("div");title.className="ny-video-title";
     title.innerHTML="<strong>HAPPY NEW YEAR 2027</strong><span>FROM BLACK SHEEP PATRIOT MEDIA • STURDY WE UP</span>";
@@ -58,7 +58,7 @@
     playButton.addEventListener("click",play);
     video.addEventListener("playing",()=>{playButton.hidden=true;status.textContent="NOW PLAYING • HAPPY NEW YEAR 2027";});
     video.addEventListener("pause",()=>{if(!video.ended){playButton.hidden=false;status.textContent="VIDEO PAUSED • PRESS PLAY";}});
-    video.addEventListener("error",()=>{playButton.hidden=false;playButton.textContent="VIDEO UNAVAILABLE";status.textContent="VIDEO SOURCE UNAVAILABLE • REFRESH OR CONTACT BSPM";});
+    video.addEventListener("error",()=>{playButton.hidden=false;playButton.textContent="VIDEO UNAVAILABLE";status.textContent="TEMPORARY FILM LINK UNAVAILABLE • USE THE 2027 CELEBRATION ARTWORK";});
     card.append(video,title,playButton,status,close);layer.appendChild(card);document.body.appendChild(layer);
     play();document.addEventListener("visibilitychange",()=>{if(!document.hidden&&video.paused)play();});
   };

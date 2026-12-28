@@ -7,7 +7,7 @@
     style.textContent = `
       .bspm-ny-celebration{position:relative;isolation:isolate;overflow:hidden;margin:18px 0 26px;padding:clamp(22px,4vw,48px);border:1px solid rgba(244,211,139,.72);border-radius:26px;background:radial-gradient(ellipse at 50% 0%,#263b69 0%,#111b35 38%,#070b16 78%);box-shadow:0 22px 70px #0009;color:#fff;text-align:center}
       .bspm-ny-video-stage{position:fixed!important;right:clamp(12px,2vw,28px);bottom:clamp(72px,9vh,110px);width:min(360px,34vw);aspect-ratio:16/9;height:auto;z-index:99980!important;overflow:hidden;pointer-events:none;background:#050b1c;border:2px solid rgba(245,211,132,.9);border-radius:16px;box-shadow:0 12px 42px #000b,0 0 22px #e5b95c55;animation:none!important;transform:none!important;transition:none!important;}
-      .bspm-ny-video-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;transition:none}.bspm-ny-video-stage video.is-active{opacity:1}
+      .bspm-ny-video-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;transition:none}.bspm-ny-video-stage video.is-active{opacity:1}.bspm-ny-video-stage.is-unavailable{background:#071329 url('assets/new-year-2027-celebration.svg?v=6') center/cover no-repeat}.bspm-ny-video-stage.is-unavailable:before{content:'HAPPY NEW YEAR 2027 • FILM TEMPORARILY UNAVAILABLE';position:absolute;inset:auto 8px 8px;z-index:3;padding:6px;border-radius:7px;background:#061326e8;color:#ffe8ad;text-align:center;font:900 9px Arial,sans-serif;letter-spacing:.7px}
       .bspm-ny-video-stage:after{content:"";position:absolute;inset:0;border-radius:14px;background:linear-gradient(180deg,rgba(3,8,22,.10),transparent 40%,rgba(3,8,22,.20))}@media(max-width:640px){.bspm-ny-video-stage{right:10px;bottom:70px;width:min(220px,43vw);border-radius:11px}}
       .bspm-ny-celebration canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}.bspm-ny-celebration>:not(canvas):not(.bspm-ny-video-stage){position:relative;z-index:2}
       .bspm-ny-mascots{display:block;width:min(100%,650px);height:auto;margin:20px auto 14px;border:1px solid rgba(255,226,168,.8);border-radius:18px;box-shadow:0 18px 42px rgba(0,0,0,.5),0 0 24px rgba(245,205,122,.22)}
@@ -79,7 +79,7 @@
         clip.loop = true;
         const playAttempt = clip.play();
         if (playAttempt && typeof playAttempt.catch === 'function') playAttempt.catch(() => {});
-        clip.addEventListener('error', () => panel.classList.add('bspm-ny-video-unavailable'));
+        clip.addEventListener('error', () => {panel.classList.add('bspm-ny-video-unavailable');const stage=clip.closest('.bspm-ny-video-stage');if(stage)stage.classList.add('is-unavailable');});
       });
     }
 

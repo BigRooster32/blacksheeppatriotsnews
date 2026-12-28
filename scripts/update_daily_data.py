@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -29,10 +30,15 @@ def get_json(url: str):
 
 
 def source_result(url: str, fetch):
-    try:
-        return {"status": "ok", "url": url, "data": fetch()}
-    except Exception as exc:  # keep the rest of the dashboard running
-        return {"status": "unavailable", "url": url, "error": type(exc).__name__}
+    last_error = None
+    for attempt in range(3):
+        try:
+            return {"status": "ok", "url": url, "data": fetch()}
+        except Exception as exc:  # keep the rest of the dashboard running
+            last_error = exc
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+    return {"status": "unavailable", "url": url, "error": type(last_error).__name__}
 
 
 def get_rss(url: str):
