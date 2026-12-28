@@ -21,8 +21,7 @@
  'article-impressionism-surrealism':['ART HISTORY • TWO WAYS OF SEEING','#77b9c9','#b98fc0','<circle cx="790" cy="245" r="88" fill="none" stroke="#e7c88b" stroke-width="18"/><circle cx="925" cy="320" r="58" fill="none" stroke="#88d6db" stroke-width="15"/><path d="M665 420q95-85 190 0t190 0" fill="none" stroke="#d8a2d4" stroke-width="16"/>']
  };
  const photo={
- 'article-orsini-exposed':'https://www.fondazioneorsini.ch/hubfs/Web%20Asset/Feature%20Image%20Fondazione%20Orsini.jpg',
- 'article-coastal':'https://somerspointpaddleclub.com/content/uploads/2022/10/hero-homepage.jpg',
+ 'article-founder':'bio-assets/image1.jpeg',
  'article-ac-week':'assets/video/posters/ocean-city-christmas-poster.jpg'
  };
  function mark(){return '<g transform="translate(82 66)"><circle cx="25" cy="27" r="20" fill="#f4d58b"/><circle cx="48" cy="17" r="19" fill="#f4d58b"/><circle cx="70" cy="28" r="20" fill="#f4d58b"/><circle cx="48" cy="42" r="23" fill="#f4d58b"/><path d="M38 32q10-14 20 0v24q-10 13-20 0z" fill="#101a2b"/><circle cx="44" cy="42" r="2.5" fill="#fff"/><circle cx="53" cy="42" r="2.5" fill="#fff"/></g>'}
