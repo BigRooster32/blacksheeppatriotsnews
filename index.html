@@ -1763,6 +1763,69 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 @media(prefers-reduced-motion:reduce){#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:before{transition:none!important}}
 </style>
 
+
+<style id="bspm-launchpad-actual-firework-rockets">
+/* Twelve launch cards become unmistakable horizontal celebration rockets. */
+#command-center-home .bspm-firework-launchpad .bspm-launch-group .bspm-launchpad-nav{
+  gap:14px!important;
+}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a{
+  --rocket-metal:#e7c477;
+  position:relative!important;isolation:isolate!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  min-height:166px!important;padding:28px 23% 28px 19%!important;
+  overflow:visible!important;border:0!important;border-radius:0!important;
+  clip-path:polygon(0 27%,10% 27%,16% 7%,25% 27%,77% 27%,100% 50%,77% 73%,25% 73%,16% 93%,10% 73%,0 73%)!important;
+  background:
+    radial-gradient(ellipse at 4% 50%,rgba(255,241,190,.98) 0 2%,rgba(255,151,57,.92) 4%,rgba(255,70,49,.35) 10%,transparent 18%),
+    linear-gradient(180deg,rgba(255,255,255,.36),transparent 17% 78%,rgba(0,0,0,.36)),
+    linear-gradient(100deg,#7d1e35 0%,#c94a43 13%,#f2d58d 22%,#f8e6b6 43%,#b78a45 64%,#254d78 85%,#14243c 100%)!important;
+  box-shadow:none!important;color:#101b2b!important;
+  -webkit-text-fill-color:#101b2b!important;
+  font:950 clamp(12px,1.12vw,16px)/1.18 Arial,Helvetica,sans-serif!important;
+  letter-spacing:.1px!important;text-align:center!important;text-shadow:0 1px rgba(255,255,255,.55)!important;
+  filter:drop-shadow(0 10px 9px rgba(0,0,0,.42)) drop-shadow(0 0 10px color-mix(in srgb,var(--score-accent) 30%,transparent))!important;
+  transition:transform .24s ease,filter .24s ease!important;animation:bspmRocketHover 4.8s ease-in-out infinite!important;
+}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:nth-child(2n){animation-delay:.55s!important}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:before{
+  content:""!important;position:absolute!important;z-index:-1!important;
+  left:31%!important;right:auto!important;top:50%!important;transform:translateY(-50%)!important;
+  width:17px!important;height:17px!important;border:3px solid #fff1c8!important;border-radius:50%!important;
+  background:radial-gradient(circle at 35% 30%,#fff,#83dfff 38%,#244b72 78%)!important;
+  box-shadow:0 0 0 5px rgba(14,32,52,.25),0 0 16px #fff!important;
+  font-size:0!important;
+}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:after{
+  content:"✦  LIGHT FUSE  •  LAUNCH"!important;
+  position:absolute!important;z-index:2!important;left:31%!important;right:20%!important;top:calc(50% + 28px)!important;
+  display:block!important;margin:0!important;padding:0!important;
+  color:#fff7df!important;-webkit-text-fill-color:#fff7df!important;
+  font:900 7px/1 Arial,sans-serif!important;letter-spacing:1.05px!important;
+  text-align:center!important;text-shadow:0 1px 4px #17253b!important;opacity:.95!important;
+}
+#command-center-home .bspm-firework-launchpad .bspm-launch-group:nth-child(1) .bspm-launchpad-nav a{--rocket-metal:#f2cf83}
+#command-center-home .bspm-firework-launchpad .bspm-launch-group:nth-child(2) .bspm-launchpad-nav a{--rocket-metal:#8cdbc2}
+#command-center-home .bspm-firework-launchpad .bspm-launch-group:nth-child(3) .bspm-launchpad-nav a{--rocket-metal:#9fc9f4}
+#command-center-home .bspm-firework-launchpad .bspm-launch-group:nth-child(4) .bspm-launchpad-nav a{--rocket-metal:#f0a4ad}
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:hover,
+#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:focus-visible{
+  z-index:5!important;transform:translateY(-5px) scale(1.035)!important;
+  filter:brightness(1.16) drop-shadow(0 14px 12px rgba(0,0,0,.5)) drop-shadow(0 0 18px color-mix(in srgb,var(--score-accent) 60%,transparent))!important;
+  outline:none!important;animation:none!important;
+}
+@keyframes bspmRocketHover{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media(max-width:760px){
+ #command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a{min-height:150px!important;padding-left:18%!important;padding-right:23%!important;font-size:12px!important}
+}
+@media(max-width:440px){
+ #command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a{min-height:132px!important;padding-left:20%!important;padding-right:23%!important;font-size:12px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ #command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a{animation:none!important;transition:none!important}
+}
+</style>
+
 </head>
 <body class="breaking-live america-250-mode">\n
 
