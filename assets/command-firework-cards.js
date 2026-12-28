@@ -43,6 +43,10 @@ function init(){
   card.prepend(art);
   const canvas=document.createElement("canvas");canvas.className="bspm-firework-burst";canvas.setAttribute("aria-hidden","true");card.append(canvas);
   const rocket=document.createElement("span");rocket.className="bspm-firework-rocket";rocket.setAttribute("aria-hidden","true");rocket.innerHTML='<svg viewBox="0 0 48 76" aria-hidden="true"><path d="M24 3C13 15 10 29 12 48l-8 12 13-3 7 13 7-13 13 3-8-12C38 29 35 15 24 3Z" fill="#fff2c6" stroke="currentColor" stroke-width="2.2"/><path d="M24 8c-5 9-6 18-6 27h12c0-9-1-18-6-27Z" fill="currentColor"/><circle cx="24" cy="39" r="5" fill="#10243c" stroke="currentColor" stroke-width="2"/><path d="M19 59 24 74 29 59" fill="#ff9b4a"/></svg>';card.append(rocket);
+  card.addEventListener("pointerenter",()=>card.classList.add("is-hovering"),{passive:true});
+  card.addEventListener("pointerleave",()=>card.classList.remove("is-hovering"),{passive:true});
+  card.addEventListener("focus",()=>card.classList.add("is-hovering"));
+  card.addEventListener("blur",()=>card.classList.remove("is-hovering"));
   card.addEventListener("click",e=>{
    if(reduce)return;
    const href=card.getAttribute("href");if(!href||!href.startsWith("#"))return;
