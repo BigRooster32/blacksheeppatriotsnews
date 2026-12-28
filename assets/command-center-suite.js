@@ -320,4 +320,29 @@ const installMiniRocketTabs=()=>{
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installMiniRocketTabs,{once:true});else installMiniRocketTabs();
 
+/* Extend the same ignition-to-fireworks transition to internal cards below the Command Center. */
+function installSectionCardFireworks(){
+ const palette=["#ffd36d","#69d7ff","#ff718d","#7de6b3","#c4a1ff"];
+ document.addEventListener("click",event=>{
+  if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  const card=event.target.closest("a.card[href^='#']");
+  if(!card||card.closest("#command-center-home")||card.dataset.bspmCardBusy==="1")return;
+  const href=card.getAttribute("href");
+  if(!href||href.length<2)return;
+  event.preventDefault();
+  card.dataset.bspmCardBusy="1";
+  const rect=card.getBoundingClientRect(),title=(card.querySelector("h2,h3,strong")?.textContent||card.textContent||"Selected section").trim().replace(/\\s+/g," ").slice(0,100);
+  const overlay=document.createElement("div");overlay.className="bspm-mini-flight bspm-card-flight";overlay.setAttribute("role","status");overlay.setAttribute("aria-live","polite");
+  const rocket=document.createElement("div");rocket.className="bspm-mini-rocket";rocket.style.setProperty("--sx",(rect.left+rect.width/2)+"px");rocket.style.setProperty("--sy",(rect.top+rect.height/2)+"px");rocket.innerHTML="<i></i>";
+  const burst=document.createElement("div");burst.className="bspm-mini-burst";
+  for(let i=0;i<144;i++){const p=document.createElement("i");p.style.setProperty("--a",i*2.5+"deg");p.style.setProperty("--r",-(90+(i%7)*26)+"px");p.style.setProperty("--p",palette[i%palette.length]);p.style.setProperty("--d",(1+(i%10)*.016)+"s");burst.append(p)}
+  const reveal=document.createElement("div");reveal.className="bspm-mini-title";const heading=document.createElement("strong");heading.textContent=title;const brand=document.createElement("small");brand.textContent="BLACK SHEEP PATRIOT MEDIA • STURDY WE UP";reveal.append(heading,brand);
+  overlay.append(rocket,burst,reveal);document.body.append(overlay);
+  card.classList.add("bspm-card-ignite");
+  const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.setTimeout(()=>{overlay.remove();card.classList.remove("bspm-card-ignite");card.dataset.bspmCardBusy="0";window.location.hash=href.slice(1)},reduced?150:2300);
+ },false);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installSectionCardFireworks,{once:true});else installSectionCardFireworks();
+
 })();
