@@ -2464,6 +2464,8 @@ Your browser does not support HTML5 video.
     return sectionImages[section&&section.id]||art.culture;
   }
   function cardImage(card){
+    /* Keep the Command Center directory clean: the New Year couple belongs only in the floating celebration video and its dedicated feature area. */
+    if(card.closest('#command-center-home'))return;
     if(card.querySelector('img,.auto-card-image,video,iframe'))return;
     if(card.classList.contains('live-data-pill')||card.classList.contains('data-pill'))return;
     var img=document.createElement('div');
