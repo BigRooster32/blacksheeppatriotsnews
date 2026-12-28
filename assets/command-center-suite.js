@@ -361,7 +361,7 @@ const installRocketCards=()=>{
   },true);
  });
 };
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installRocketCards,{once:true});else installRocketCards();
+/* Legacy rocket/firework initializer disabled; image-burst handler owns navigation. */
 
 /* RESTORED ORIGINAL MINI ROCKET TABS — same small-tab flight and center-screen burst across every command nav */
 const installMiniRocketTabs=()=>{
@@ -465,7 +465,7 @@ const installMiniRocketTabs=()=>{
   window.setTimeout(()=>{o.remove();a.dataset.bspmRocketBusy="0";if(href.startsWith("#"))window.location.hash=href.slice(1);else window.location.href=href},timings.finish);
  },true);
 };
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installMiniRocketTabs,{once:true});else installMiniRocketTabs();
+/* Legacy rocket/firework initializer disabled; image-burst handler owns navigation. */
 
 /* Extend the same ignition-to-fireworks transition to internal cards below the Command Center. */
 function installSectionCardFireworks(){
@@ -494,82 +494,7 @@ function installSectionCardFireworks(){
   window.setTimeout(()=>{overlay.remove();card.classList.remove("bspm-card-ignite");card.dataset.bspmCardBusy="0";window.location.hash=href.slice(1)},reduced?180:2350);
  },false);
 }
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installSectionCardFireworks,{once:true});else installSectionCardFireworks();
+/* Legacy rocket/firework initializer disabled; image-burst handler owns navigation. */
 
 })();
 
-
-/* BSPM CARD FIREWORKS — clean editorial cards; no arrows, rockets, bullets, or missile shapes. */
-(()=>{
- "use strict";
- const style=document.createElement("style");
- style.id="bspm-card-fireworks-final";
- style.textContent=`
-  .bspm-mini-flight,.bspm-mini-rocket,.bspm-real-rocket,.bspm-firework-rocket,
-  .bspm-card-rocket-window,.bspm-card-rocket-fuse,.bspm-card-rocket-spark,
-  .bspm-card-rocket-exhaust,.bspm-smoke-trail,.bspm-launch-ring{display:none!important}
-  .command-nav a:before,.header .nav a:before{content:"✦"!important}
-  .command-nav a:after,.header .nav a:after{content:none!important}
-  #command-center-home .command-preview-grid>a.command-module{clip-path:none!important}
-  .bspm-firework-screen{position:fixed;inset:0;width:100vw;height:100vh;z-index:2147483000;pointer-events:none;overflow:hidden}
-  .bspm-firework-screen canvas{display:block;width:100%;height:100%}
-  .bspm-firework-caption{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%) scale(.72);opacity:0;max-width:min(88vw,900px);padding:18px 28px;border:1px solid #f4d58e;border-radius:16px;background:linear-gradient(135deg,#071629ed,#182c48ed,#321d2bed);box-shadow:0 0 24px #ffd36d66,0 14px 48px #000b;color:#fff2cf;text-align:center;font:1000 clamp(20px,4vw,42px)/1.12 system-ui;letter-spacing:.035em;text-shadow:0 0 18px #ffd36d88}
-  .bspm-firework-screen.show-caption .bspm-firework-caption{animation:bspmFireworkTitle .55s cubic-bezier(.15,.8,.2,1) forwards}
-  @keyframes bspmFireworkTitle{to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-  @media(prefers-reduced-motion:reduce){.bspm-firework-screen.show-caption .bspm-firework-caption{animation:none;opacity:1;transform:translate(-50%,-50%)}}
- `;
- document.head.append(style);
- const colors=["#ffd36d","#fff4cf","#63d8ff","#ff7194","#9af0c5","#c6a3ff","#ff9d55"];
- function launch(origin,title,href){
-  const overlay=document.createElement("div");overlay.className="bspm-firework-screen";overlay.setAttribute("aria-hidden","true");
-  const canvas=document.createElement("canvas"),caption=document.createElement("div");caption.className="bspm-firework-caption";caption.textContent=title;
-  overlay.append(canvas,caption);document.body.append(overlay);
-  const ctx=canvas.getContext("2d"),dpr=Math.min(devicePixelRatio||1,2);
-  let w=innerWidth,h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
-  const rect=origin.getBoundingClientRect();const sx=rect.left+rect.width/2,sy=rect.top+rect.height/2;
-  const particles=[];let frame=0;
-  function burst(x,y,offset){
-   const n=100;
-   for(let i=0;i<n;i++){
-    const a=Math.PI*2*i/n+(Math.random()-.5)*.035,s=2.1+Math.random()*5.2;
-    particles.push({x,y,px:x,py:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:65+Math.random()*35,max:100,r:1+Math.random()*2.2,c:colors[(i+offset)%colors.length],g:.035,tw:Math.random()});
-   }
-  }
-  const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if(reduced){burst(sx,sy,0);burst(w/2,h/2,2)}else{
-   burst(sx,sy,0);
-   setTimeout(()=>burst(w/2,h*.43,2),180);
-   setTimeout(()=>burst(w/2,h*.43,4),480);
-   setTimeout(()=>burst(w*.34,h*.36,1),700);
-   setTimeout(()=>burst(w*.66,h*.36,3),880);
-  }
-  function draw(){
-   ctx.clearRect(0,0,w,h);let alive=false;
-   for(const p of particles){
-    if(p.life<=0)continue;alive=true;p.px=p.x;p.py=p.y;p.x+=p.vx;p.y+=p.vy;p.vy+=p.g;p.vx*=.986;p.vy*=.986;p.life--;
-    ctx.globalAlpha=Math.min(1,p.life/18);ctx.strokeStyle=p.c;ctx.fillStyle=p.c;ctx.lineWidth=1.4;ctx.shadowBlur=13;ctx.shadowColor=p.c;
-    ctx.beginPath();ctx.moveTo(p.px,p.py);ctx.lineTo(p.x,p.y);ctx.stroke();
-    ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();
-   }
-   ctx.globalAlpha=1;ctx.shadowBlur=0;frame++;
-   if(alive&&frame<150)requestAnimationFrame(draw);
-  }
-  requestAnimationFrame(draw);
-  setTimeout(()=>overlay.classList.add("show-caption"),reduced?0:560);
-  setTimeout(()=>{
-   overlay.remove();
-   if(href.startsWith("#"))location.hash=href.slice(1);else location.assign(href);
-  },reduced?220:1750);
- }
- document.addEventListener("click",event=>{
-  if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
-  const link=event.target.closest("#command-center-home .command-preview-grid>a.command-module, #command-center-home a.card[href^='#'], .command-nav a, .header .nav a");
-  if(!link||link.dataset.bspmFireworkBusy==="1")return;
-  const href=link.getAttribute("href");if(!href)return;
-  event.preventDefault();event.stopPropagation();event.stopImmediatePropagation();
-  link.dataset.bspmFireworkBusy="1";
-  const title=(link.querySelector("h2,h3,strong")?.textContent||link.textContent||"BSPM").replace(/\\s+/g," ").trim().slice(0,90);
-  launch(link,title,href);
-  setTimeout(()=>{link.dataset.bspmFireworkBusy="0"},2200);
- },true);
-})();
