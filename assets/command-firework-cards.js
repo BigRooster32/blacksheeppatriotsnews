@@ -42,7 +42,7 @@ function init(){
   art.innerHTML='<svg viewBox="0 0 100 100" focusable="false"><path class="fw-stem" d="M50 91 Q48 72 50 54"/><path class="fw-rays" d="M50 52 L50 9 M50 52 L78 18 M50 52 L92 48 M50 52 L78 80 M50 52 L50 94 M50 52 L20 80 M50 52 L8 48 M50 52 L22 18 M50 52 L35 12 M50 52 L65 12 M50 52 L88 65 M50 52 L12 65"/><circle cx="50" cy="52" r="5" class="fw-core"/></svg>';
   card.prepend(art);
   const canvas=document.createElement("canvas");canvas.className="bspm-firework-burst";canvas.setAttribute("aria-hidden","true");card.append(canvas);
-  const rocket=document.createElement("span");rocket.className="bspm-firework-rocket";rocket.setAttribute("aria-hidden","true");rocket.textContent="✦";card.append(rocket);
+  const rocket=document.createElement("span");rocket.className="bspm-firework-rocket";rocket.setAttribute("aria-hidden","true");rocket.innerHTML='<svg viewBox="0 0 48 76" aria-hidden="true"><path d="M24 3C13 15 10 29 12 48l-8 12 13-3 7 13 7-13 13 3-8-12C38 29 35 15 24 3Z" fill="#fff2c6" stroke="currentColor" stroke-width="2.2"/><path d="M24 8c-5 9-6 18-6 27h12c0-9-1-18-6-27Z" fill="currentColor"/><circle cx="24" cy="39" r="5" fill="#10243c" stroke="currentColor" stroke-width="2"/><path d="M19 59 24 74 29 59" fill="#ff9b4a"/></svg>';card.append(rocket);
   card.addEventListener("click",e=>{
    if(reduce)return;
    const href=card.getAttribute("href");if(!href||!href.startsWith("#"))return;
