@@ -1628,6 +1628,26 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 @media(max-width:760px){#command-center-home .bspm-launch-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:480px){#command-center-home .bspm-launch-grid{grid-template-columns:1fr!important}#command-center-home .bspm-launch-grid>a.command-module{min-height:145px!important}#command-center-home .command-section-heading{display:block!important}#command-center-home .command-section-heading p{margin-top:7px}}
 @media(prefers-reduced-motion:reduce){#command-center-home .bspm-launch-grid>a.command-module{transition:none!important;transform:none!important}}
+
+/* Per-card cinematic ignition polish */
+#command-center-home .bspm-launch-grid>a.command-module{isolation:isolate;overflow:hidden}
+#command-center-home .bspm-launch-grid>a.command-module:after{content:"";position:absolute;inset:-70% -45%;z-index:1;pointer-events:none;background:linear-gradient(112deg,transparent 43%,rgba(255,255,255,.095) 49%,transparent 55%);transform:translateX(-72%) rotate(8deg);opacity:0}
+#command-center-home .bspm-launch-grid>a.command-module:is(:hover,:focus-visible,.is-hovering):after{opacity:1;animation:bspmCardSheen 1.05s ease-out both}
+#command-center-home .bspm-launch-grid .bspm-firework-art{animation:bspmIdleTwinkle 5s ease-in-out infinite;filter:drop-shadow(0 0 5px color-mix(in srgb,var(--module-accent) 42%,transparent))}
+#command-center-home .bspm-launch-grid>a.command-module:nth-child(3n+2) .bspm-firework-art{animation-delay:-1.7s}
+#command-center-home .bspm-launch-grid>a.command-module:nth-child(3n) .bspm-firework-art{animation-delay:-3.1s}
+#command-center-home .bspm-launch-grid>a.command-module:is(:hover,:focus-visible,.is-hovering) .bspm-firework-art{animation:bspmIgnitionBloom .72s ease-in-out infinite alternate}
+#command-center-home .bspm-launch-grid .bspm-firework-rocket{filter:drop-shadow(0 0 7px var(--module-accent))}
+#command-center-home .bspm-launch-grid>a.command-module.is-igniting .bspm-firework-rocket{opacity:1!important;animation:bspmLaunchFlight .78s cubic-bezier(.2,.7,.25,1) both!important}
+#command-center-home .bspm-launch-grid>a.command-module.is-igniting .bspm-firework-art{opacity:1!important;animation:bspmLaunchBloom .9s ease-out both!important}
+#command-center-home .bspm-launch-grid .bspm-firework-burst{position:absolute;z-index:4;inset:0;width:100%;height:100%;pointer-events:none;opacity:0}
+#command-center-home .bspm-launch-grid .bspm-firework-burst.is-burst{opacity:1}
+@keyframes bspmIdleTwinkle{0%,100%{transform:scale(.96);opacity:.64}50%{transform:scale(1.04);opacity:.9}}
+@keyframes bspmIgnitionBloom{from{transform:scale(1.08) rotate(-5deg);filter:drop-shadow(0 0 7px var(--module-accent))}to{transform:scale(1.2) rotate(9deg);filter:drop-shadow(0 0 19px var(--module-accent))}}
+@keyframes bspmCardSheen{0%{transform:translateX(-72%) rotate(8deg)}100%{transform:translateX(72%) rotate(8deg)}}
+@keyframes bspmLaunchFlight{0%{opacity:1;transform:translate(0,12px) scale(.7)}65%{opacity:1;transform:translate(-20px,-64px) scale(1.05)}100%{opacity:0;transform:translate(-30px,-94px) scale(.55)}}
+@keyframes bspmLaunchBloom{0%{transform:scale(.75) rotate(-8deg);filter:brightness(1)}45%{transform:scale(1.42) rotate(10deg);filter:brightness(1.8) drop-shadow(0 0 24px var(--module-accent))}100%{transform:scale(1.08) rotate(0);filter:brightness(1.25)}}
+@media(prefers-reduced-motion:reduce){#command-center-home .bspm-launch-grid>a.command-module:after,#command-center-home .bspm-launch-grid .bspm-firework-art{animation:none!important}}
 </style>
 </head>
 <body class="breaking-live america-250-mode">\n
