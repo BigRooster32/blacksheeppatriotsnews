@@ -393,6 +393,20 @@ const installMiniRocketTabs=()=>{
  @keyframes miniTitleBloom{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}65%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
  @media(max-width:620px){.command-nav,.header .nav{top:0!important;gap:5px!important;padding:8px!important}.command-nav a,.header .nav a{min-width:100px!important;height:34px!important;font-size:8px!important}}
  `;
+ css.textContent+=`
+ /* 2027 REFINED ROCKET SYSTEM — upright, unmistakable rockets; never bullet silhouettes */
+ .command-nav,.header .nav{gap:7px!important;padding:8px!important;border:1px solid #cba75e!important;border-radius:13px!important;background:linear-gradient(180deg,#071629f7,#0b1c30f5)!important;box-shadow:0 12px 30px #0008,inset 0 1px #ffffff18!important}
+ .command-nav a,.header .nav a{height:42px!important;min-width:124px!important;padding:0 13px 0 38px!important;border:1px solid #b9934e!important;border-radius:8px 15px 8px 15px!important;background:linear-gradient(135deg,#183655,#09182b 68%,#351c2a)!important;box-shadow:inset 0 1px #ffffff20,0 5px 14px #0009!important;filter:none!important;letter-spacing:.55px!important;font-size:9px!important}
+ .command-nav a:before,.header .nav a:before{content:"🚀"!important;left:10px!important;width:22px!important;height:22px!important;font-size:19px!important;transform:translateY(-50%) rotate(-42deg)!important;filter:drop-shadow(0 0 5px var(--glow))!important}
+ .command-nav a:after,.header .nav a:after{content:none!important;display:none!important}
+ .command-nav a:hover,.header .nav a:hover,.command-nav a.active-tab,.header .nav a.active-tab{transform:translateY(-2px)!important;border-color:#ffe1a0!important;box-shadow:0 0 0 1px #e8c87955,0 8px 22px #000b,0 0 17px #e8c87933!important;filter:none!important}
+ .command-nav a.mini-rocket-ignite:before,.header .nav a.mini-rocket-ignite:before{animation:miniRocketShake .08s linear infinite!important}
+ .bspm-mini-rocket{width:58px!important;height:138px!important;left:var(--sx)!important;top:var(--sy)!important;clip-path:polygon(50% 0,66% 18%,68% 66%,96% 84%,78% 86%,72% 100%,50% 90%,28% 100%,22% 86%,4% 84%,32% 66%,34% 18%)!important;border:2px solid #fff0c2!important;border-radius:45% 45% 22% 22%!important;background:linear-gradient(90deg,#8e2637 0 16%,#e9d7aa 17% 25%,#24547e 26% 74%,#e9d7aa 75% 83%,#8e2637 84%)!important;box-shadow:0 0 24px #ffc45c,0 0 55px #ff8c3b88!important;filter:drop-shadow(0 0 12px #ffb43e)!important}
+ .bspm-mini-rocket:before{left:50%!important;top:29%!important;transform:translateX(-50%)!important;width:19px!important;height:19px!important;border:3px solid #fff0c2!important;border-radius:50%!important;background:radial-gradient(circle at 30% 25%,#fff,#54d9ff 42%,#0b2945)!important;box-shadow:0 0 15px #55dfff!important}
+ .bspm-mini-rocket:after{content:""!important;left:50%!important;top:auto!important;bottom:-45px!important;transform:translateX(-50%)!important;width:28px!important;height:52px!important;clip-path:polygon(50% 0,78% 36%,100% 100%,50% 72%,0 100%,22% 36%)!important;background:linear-gradient(180deg,#fff7bd,#ffb52e 42%,#ff512b 78%,transparent)!important;filter:drop-shadow(0 0 13px #ff8b29)!important}
+ @keyframes miniRocketFly{0%{left:var(--sx);top:var(--sy);transform:translate(-50%,-50%) scale(.42) rotate(-8deg);opacity:1}35%{transform:translate(-50%,-50%) scale(.9) rotate(0)}100%{left:50%;top:50%;transform:translate(-50%,-50%) scale(1.18);opacity:0}}
+ @media(max-width:620px){.command-nav a,.header .nav a{min-width:112px!important;height:38px!important;font-size:8px!important}}
+ `;
  document.head.append(css);
  const glows=["#ffd36d","#69d7ff","#ff7f9c","#79e2b4"];
  document.querySelectorAll(".command-nav a,.header .nav a").forEach((a,i)=>a.style.setProperty("--glow",glows[i%4]));
