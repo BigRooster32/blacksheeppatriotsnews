@@ -118,6 +118,39 @@ rocketCss.textContent=`
 @media(max-width:680px){#command-center-home .command-preview-launchpad .command-module-grid>a.command-module{height:300px!important;min-height:300px!important;padding-top:136px!important}}
 @media(prefers-reduced-motion:reduce){#command-center-home .bspm-real-rocket,#command-center-home .rocket-flame{animation:none!important}#command-center-home .bspm-firework-burst i{animation:none!important}}
 `;
+
+rocketCss.textContent+=`
+#command-center-home .command-module-grid>a.command-module{animation:rocketCardFloat 4.8s ease-in-out infinite;transition:transform .28s,box-shadow .28s,filter .28s!important}
+#command-center-home .command-module-grid>a.command-module:nth-child(3n+2){animation-delay:-1.6s}
+#command-center-home .command-module-grid>a.command-module:nth-child(3n){animation-delay:-3.1s}
+#command-center-home .bspm-real-rocket{transform-origin:50% 80%;animation:rocketHover 2.8s ease-in-out infinite}
+#command-center-home .bspm-real-rocket .rocket-spark{animation:fuseBlink .18s ease-in-out infinite alternate,rocketSparkGlow .8s ease-in-out infinite}
+#command-center-home .bspm-smoke-trail{position:absolute;z-index:3;left:50%;top:190px;width:1px;height:1px;pointer-events:none}
+#command-center-home .bspm-smoke-trail i{position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#e8f1ffbb,#aebbd455 55%,transparent 72%);opacity:0;filter:blur(2px)}
+#command-center-home .bspm-launch-ring{position:absolute;z-index:1;left:50%;top:38%;width:30px;height:30px;border:2px solid var(--rocket-b);border-radius:50%;transform:translate(-50%,-50%) scale(.1);opacity:0;pointer-events:none}
+#command-center-home .command-module-grid>a.command-module.bspm-ignite{animation:rocketRumble .11s linear infinite!important;box-shadow:0 0 25px #ff8b2b,0 0 65px #ff5a27,inset 0 0 30px #ffb22b55!important}
+#command-center-home .command-module-grid>a.command-module.bspm-ignite .bspm-real-rocket{animation:rocketCharge .55s ease-in-out infinite alternate!important}
+#command-center-home .command-module-grid>a.command-module.bspm-ignite .bspm-smoke-trail i{animation:smokeGather .62s ease-out infinite}
+#command-center-home .command-module-grid>a.command-module.bspm-launching{animation:launchPadFlash .42s ease-out 2!important}
+#command-center-home .command-module-grid>a.command-module.bspm-launching .bspm-real-rocket{animation:rocketLaunchElite 1.25s cubic-bezier(.12,.75,.18,1) forwards!important}
+#command-center-home .command-module-grid>a.command-module.bspm-launching .bspm-smoke-trail i{animation:smokeBlast 1s ease-out forwards}
+#command-center-home .command-module-grid>a.command-module.bspm-exploding .bspm-launch-ring{animation:launchRing 1.1s ease-out forwards}
+#command-center-home .command-module-grid>a.command-module.bspm-exploding .bspm-firework-burst i{animation-duration:1.8s!important}
+#command-center-home .command-module-grid>a.command-module.bspm-exploding{box-shadow:0 0 35px var(--rocket-a),0 0 90px color-mix(in srgb,var(--rocket-a) 65%,transparent),inset 0 0 45px #fff4!important}
+#command-center-home .bspm-firework-burst i:nth-child(3n){width:4px;height:4px}
+#command-center-home .bspm-firework-burst i:nth-child(5n){width:8px;height:8px}
+@keyframes rocketCardFloat{0%,100%{translate:0 0}50%{translate:0 -4px}}
+@keyframes rocketHover{0%,100%{translate:0 0;rotate:-.6deg}50%{translate:0 -5px;rotate:.6deg}}
+@keyframes rocketSparkGlow{to{filter:drop-shadow(0 0 10px #fff) drop-shadow(0 0 14px #ff9d32);transform:scale(1.4)}}
+@keyframes rocketRumble{0%{translate:0 0}25%{translate:-2px 1px}50%{translate:2px -1px}75%{translate:-1px -1px}100%{translate:1px 1px}}
+@keyframes rocketCharge{from{transform:translateX(-50%) rotate(-2deg) scale(1)}to{transform:translateX(-50%) rotate(2deg) scale(1.035);filter:brightness(1.8) drop-shadow(0 0 22px #ff8d25)}}
+@keyframes smokeGather{0%{opacity:0;transform:translate(-50%,18px) scale(.3)}55%{opacity:.65}100%{opacity:0;transform:translate(calc(-50% + var(--sx)),var(--sy)) scale(1.7)}}
+@keyframes smokeBlast{0%{opacity:.8;transform:translate(-50%,0) scale(.5)}100%{opacity:0;transform:translate(calc(-50% + var(--sx)),var(--sy)) scale(3.2)}}
+@keyframes launchPadFlash{0%,100%{filter:brightness(1)}40%{filter:brightness(1.65)}}
+@keyframes rocketLaunchElite{0%{transform:translate(-50%,0) scale(1) rotate(0)}12%{transform:translate(-50%,18px) scale(1.08) rotate(-2deg)}30%{transform:translate(-50%,-30px) scale(1.02) rotate(1deg)}100%{transform:translate(-50%,-510px) scale(.36) rotate(3deg);opacity:0;filter:brightness(3) drop-shadow(0 0 35px #fff)}}
+@keyframes launchRing{0%{opacity:.95;transform:translate(-50%,-50%) scale(.2)}100%{opacity:0;transform:translate(-50%,-50%) scale(17)}}
+@media(prefers-reduced-motion:reduce){#command-center-home .command-module-grid>a.command-module,#command-center-home .bspm-real-rocket{animation:none!important}#command-center-home .bspm-smoke-trail i{display:none!important}}
+`;
 document.head.appendChild(rocketCss);
 const installRocketCards=()=>{
  const cards=[...document.querySelectorAll("#command-center-home .command-preview-launchpad .command-module-grid>a.command-module")];
@@ -126,9 +159,9 @@ const installRocketCards=()=>{
   const d=rocketThemes[index%rocketThemes.length];["a","b","c"].forEach(k=>card.style.setProperty("--rocket-"+k,d[k]));
   const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 220 270");svg.setAttribute("class","bspm-real-rocket");svg.setAttribute("aria-hidden","true");
   svg.innerHTML='<path d="M101 220 L110 263 L119 220" fill="#d7dce7" stroke="#fff" stroke-width="2"/><path class="rocket-fin" d="M75 174 L30 228 L82 211 Z"/><path class="rocket-fin" d="M145 174 L190 228 L138 211 Z"/><rect class="rocket-shell" x="72" y="78" width="76" height="150" rx="25"/><path class="rocket-nose" d="M72 86 L110 18 L148 86 Z"/><path d="M82 112 H138 M80 190 H140" stroke="var(--rocket-b)" stroke-width="3" opacity=".7"/><circle class="rocket-window" cx="110" cy="151" r="17"/><circle cx="104" cy="145" r="5" fill="#fff" opacity=".65"/><path d="M110 28 Q153 14 166 2" class="rocket-fuse"/><circle class="rocket-spark" cx="167" cy="2" r="6"/><g class="rocket-flame"><path d="M91 226 Q110 278 129 226 Q110 241 91 226Z" fill="#ff5b27"/><path d="M101 226 Q110 257 119 226 Q110 236 101 226Z" fill="#ffd85d"/><path d="M106 226 Q110 244 114 226Z" fill="#fff"/></g>';
-  card.prepend(svg);const status=document.createElement("span");status.className="bspm-launch-status";status.setAttribute("aria-live","polite");status.textContent="READY TO IGNITE";card.append(status);const flash=document.createElement("span");flash.className="bspm-launch-flash";card.append(flash);
+  card.prepend(svg);const smoke=document.createElement("span");smoke.className="bspm-smoke-trail";for(let m=0;m<12;m++){const puff=document.createElement("i");puff.style.setProperty("--sx",(Math.cos(m*2.4)*45)+"px");puff.style.setProperty("--sy",(45+m*9)+"px");puff.style.animationDelay=(m*.035)+"s";smoke.append(puff)}card.append(smoke);const ring=document.createElement("span");ring.className="bspm-launch-ring";card.append(ring);const status=document.createElement("span");status.className="bspm-launch-status";status.setAttribute("aria-live","polite");status.textContent="READY TO IGNITE";card.append(status);const flash=document.createElement("span");flash.className="bspm-launch-flash";card.append(flash);
   const burst=document.createElement("span");burst.className="bspm-firework-burst burst-"+d.burst;for(let n=0;n<56;n++){const p=document.createElement("i");p.style.setProperty("--ang",(n*360/56+index*17)+"deg");p.style.setProperty("--dist",(45+(n%9)*12)+"px");p.style.setProperty("--p",[d.a,d.b,d.c,"#fff"][n%4]);burst.append(p)}card.append(burst);
-  card.addEventListener("click",event=>{const href=card.getAttribute("href");if(!href||!href.startsWith("#")||event.defaultPrevented)return;event.preventDefault();event.stopImmediatePropagation();card.classList.remove("bspm-ignite","bspm-launching","bspm-exploding");burst.className="bspm-firework-burst burst-"+d.burst;void card.offsetWidth;card.classList.add("bspm-ignite");status.textContent="FUSE IGNITED • STAND BY";const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;window.setTimeout(()=>{card.classList.remove("bspm-ignite");card.classList.add("bspm-launching");status.textContent="LIFTOFF • ROCKET IN FLIGHT"},reduced?0:650);window.setTimeout(()=>{card.classList.add("bspm-exploding");status.textContent="FIREWORKS • OPENING YOUR DESK"},reduced?40:1450);window.setTimeout(()=>{window.location.hash=href.slice(1);card.classList.remove("bspm-ignite","bspm-launching","bspm-exploding")},reduced?100:2550)},true);
+  card.addEventListener("click",event=>{const href=card.getAttribute("href");if(!href||!href.startsWith("#")||event.defaultPrevented||card.dataset.bspmBusy==="1")return;event.preventDefault();event.stopImmediatePropagation();card.dataset.bspmBusy="1";card.classList.remove("bspm-ignite","bspm-launching","bspm-exploding");burst.className="bspm-firework-burst burst-"+d.burst;void card.offsetWidth;const reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;card.classList.add("bspm-ignite");status.textContent="IGNITION SEQUENCE • 3 • 2 • 1";window.setTimeout(()=>{status.textContent="FUSE LIT • ENGINES HOT"},reduced?0:420);window.setTimeout(()=>{card.classList.remove("bspm-ignite");card.classList.add("bspm-launching");status.textContent="LIFTOFF • ROCKET IN FLIGHT"},reduced?0:950);window.setTimeout(()=>{card.classList.add("bspm-exploding");status.textContent="SKY BURST • FIREWORKS"},reduced?40:2050);window.setTimeout(()=>{status.textContent="OPENING YOUR DESK";window.location.hash=href.slice(1);card.classList.remove("bspm-ignite","bspm-launching","bspm-exploding");card.dataset.bspmBusy="0"},reduced?100:3250)},true);
  });
 };
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",installRocketCards,{once:true});else installRocketCards();
