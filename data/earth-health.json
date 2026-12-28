@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:47:19Z",
+  "generated_at": "2026-12-28T01:13:03Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,22 +12,34 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+          "source": "NBC News",
+          "published": "Fri, 25 Dec 2026 19:59:52 GMT"
+        },
+        {
           "title": "Trump targets Somali remittances in new national security move - PBS",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZkQwbkVLV2FSd2d3ZzU5dHdsb2tTY1BDN1J1RUxHcnp6N2Y5bGQxRXIxT1EtRDhsaVo3aHhoR1pzUGg1WERRYUVmQVYwNkVfdTFtdjE3UnNCSEttY1FQTGNyNXV5ZVFKX2VVd3h5U0pyTUg2dnd2aXFzSnQ4WkFSUXBGTVB4c2FCR0JVZWtvb3RzUnNmNUxyVVc0SkJrbDBVT1E?oc=5",
           "source": "PBS",
           "published": "Sun, 27 Dec 2026 20:01:16 GMT"
         },
         {
+          "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+          "source": "Reuters",
+          "published": "Mon, 28 Dec 2026 00:49:54 GMT"
+        },
+        {
           "title": "US Navy warship spotted near Cuba amid mounting tensions - ABC News - Breaking News, Latest News and Videos",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1dxUUE5QnRhTGNhNTBXMnREa2NOeFZTREZqdjN0ZW1zcm10eC00em9OZWZnbkxnTm44eEctMlB5aW1IaE9FZjJVczFzLVRBSXdicDlUcGU5b3RvU0pDb1FueTNFWkpoZzB3RFpGcF8xVlVGdzVrczd5UjNYcWlBbDJuTm1tZ0NzWm9F0gGQAUFVX3lxTE8zRm1DMkZycWV0aTEzX3VjRXZaYlp3aXhtb3ZvcmhSYkhYcXk5WXlLWDlMZ1hUQ2pUdGFZRkJrUzZrdVdfcGhYUTNyZTFOOXA4ZkJJQUVIb3EtNnpYS2dzMUdEZjV3aGhyNnJqdFg0Nk1vUHR2VVF2QkRpeEdqZmYwZWgtT0RxdWE0OG9IX3k0bA?oc=5",
           "source": "ABC News - Breaking News, Latest News and Videos",
-          "published": "Sun, 27 Dec 2026 20:41:09 GMT"
+          "published": "Mon, 28 Dec 2026 01:09:46 GMT"
         },
         {
           "title": "U.S. Navy ship spotted off Cuba’s coast as Trump weighs military options - WPBF",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWtKeEtKRVBUakJDbUtreWNOZDNwc0JrUnZacnAwTzNKRlhtSFRQaWkyWjlselVaWElPcnF3VlVCOWk2eUtlYlpHMFc2cS1WZDczVUtkSGpCcEVnN0ppRWc0UTJBMEVzSE5laW1fbXFMUERhZWhVMVpGaVBDZ21RZV9lUlVRMEg2eGtkZWZiX3JRLXFxWmstdWY3Y1ZreUxL?oc=5",
           "source": "WPBF",
-          "published": "Sun, 27 Dec 2026 15:21:00 GMT"
+          "published": "Sun, 27 Dec 2026 23:24:00 GMT"
         },
         {
           "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention - BBC",
@@ -36,28 +48,16 @@
           "published": "Sun, 27 Dec 2026 08:33:11 GMT"
         },
         {
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+          "source": "Al Jazeera",
+          "published": "Sat, 26 Dec 2026 16:48:25 GMT"
+        },
+        {
           "title": "The Obscure Federal Program That May Shape the Future of U.S. Science - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYSHRhOXRMdGttdWoxTWFKWFFqWG41VkNWREVLODV2YmxOdVloOWRSd25KcWt3ZDdXSlM3MG11SzY2ZGFsY1B2enNMQzhyR1RaeUZjWHplSHhLWWhlRDZnM1dlX1JmbFoxOGQyanlPTkJHcUhyZlZ2bi1abTlDdw?oc=5",
           "source": "The New York Times",
           "published": "Sun, 27 Dec 2026 13:25:00 GMT"
-        },
-        {
-          "title": "As the US threatens Cuba, what are the possible scenarios? - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9ZZkV5R056ODZ6TEhmS2tzbVFYQk9jdWM4bTJTaXJ2NG9WeTNtTzBkOGxkRFlMTlR0dlFoMXhlLUpuc3hwM1J3NS03andNbm5DQm8zaW9PMEhUbTJkV1NINTdJamZIakhJaTZuVmFXMXJjX2NjN0dPWGE4ODF0Z05acmw2OWt5RzNkT1lRSXNaMUFyT0RRcFJuWGZ3WmfSAaQBQVVfeXFMTWlfTnZ4azlSUHFjLVEyTU1HVG93b0w4MHdETzhSeHktdFh3aWpBbjBlS2lJR3FxbThDNXFqemtXTEJucWdVdHN1aGFsWW1PNWlZanZvVnZWaUZPMkczdk1wdlQ2eXhHX1lUaFA3YUk4Ym5NSFk1cWdhcHVzdkdZTTJnUlJfM18wRm5GZXk3ZGZCWm9DNnh5RzB1eVh4UjdvS3N4eGo?oc=5",
-          "source": "Al Jazeera",
-          "published": "Sat, 26 Dec 2026 12:25:02 GMT"
-        },
-        {
-          "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZ6dEx4UWhLb181UThJQTVzbHlsVUIwSTZKdXo2LUl5VTUwdkxBSnpEMGRaWWNzODh4OVFQaVVNZTdaWENoUmtOTHR3WXNQSlpscDBlNGc2bTRlTWk1QnpyOVR6LWV0N2dERG1vTk9rcHJBN0tKTEczbkJhX1lib05wVE9RM3ZG0gGOAUFVX3lxTFAxRlI4VU1ObGNRU0NSMFlJZzRMVy1kRWg3SGE2VDhhR2d6QXlYeU9NTEY0Y09lV3p3N1RlRkZldTl5MkRsTDc4a2I4dkxRZ281OEpqX0JOTnJHMVlEMTFnbER0YlBBZnoxOTE1ZzFtbTU2dWRfb0VrWkZfeGFNNm1TaGNKTWxKMERxb0tMRnc?oc=5",
-          "source": "The Hill",
-          "published": "Sat, 26 Dec 2026 13:08:00 GMT"
-        },
-        {
-          "title": "Lawmakers warn Trump administration against preemptive strike on Cuba - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWi1WMlhxWU1KV3ZQeDVtd2FJcjZINU1Nd1NVME91TFljNktlNmlGbldIamZnU29SUFJXRWtJMHQ1OWNvbDF3QVJNMHlER0Vqb3pZMmVXQWJ2dWxtcUM3OFZEaGRHNVN5cU9nMFlqNVFvQUJ3Q05ybDZMb3Z2TjJFWm82dDhmSW1TV1d2QzE5ZnRyRnZjNTBnVVEzZWo1S3J3a0VaVzNxbkFGcWhBWkhqUGo3X2pudzA2Wkc5TE5BZjlyNVpmNWc?oc=5",
-          "source": "The Washington Post",
-          "published": "Sat, 26 Dec 2026 17:00:45 GMT"
         }
       ]
     },
@@ -72,34 +72,10 @@
           "published": "Sun, 27 Dec 2026 06:02:00 GMT"
         },
         {
-          "title": "11 Of The World’s Best Whiskies Of 2026, According To Multiple International Competitions - Forbes",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMEpqMUhpUWRnSnZZMDZNSWtqaE9jVGt6Nm1KSk1Udm1GNTgyMGJGaGpoa01RM0xQbGVpN1VJSjRURXFrZnZMNmNVTGh6YndvT0owVDlnZUsyTWY1QzJKWUp6LXZKSnQtLURPRnRhdkxHZzhNZ3FNenUtb1Q0UVA2TnpvVGpxMmd5Yl9vamJaUlM3WnIyY1N4dWlOU0s1VUhFdnVMR296WnJWWjN5dDhycGR2S3FhVFJZMEFrakp6WkYwNDF6WHNUV2ZPdXU5NjlDNG5BMVpB?oc=5",
-          "source": "Forbes",
-          "published": "Sun, 27 Dec 2026 13:00:00 GMT"
-        },
-        {
           "title": "The biggest international news of 2026 - wng.org",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXbjc4NF9UeVI1MUxBS01PWlBROUdST2ZrN1RSRWVCd2lMUGVjNThlZTQxd2NCOWVDVlVENU1acWRxWGxOYzFwb044eDlSVVZoUDVsaV8zM1oyMGNnSkpEYTkwV0JXeEpkTHJlcm1RTDg2X0pidG11RC1rX3FaRDQ?oc=5",
           "source": "wng.org",
           "published": "Fri, 25 Dec 2026 18:51:00 GMT"
-        },
-        {
-          "title": "Critical mission underway at International Space Station - Central Oregon Daily",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2RSU3pPY0VsLVVpQVp4a2Z1UER3UENJZEFBOUxiel9VYzh0dl94c2tkUDg3Nnh0SU90QTBPZFJtajFReGRCMFBFV1FKMTRLYTVVSVYzTS1JUG9TMzlzUmN0d2cwUTNWd25hNW5FRGZpa1Q3aC0yamMwaERPV2ZLLXBCeHRSREk3OVZ0U3FLNy1XZHV6VTM0LXo4RDloTEF1QVZBdS1wTU5HSERzMDBSRTMwMHAyYmFaT29Uc0lXLUluUDZWdDlCMk02V21sekVEYkhkMnczZXY0SmVVNXdZby0weXhrcUl0M0ZqLUh3?oc=5",
-          "source": "Central Oregon Daily",
-          "published": "Sun, 27 Dec 2026 15:41:02 GMT"
-        },
-        {
-          "title": "College Hockey Players Take International Stage at World Juniors - College Hockey, Inc.",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
-          "source": "College Hockey, Inc.",
-          "published": "Sat, 26 Dec 2026 15:52:10 GMT"
-        },
-        {
-          "title": "Suzuki International Series Wraps Up In Style - Roadracing World",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYlpYMG9XT2RnaFZSdllaQ282M1JjQzRMVS1ncURZeG8tem1aSm9OUVJiRjRLTXJJWUR5bXllYWtnTFZnUUY5SzBrY1piQjVsTG5qRS12SWRXbmVOc0JJR3AwU1lWYW1NUTREYXhUUmpHOWdSaDEzem84dE1rcEROOUN0TjRNc3VpaGww?oc=5",
-          "source": "Roadracing World",
-          "published": "Sun, 27 Dec 2026 14:13:47 GMT"
         },
         {
           "title": "2 astronauts make second spacewalk to fix ISS's cooling system - upi",
@@ -108,10 +84,34 @@
           "published": "Sun, 27 Dec 2026 19:08:41 GMT"
         },
         {
-          "title": "Elections 2027: votes in over 40 countries to reshape world politics - Euronews.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXhPaFFPMlN4Z01nY0d6djVWeUdhMm5pWmxEWmI0UHdUVThxdEsyOGtjRGEzQUgtVlFGSlI0bV9ZcEhRRUhNRVRwZ2p1Rk5LQnB6RXo0Z0VFRGkzQXhCZzFDMXpVdDh0SFhzQmpYWDg1bEppaF9uMkVFbGNJNURubVJfTHpYUGx4SWFBZU5JMUFQREs5eENQZzhna2hhYWhwLU9uWlAzMzFfQ0F6RXpCWA?oc=5",
-          "source": "Euronews.com",
-          "published": "Sat, 26 Dec 2026 14:59:27 GMT"
+          "title": "Critical mission underway at International Space Station - Central Oregon Daily",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2RSU3pPY0VsLVVpQVp4a2Z1UER3UENJZEFBOUxiel9VYzh0dl94c2tkUDg3Nnh0SU90QTBPZFJtajFReGRCMFBFV1FKMTRLYTVVSVYzTS1JUG9TMzlzUmN0d2cwUTNWd25hNW5FRGZpa1Q3aC0yamMwaERPV2ZLLXBCeHRSREk3OVZ0U3FLNy1XZHV6VTM0LXo4RDloTEF1QVZBdS1wTU5HSERzMDBSRTMwMHAyYmFaT29Uc0lXLUluUDZWdDlCMk02V21sekVEYkhkMnczZXY0SmVVNXdZby0weXhrcUl0M0ZqLUh3?oc=5",
+          "source": "Central Oregon Daily",
+          "published": "Sun, 27 Dec 2026 15:41:02 GMT"
+        },
+        {
+          "title": "Creighton basketball hosting international NBA prospect on an official visit - Omaha World-Herald",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVG1KRktpZXZFaWJkeWgxdVVYSXdLY2NmZVBqVkRHZElGY1dlZnRaWG5NWEQwbkhMd2thV1dpcXQza0tGOUdncjlpazRQeHYtMzFtZ3VZZTVMMVRVUmloRlEwSnZLSGlXVVNVMVppRzB1X2dJdTVNM3lvWEVhUmNSOV9lenpsTnRPbFhWT1FOQm9iMVFZeDZF?oc=5",
+          "source": "Omaha World-Herald",
+          "published": "Sun, 27 Dec 2026 21:10:00 GMT"
+        },
+        {
+          "title": "College Hockey Players Take International Stage at World Juniors - College Hockey, Inc.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
+          "source": "College Hockey, Inc.",
+          "published": "Sat, 26 Dec 2026 15:52:10 GMT"
+        },
+        {
+          "title": "11 Of The World’s Best Whiskies Of 2026, According To Multiple International Competitions - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMEpqMUhpUWRnSnZZMDZNSWtqaE9jVGt6Nm1KSk1Udm1GNTgyMGJGaGpoa01RM0xQbGVpN1VJSjRURXFrZnZMNmNVTGh6YndvT0owVDlnZUsyTWY1QzJKWUp6LXZKSnQtLURPRnRhdkxHZzhNZ3FNenUtb1Q0UVA2TnpvVGpxMmd5Yl9vamJaUlM3WnIyY1N4dWlOU0s1VUhFdnVMR296WnJWWjN5dDhycGR2S3FhVFJZMEFrakp6WkYwNDF6WHNUV2ZPdXU5NjlDNG5BMVpB?oc=5",
+          "source": "Forbes",
+          "published": "Sun, 27 Dec 2026 13:00:00 GMT"
+        },
+        {
+          "title": "Suzuki International Series Wraps Up In Style - Roadracing World",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYlpYMG9XT2RnaFZSdllaQ282M1JjQzRMVS1ncURZeG8tem1aSm9OUVJiRjRLTXJJWUR5bXllYWtnTFZnUUY5SzBrY1piQjVsTG5qRS12SWRXbmVOc0JJR3AwU1lWYW1NUTREYXhUUmpHOWdSaDEzem84dE1rcEROOUN0TjRNc3VpaGww?oc=5",
+          "source": "Roadracing World",
+          "published": "Sun, 27 Dec 2026 14:13:47 GMT"
         }
       ]
     },
@@ -120,52 +120,52 @@
       "url": "https://news.google.com/rss/search?q=Ocean%20City%20New%20Jersey%20Atlantic%20City%20South%20Jersey%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Nor’easter hits Philadelphia region: N.J. and Del. see high waves, coastal flooding - WHYY",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkM2QTlUbmIzX2wwZElvVXBBeVkzbW54dXYyVF9COXdTR2dXdmV6UUUzSHpUQTRYMVNHakxoT1Ftb1hKSXp3czJoSDZVbHkyR21KSGQzVGpBTG0xdkhmamEteG9fSHk2dFFLX0ZoUjlpTXJiN01idmFFTFZaRi1aNUdUNGFPTUZndUlTdDBPankyellRQkdmblF3TGxZUmdOYUZKa0xR?oc=5",
-          "source": "WHYY",
-          "published": "Sat, 26 Sep 2026 07:00:00 GMT"
+          "title": "Atlantic City, New Jersey, prepares for flooding, high wind from nor'easter - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOGlPY2hoV3VFekFjNXYyTFBkYTFqekNQMDRvaDBCUXB0dVZhWjlTZXlCYmlnY2VHb2tIMGlEOEVXTEtWUnMzTUc4bnp1NlNTOEJxekV3YmI3QXBMalp3ZVdDQXZVdTlPNGJCYWJ4OW1JeWdlUFo4Z1UxWUZEZjI2b2dRNm85cndlNFJ3OGJEclV5VTJrY1J1Rm9FdkdtWHRfRUktd0NVVkVkZTJScTllMU9BTXhNZw?oc=5",
+          "source": "CBS News",
+          "published": "Mon, 28 Dec 2026 00:20:00 GMT"
         },
         {
-          "title": "NO KINGS ATLANTIC CITY: South Jersey Communities to Unite to Activate Early Voting - Insider NJ",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEdrMEZWQ0YyYVNEOUNqSmY4RUE5WEhGTGlMVW9EMkpNYkJrT01rc1g1QW9DRDMzN08tMW5SVVRNZlYyQVA3dHQzQTdTOUs4T2tBSHFTYzBDVGFKejNiR0pnSFppeFRsV0R4SGMzcFVNSllRSjZETzhabDFtZm5qLWdyc2NYbW5vZGN1STFsRVlqRWhid2RVdWxxMHJKYlh4d2JFd3JuTXRoN3RrcmZvR0s3OUhBSElLamtvaGNQZw?oc=5",
-          "source": "Insider NJ",
-          "published": "Mon, 12 Oct 2026 07:00:00 GMT"
+          "title": "‘This is a serious storm’: New Jersey officials urge residents to prepare for potential nor’easter flooding - Inquirer.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3R5UkZEOVBSLTk2SlMyVFZ5dERvWU9pYUFtYlJnTmFEbEM0b1RrMXVaMy1PSEp2OThodkUzM0wxbVR3NkdHVUstbWVma2dockhTXzJneWowc19EbjdQX2x0blZHMzZQbnZNMkFtZUVzTm9GYXhMLVlJNkd0S0l1RmhIV1k?oc=5",
+          "source": "Inquirer.com",
+          "published": "Sun, 27 Dec 2026 22:03:10 GMT"
         },
         {
-          "title": "Jersey Shore road closures mount as Thanksgiving storm slams state - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEhxd1hKMDI3bTE2bE5SUjhjMnRKVE5NTUw2UnkyenVTbldvbVZxTWNxT29IeU9yZmYxYzNlM1BHcjdHSFM5STVUSk5KRUQwWG0xeFUycnFRMmEwaWU1X3RabUkzek1jNV9IbVhhaktfcW5SbjNscUZhQmhlUEhtTGhEUTNJZlJvUGRVdjR3eHhTUnpyTF80Y3htZGI?oc=5",
-          "source": "Yahoo",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+          "title": "Five homes left damaged after early-morning house fire in Ocean City, New Jersey - 6abc Philadelphia",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlpZUXFWaC1FMzRUc2FGRjl4NFJQX3NoWVNxSVVNZXRsQTMxZ002TDluNXE1V2J4UXkzelBRZzNZRlRnMkdZUWNhcFRIdDB4bUZDVUg0dE9KWkllVDI0ck5xbEFYckFGNU9oX01fQmZwS0JKRnJJYXFlOElGNHFFTE1iNm1PLW9oSGpza1ptVUZMNVNJODFidFNUSWozQdIBowFBVV95cUxQUTk1eGMzODl1bV9TbTFoOEhQVFFFRW95OHdPXzVfUWxCNG5KMmVObUlIa0V3WEZ5UnY5QkNERzZPZHpnaS04TkVzYXhhSFJOclVNUTYxRWFBN1ZFSktCVHFSeG5EeFpIZ2hZTWJBN3hodUR0OWNHSERpWWQ3UUxsZDJlSHB6SjJxY2hmY3VpOURqU1JZSVQ2VW8tck5ISE0tR1hZ?oc=5",
+          "source": "6abc Philadelphia",
+          "published": "Sun, 27 Dec 2026 00:09:29 GMT"
         },
         {
-          "title": "Atlantic City Beach Erosion Leaves Under 10% of Dunes - SNJ Today",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtUGFaaXRqRkY5YmFBb2pfQzBiLVBES29ZOHoyak45VDMteFNwa0s0eC1Qc2FIWlR1eXZUM1RnTFRjTFU1YlBKbjhxaHIzel8wVy1rT2lOdUpzUjdEaGozWVNwOGFicWZ6TlJkN1FNeGttdjFjZHNLVEFSLVlGZ0E?oc=5",
-          "source": "SNJ Today",
-          "published": "Sat, 28 Nov 2026 08:00:00 GMT"
+          "title": "Here we go again: Another strong coastal storm arrives Sunday night - OCNJ Daily",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNU9tUW11U2dSUFBnNTJNNzZLRVhJdEJsMkNyTTRrSVhIcXdGZ0tnV3FBUl9RWXRnVzdlMFBmVXhhMGhkbm9aY1p3TXpDbmY4U0ZqWU1TcXlFV0hTR29uS0h3VDlUYkJxUDdjTlRNc3F2MDByemttUW5rTjhmSXJ4T3VRT3BwLUp3U3ROTExhXzdWUGUzY19pSkhLSFU4MFpBV1pmdw?oc=5",
+          "source": "OCNJ Daily",
+          "published": "Sun, 27 Dec 2026 18:40:31 GMT"
         },
         {
-          "title": "NJ state of emergency for Thanksgiving storm, Atlantic City urges evacuations - NBC10 Philadelphia",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUF6bmhGSTRXV0g0YmxiZ0Y3b2dtQm1ubHR0S0Vpclg3cVd0LWtHYmJWc01sQmY1WVdiLXRjVm9xcl96a2tKYk96TXhSVndEdm9jMVVLcEExUXpvSnNZRFVZVEpjb2gtWUgwa3hGaUpqbGp3ZDZZRUtscGFKUW1XMUpPcEZrWUxHY0plODdDNlNUOUZ5SHItczI2MmNZRS1oaEHSAaoBQVVfeXFMUHBkSFRpTU9GNWVxdWtRbEY0S2R6ekVxeXNzMUtwQURnVnM2OUlhNGd0dnJobDRsUHQ2cnM5M2RNNzhENGQ1TEc5Q29pMzNjbVlOM29nSlExeFZNSGdQc2RrV2JUd0NPRlVMQmFrbFNoelhkV0U3bDJmNW84cE5lMDJPOGVyUUx0MzdxZG5mODg3a3ZHd3dyNEctYlNkbEJBa3JoQUtzdEluMnc?oc=5",
-          "source": "NBC10 Philadelphia",
-          "published": "Wed, 25 Nov 2026 08:00:00 GMT"
+          "title": "Early morning fire impacts five residential buildings in Ocean City - Press of Atlantic City",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFV3VU0tbkxOV3AydVlpZ0JTM0FuWDBTZm9RRmprdHExUWVjV3VkV21KUTM4cVc3bG9qSmYteFdEV0s0VGFKb3hILXQ3TDZfalJISlJuTXl1amxqZTZ6ZDYtU3psSmd3RkpUcmpYazN3SHM3MnpJenBVd2lkM3Q3UVJmSVhUR29kaHVoQ3ByUmRxM1lETWpj?oc=5",
+          "source": "Press of Atlantic City",
+          "published": "Sat, 26 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "Van Drew Tours Shore Damage With FEMA, Army Corps After Nor'easter - Patch",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGFxUmxxR251aGNteWdZaWZSWjZLQ1U2OHNDZURUOVRITzk2S21LTUZLdllTS3VxWE5qZnJaQUMzMmQ1c2lYMEc2VUhIV1ZTUEI5ZEVyVGV0cDBUenFSN0dFa3UwYUQwaGpqRGxZeld1NUlfU19RNUwzRmFhcHpOdEFzZU1mbkVRMzRXck5NZWVnQW1OcXVoWnBtZDlOck0?oc=5",
-          "source": "Patch",
-          "published": "Fri, 02 Oct 2026 07:00:00 GMT"
+          "title": "Overnight fire spreads from garage to 5 homes in Ocean City, NJ; no injuries reported - FOX 29 Philadelphia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTzdfSjkzM3ZNZTJCemwwSXQ4TWRhTXJyd1l1R19jYTctWXFlQWpVYm1BU2tYck50OFg1bVNHb2FLNHJWWERud1UxbmtZUC1BX1N4Tmp6ZWs1M3FIUGxWR1NDMzNjQkI2cVAybmZzNFhlWTVPaWFETW5FQlNUakM3QlNqbEdIZ1ZsNkJJZVZHWmdwcXpjV29xTURRWGFKMmdOaXpBSHByZ9IBrAFBVV95cUxNUi1LRHlQNEJwNksyQ3ZfcVFrTElaVUhJcWF1X05xaFF5blR3clFFOG4wbDFHcktleXk2UTItTWp6clg1Y0dlVE5OVEdjR1h0OEthbjhrTzRCS2pfajFmOWFBSkJPMmJfVkw1N1RMTTJqMjd0aFlmUFBLT1FHNFJfdmlXb1RGMVZZWU9HaUZwZmZwaC1NWTk5dnpFenpFdG41OVJOTXZlZnRVdzdn?oc=5",
+          "source": "FOX 29 Philadelphia",
+          "published": "Sat, 26 Dec 2026 23:22:06 GMT"
         },
         {
-          "title": "N.J. state of emergency: 8 counties brace for nor'easter - ABC7 New York",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkRJOFI2UUpWcU1zbFJrSndGeE9kalFBaWo1SjhPSTItMndzREhsU0J1Um80S3FmM1hBMVNDV0wwVEFBM0w1RFdpM2tVNmFnanZoMTdPUmkwTERKYzcxeURfcVdjQ3lSZ1FUSXoxdmkzcEFSak50OEpYam0yM25laTNMaWdWZTg2SXRPMXkxcWkyUTZNSTU3MmhZaDBsWS1zbDVwUkxMT1ZqbkI5R2c1S9IBtgFBVV95cUxQTHBXTTdCRTdWSWVkV21CNTlHbkZraTl5TG1Ob3J1bXZSNzN4czlMcmRFUHpCNjhscUxibEFCUm1pSndGYzYyV0tJWFh6TkhNSmdJTmlRMnNjX1pDSl9TV3pIR2ZNTHZ2bkhuM2V5UGxzUnJlam1CZVlKVHdxU2prWThDSHNCY1dUMDVCVWNmQllOeG9OU2FlSE9DT2E4VFhEdk1jMjhQellTY1pqcU1UYjNJdGhNdw?oc=5",
-          "source": "ABC7 New York",
-          "published": "Fri, 25 Sep 2026 07:00:00 GMT"
+          "title": "Another Powerful Coastal Storm to Slam the Jersey Shore - Wildwood Video Archive",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnJTdHl4bzdVOFhhWUtxMHl5LW5BSEw5OG4xLS1kTWZtbGxMbEt6My1rRTZzT09MLUdkbzdvWHVJTUtFNHR0VXFhaDREUUk0RUVVbGwyMWwyYkx0bU1VeXNMXzBTU0NFT3hpX1hTRDJOSktMR3NDaVVncnhJeFR2bzNIcFRSNHFvMkk5SFRJUmJaNDA?oc=5",
+          "source": "Wildwood Video Archive",
+          "published": "Sun, 27 Dec 2026 15:34:44 GMT"
         },
         {
-          "title": "Ocean City, New Jersey, streets flood in nor'easter storm - The Weather Channel",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbW5weEFwVWxjYVM0VVpBX05MSDdIUm1nTnlyNHVGNnJuT0FESE0tRGlHaTBHeWtZRVB3enRnYXJJRFg2NE5icmQ0Z1o1bTk5WUlUV0I4bm1mTkx2NDBLYkFSQy05cm4zY0JxWDZzVkN1ekd2MXVwMUd5dXV3MnVqME1vTzVDVnlWajVVNlVOQXI1SXow?oc=5",
-          "source": "The Weather Channel",
-          "published": "Fri, 25 Sep 2026 07:00:00 GMT"
+          "title": "Fire damages five residential buildings in Ocean City - Breaking AC News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUwyQzNlTjB4WlRfMF96MngtM1EzZ2pta1hGcC1GUHhPMUtldm5Ua2plZXh6bV9aaDhsT194dEVBUEMxUW51b0ZpVG5tNDVjR1VWTk9ib01vZ2FLaEpzQlFKRXR3MWg1ejh4WWxzQ0VvX2ZuN1plYUpzWnE0c01jdFFVU3V6SGM3NDVWX0xfMndsSDBP?oc=5",
+          "source": "Breaking AC News",
+          "published": "Sat, 26 Dec 2026 17:20:02 GMT"
         }
       ]
     },
@@ -264,40 +264,40 @@
           "published": "Tue, 22 Dec 2026 21:11:10 GMT"
         },
         {
-          "title": "CDC director seeks to restore Americans’ faith in public health agencies post-COVID - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmNxU0UwbC1CWGVRWC1naWFQR1dyNXYxUGE5RVhfM3ZsTXVScWd3OXE5TERXeTJydndpRWhUUlIxRExlcTBLVlozbTRxV2hDQjc2RDJuc1M5T2dfcF9CS0FYa0dOeFlmQ3NIa3RoRnR4RFNiVDVTSFRXLVVnNzRVS0NtcFpwd3pvWmRWaTNR?oc=5",
-          "source": "Yahoo",
-          "published": "Sun, 27 Dec 2026 02:56:00 GMT"
-        },
-        {
           "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
           "source": "STAT",
           "published": "Tue, 22 Dec 2026 17:08:43 GMT"
+        },
+        {
+          "title": "Reinstatement of Staff at CDC’s Office on Smoking and Health Is Great News for Public Health - Campaign for Tobacco-Free Kids",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWdSMzRVVDJib1Y4S3ZfYWltalRjV1pPOXcxb0tsQWpRd2pHOFZpSHJJLW9EREs4MFNObGhCa3hHMENWa2xKSlY2Vm5KV0dmRVh6NGFEcDRXWEpiOFZrOTdYT1VwdUxiQk83Mng2Rm1JcmdTRllNdzlTNFRzYTFncWt1OVE1X1JfQ2cwSnk5VEpVYmZsUmpTY01NYjFUZWtMa2l6clplMjRHY1o0UVExSHFESXNHb0VaelcycHBuclJ3QjJHQk0zUWdpZXlzZDlreGV5NGJKS1ljR0p6a0hTTHdPaw?oc=5",
+          "source": "Campaign for Tobacco-Free Kids",
+          "published": "Fri, 18 Dec 2026 14:43:00 GMT"
         }
       ]
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 39,
-    "largest_earthquake_magnitude": 5.5,
-    "largest_earthquake_place": "190 km SSE of Baubau, Indonesia",
+    "earthquakes_24h_m25_count": 42,
+    "largest_earthquake_magnitude": 5.8,
+    "largest_earthquake_place": "234 km WSW of Kavieng, Papua New Guinea",
     "local_nws_alert_count": 3,
-    "noaa_space_weather_notice_count": 68,
+    "noaa_space_weather_notice_count": 67,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 9.3,
+    "ocean_surface_temperature_c": 9.2,
     "significant_wave_height_m": 0.66,
-    "wind_wave_height_m": 0.0
+    "wind_wave_height_m": 0.12
   },
   "environmental_health": {
     "us_aqi": 52,
-    "european_aqi": 32,
-    "pm2_5": 10.9,
-    "pm10": 15.8,
+    "european_aqi": 40,
+    "pm2_5": 15.7,
+    "pm10": 24.3,
     "ozone": 68.0,
-    "nitrogen_dioxide": 3.5,
+    "nitrogen_dioxide": 4.2,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
