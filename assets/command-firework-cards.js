@@ -21,7 +21,7 @@ function clean(){document.querySelectorAll(".bspm-firework-art,.bspm-firework-ro
 clean();
 document.addEventListener("click",event=>{
  if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
- const link=event.target.closest("#command-center-home a.command-module, #command-center-home a.card[href^='#'], .command-nav a, .header .nav a");
+ const link=event.target.closest(".bspm-firework-launchpad .bspm-launchpad-nav a, #command-center-home a.command-module, #command-center-home a.card[href^='#']");
  if(!link||link.dataset.bspmImageBusy==="1")return;
  const href=link.getAttribute("href");if(!href)return;
  event.preventDefault();event.stopPropagation();event.stopImmediatePropagation();link.dataset.bspmImageBusy="1";
