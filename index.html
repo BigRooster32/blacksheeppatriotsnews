@@ -1901,6 +1901,12 @@ html body #new-year-2027>.bspm-fireworks-layer{z-index:1!important}
 @media(prefers-reduced-motion:reduce){#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:after,#command-center-home .bspm-firework-launchpad .bspm-launchpad-nav a:before{animation:none!important}}
 </style>
 
+<style>
+#articles .bspm-branded-article-cover{height:176px!important;margin:-2px -2px 14px!important;border-radius:16px!important;border:1px solid rgba(244,213,139,.72)!important;background-color:#07111f!important;background-size:cover!important;box-shadow:0 12px 30px rgba(0,0,0,.34),0 0 18px rgba(215,181,109,.16)!important}
+#articles .bspm-branded-article-cover::after{background:linear-gradient(180deg,rgba(2,8,18,.02),rgba(2,8,18,.20) 60%,rgba(2,8,18,.4))!important}
+#articles .bspm-branded-article-cover::before{content:'🐑 BLACK SHEEP PATRIOT MEDIA • STURDY WE UP';position:absolute;z-index:2;left:12px;bottom:10px;padding:6px 9px;border:1px solid rgba(244,213,139,.68);border-radius:999px;background:rgba(4,11,22,.82);color:#f6dfaa;font-size:9px;font-weight:900;letter-spacing:1px}
+#articles a.card{overflow:hidden}
+</style>
 </head>
 <body class="breaking-live america-250-mode">\n
 
@@ -3362,5 +3368,6 @@ html body #command-center-home .command-module-grid>a.module-about{--tile-accent
 (()=>{const enter=document.getElementById("bspm-enter-with-sound"),gate=document.getElementById("bspm-audio-entry");if(!enter||!gate)return;let launched=false;const launch=()=>{if(launched)return;launched=true;gate.classList.add("launching");document.body.classList.add("bspm-audio-enabled");window.dispatchEvent(new Event("bspm:newyear-launch"));const fire=document.getElementById("bspm-launch-2027-show");if(fire)fire.textContent="2027 FIREWORKS SHOW LAUNCHED";window.setTimeout(()=>gate.classList.add("fading"),5100);window.setTimeout(()=>{gate.hidden=true;gate.classList.remove("launching","fading");},7600);};enter.addEventListener("click",launch);})();
 </script>
 <script src="assets/command-center-suite.js?v=33" defer></script>
+<script src="assets/article-cover-system.js?v=1" defer></script>
 </body>
 </html>
