@@ -22,7 +22,6 @@
  };
  const photo={
  'article-founder':'bio-assets/image1.jpeg',
- 'article-ac-week':'assets/video/posters/ocean-city-christmas-poster.jpg'
  };
  function mark(){return '<g transform="translate(82 66)"><circle cx="25" cy="27" r="20" fill="#f4d58b"/><circle cx="48" cy="17" r="19" fill="#f4d58b"/><circle cx="70" cy="28" r="20" fill="#f4d58b"/><circle cx="48" cy="42" r="23" fill="#f4d58b"/><path d="M38 32q10-14 20 0v24q-10 13-20 0z" fill="#101a2b"/><circle cx="44" cy="42" r="2.5" fill="#fff"/><circle cx="53" cy="42" r="2.5" fill="#fff"/></g>'}
  function art(id){
