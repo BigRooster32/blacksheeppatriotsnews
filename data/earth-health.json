@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:29:19Z",
+  "generated_at": "2026-12-29T11:07:33Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,16 +12,28 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+          "source": "NBC News",
+          "published": "Tue, 29 Dec 2026 00:07:08 GMT"
+        },
+        {
           "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat - U.S. Department of War (.gov)",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRaZnQzM0gzXzhaMXEtN2dIT0JPa1pLdDFsQm9NdUZubUVOZE1EVldKWml1VGdJaS1MT0tLODU0azJ3ZVFMQmw4TF8tMlBsWDNRRWRpelZQalpYMFRzNUVkWVJPNk81NGt4aWpONVQ0ZDI4Y1pxTDIxbGY0WWhqYzV0SS0ybEZBaVJBeDFBZ1BxeHVPdUtVSE1iaVVxbE5TUlpMLUw5V0QwN0VLQjZKMEN6RHdpdlBwZFdaZHcwalc?oc=5",
           "source": "U.S. Department of War (.gov)",
           "published": "Mon, 28 Dec 2026 17:54:34 GMT"
         },
         {
-          "title": "Here's why experts say the U.S. attack on Cuba violates international law - PBS",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1Rsdl9rakt0eXc2MC0tMlJ0YmJ0Y1c1RGJvSnR2Q0VmLU50a3ZYOWJBVThHd3R3cHdXaUdCZ21qR2xnV3VGVEhnSGRoc0pLTUpiMDk3V2xRWnhXTTlGOHJ0TE4xRUUwRUtPVkN2NEM5SEc3SWN3MFNtcnNjR3p3Snp4R0t5TVZSRzVaTGhaeWs0U1BabldlbUV5a0JXYkhhRXVRZS1MRlhFUQ?oc=5",
+          "title": "What we know about the U.S. military strike on Cuba - PBS",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZE5kNVg5VnhJYVViM3hUR1BCcjBrcTFaaHpUZnliNU92TVdkX0dnQUU3MWNfUFNJU2E0WUo5YkpGOHJOU3A0RXVqOEI2UDgtanhfTFdORlk4OWlROExUY2hRQTdxNXF1VVNSd3E0VXQwVC03MDBmTnoxQVJGUHpTRVZ5RF9VSnRaR2k4Z2xB?oc=5",
           "source": "PBS",
-          "published": "Mon, 28 Dec 2026 15:51:17 GMT"
+          "published": "Mon, 28 Dec 2026 18:36:25 GMT"
+        },
+        {
+          "title": "Trump warns Cuba he’s ‘not finished,’ warns against retaliation - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORDJIelFfbXhrVTFSamNneGY3aDZhMEtBamF6WmtPOXpEWFhVOTA3TlZ6UkpELXhoNm0tUWhUTTEwMzdxbGNBdmtnaXdnVjI5RXNEdjNsc0lOTmJpeGhXMG0zdUcwaUxJa3EwUkgxTnp5VnpoRmt0QTMxNjFIVHFWT3UxZEhpQUg2NXpHRHJkcjRpWk1IRl9USFctVFppYWhIX04tM0J4LWFxeXNudjVF?oc=5",
+          "source": "The Washington Post",
+          "published": "Tue, 29 Dec 2026 07:19:36 GMT"
         },
         {
           "title": "Trump says ‘we’re not finished’ after U.S. strikes Cuba - NPR",
@@ -30,10 +42,10 @@
           "published": "Mon, 28 Dec 2026 08:20:42 GMT"
         },
         {
-          "title": "Why has the US struck Cuba and what do we know so far? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
-          "source": "BBC",
-          "published": "Mon, 28 Dec 2026 20:28:25 GMT"
+          "title": "Trump’s Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnpHUHU1SFZYNlIxMlJoVENqdHo0WXhsT0VJZWljY19UamxKaEwzQkFMajN6bWJPUDN0eUROQ3dUNTlXZV9aT0NNYnd4bXdhYmsweVk1akNNZHYtaTRRRklaWjZKbGFWVjYzQTl6WjVOTFlzbmJOcXhKd240RklubW1iSk5xQk9CaW1tTHBUSkwzSzE2OVpta192QlYwdDdRRWJEVTNmdWlZbnBSSzVhdmFtUS0tMU56bk5lS0xyU2w?oc=5",
+          "source": "WSJ",
+          "published": "Mon, 28 Dec 2026 19:49:00 GMT"
         },
         {
           "title": "Were Cuba’s drones actually a national security threat to the United States? | Editors Call - The Hill",
@@ -42,22 +54,10 @@
           "published": "Mon, 28 Dec 2026 23:00:00 GMT"
         },
         {
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - WTOP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHVPMEE4WGxxdE1hTGxIdmg1U0xhd0wxdURHa21pRGQ1TVZYQmVlOGk5NzB2ckRWVjhIakFhSU9TV1p1QUJzSVM4Q1NkQTh4Z1VTeC11OEVHVmdNUUQzclRfY3lVUkVMVy1BdjJxZUtXVWdYYnVMTVRZRnAxMWRkZUpPYnJHS0RCdDhUbFBLZGFGOGNCdWFhRXl3RWlfQmtpNW5oT0UxUQ?oc=5",
-          "source": "WTOP News",
-          "published": "Tue, 29 Dec 2026 00:58:02 GMT"
-        },
-        {
           "title": "Experts say US strike on Cuba violates domestic and international law - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUZNVzl5RWwxelJudm5qb3Y2N3ZZRnJJWkZkenRSSnhXb1p0NWFPbUlrZ0dFTzdBOTIzbWxHZWFWTUNELW9zY0RUZUpZWDRQZXF6LWs4Ukk2OWtoSVEwS2tfcDYxdDVwWk1qUmhOZkI0Z2pIa2JnVEFlMlotN0kydjZRdEFOZmRDODJ0cUYxd2Jmd0JTcm00R0xrUFdVM3pjZ1plRFFPdDdJa2puNzBzNdIBtgFBVV95cUxPTUR0RHVfdnMzWi1NQU8zcHNjc21uTWdTZXpiZVB0RDdPZzNTZUdERFFqb2F4WUQ1VTFzcjJZMU1zMnpSb2dDemxPVm9hWmNldXBnQS1vQkVyS1o1MkJrVnRiRjg3Vk5aVk52R2JaV1pkYXBkX3NpUmdaWUdGbHlyb3hYcGZHYWh6elhNdjJSZnJiRkt2dWxHODBYOXBnTGxoM3FNWl9IbnRMVUpXeGFQVVRmT2RtZw?oc=5",
           "source": "Al Jazeera",
           "published": "Mon, 28 Dec 2026 20:03:02 GMT"
-        },
-        {
-          "title": "Cuban bishops appeal for peace following US military strike on Havana - National Catholic Reporter",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORDg4aXBBNEtDS2VSSXlTTzJGNndXemZPMzhVYWd0Wi1NM2p0VHlfWkRDeFZ1TUs1MzZQbnFCcjFpQUFmS3ZTa3dqZVYwUVZfcDNVcVh2Skt4bHdlZkNTVkowb0dIZkF6QVBmZFYyRXFpTlF2N0hPaGJVaTBYNjkzb2h3YXRjMXQ4SW1OSFpJeFZhdG5HWkVBaQ?oc=5",
-          "source": "National Catholic Reporter",
-          "published": "Mon, 28 Dec 2026 18:06:34 GMT"
         }
       ]
     },
@@ -78,6 +78,12 @@
           "published": "Mon, 28 Dec 2026 15:00:24 GMT"
         },
         {
+          "title": "US military attack on Cuba violates international law says UN chief - UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xb0NrVVFVQnBVei1ZU1hNVFd0UFRBVk81VkNoMWdLVEEzR1JHYkUzN09ndlpiTFo0b2NNYXNFYXRvOUFGU0p4ak5mSnpOVlJ3RVZDbXlfUQ?oc=5",
+          "source": "UN News",
+          "published": "Tue, 29 Dec 2026 10:08:06 GMT"
+        },
+        {
           "title": "Trump Attacks Cuba, Sparking International Backlash | World News | U.S. News - U.S. News & World Report",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FJc01ya0d3X0JHTEpBTElGNGJyaVNHSzlvMEVVTC05N1RMdGxfc2tfTW5MTVRxR2ItYmY4SnZ5bEZwSTNJMjdkNzNRQ2RKQXhHLXNkdl8yeWh3MmwxLUVfZXFxd0xya0xrMWFvNVhaa1ZwaEwxVnptRVlZVU9wMFhxVEcxTmZwc1h3YnBTWUxDWnVuamdJaEtRREpnMzlhVXFRSEZVQQ?oc=5",
           "source": "U.S. News & World Report",
@@ -90,22 +96,16 @@
           "published": "Mon, 28 Dec 2026 15:51:17 GMT"
         },
         {
+          "title": "US attack on Cuba divides Washington's allies - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
+          "source": "Reuters",
+          "published": "Tue, 29 Dec 2026 08:12:43 GMT"
+        },
+        {
           "title": "Macron and UN say US strikes on Cuba violated international law - BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
           "source": "BBC",
           "published": "Tue, 29 Dec 2026 01:11:43 GMT"
-        },
-        {
-          "title": "World reacts to US military strikes on Cuba - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-          "source": "Reuters",
-          "published": "Mon, 28 Dec 2026 14:22:16 GMT"
-        },
-        {
-          "title": "US military attack on Cuba violates international law says UN chief - UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xb0NrVVFVQnBVei1ZU1hNVFd0UFRBVk81VkNoMWdLVEEzR1JHYkUzN09ndlpiTFo0b2NNYXNFYXRvOUFGU0p4ak5mSnpOVlJ3RVZDbXlfUQ?oc=5",
-          "source": "UN News",
-          "published": "Mon, 28 Dec 2026 15:50:43 GMT"
         },
         {
           "title": "World leaders condemn Trump strike on Cuba: ‘Violation of international law’ - PIX11",
@@ -120,16 +120,22 @@
       "url": "https://news.google.com/rss/search?q=Ocean%20City%20New%20Jersey%20Atlantic%20City%20South%20Jersey%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Winter nor’easter hammers region with heavy winds and rain - Audacy",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmk5R0JaTEZqbllYRWxEUXp6a3d5ZHFfblNPdWlVVzROajFqaUppWDZOY0RTWnppR2RucU5PVzNmRDRXODZQRlJZS1BPMnh5QzJqU0czWFdtMkZVNUNkTnhJczVEcnJIUkFRMmdDOUY5T1BUWTNueV9CWE9jb1FkZWEtNjA0OXFqRlhrT0Nn?oc=5",
-          "source": "Audacy",
-          "published": "Sun, 27 Dec 2026 18:31:00 GMT"
-        },
-        {
           "title": "New Jersey officials urge residents to prepare for potential flooding as the Philly region braces for another nor’easter - Inquirer.com",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3R5UkZEOVBSLTk2SlMyVFZ5dERvWU9pYUFtYlJnTmFEbEM0b1RrMXVaMy1PSEp2OThodkUzM0wxbVR3NkdHVUstbWVma2dockhTXzJneWowc19EbjdQX2x0blZHMzZQbnZNMkFtZUVzTm9GYXhMLVlJNkd0S0l1RmhIV1k?oc=5",
           "source": "Inquirer.com",
           "published": "Sun, 27 Dec 2026 22:03:10 GMT"
+        },
+        {
+          "title": "Ocean City Urges Residents Off Roads As Flooding, Power Outages Hit - Patch",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTdkaGY3Z0JBT1JpM1JuYjU4YVE0VGpNTTdwUlJhcUJEM280bm8zNHJRR2JzWFo5UFVZSWhpTUxvRk1vU1UyZ2NNOERZVDVDaDk4S2xTVUhxNWg4TnFROXFPY09EQ1hLV1hoWXJWeHBlMldOZTRWLVJRY2VjeGpwY2FSRHRHMWtZSS1ZQ2R1WmRkaU5EM25JUFFOcUJIREnSAboBQVVfeXFMUFoxU0RKNDlXMUFOZXJIWDdVLUVZRElFN29BSFhpXy05WWtZVzIwY1FDRDhuZXllV3h2dHZ0WGhaamppUkdQczJPdWF0WjZUZG9aLVVtYTF3TDNQZGdKNl9CaVRCa2FMYWswNlZCMVRpd0hqRGJjZDFEM0FMRkNiNnEtUzI4N2NxUEhmRTFhTko0ZlZRYWZra2dmVFdocWlEbkFad2xPbFpSdjNWRktlUlNJVExIcjk2WnhR?oc=5",
+          "source": "Patch",
+          "published": "Mon, 28 Dec 2026 16:29:37 GMT"
+        },
+        {
+          "title": "Ocean City, Atlantic City residents deal with flooding as nor’easter hits New Jersey coast - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSk5JR0FyNTVaU0ZSRUc0MnVaMkt4WkFfYnJEUWhxN2MzRldtSG91cjk4MzJTaTFmcVBWMmxYTDFscTBhT3FiZlNGa1dEMXBrWkdlTXhVaHVDeFdvXzBoeDNLMGlybWZldzlUMWJ6eUNhcWdWaUdtRzJ0X09DaEhiNXpGcTFXYnNrOHplTTNxRU0yQzRZVWhWbGZ3X19XTWs?oc=5",
+          "source": "Yahoo",
+          "published": "Mon, 28 Dec 2026 22:26:59 GMT"
         },
         {
           "title": "High winds, coastal flooding batter Jersey Shore as storms continue to take toll - 6abc Philadelphia",
@@ -138,10 +144,10 @@
           "published": "Mon, 28 Dec 2026 21:38:57 GMT"
         },
         {
-          "title": "Top wind gusts in N.J. clocked at 70 mph as nor’easter continues to roar - NJ.com",
+          "title": "N.J. weather: Top wind gusts clocked at 70 mph as nor’easter continues to roar. See early town-by-town gusts. - NJ.com",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb3lqYml6SHZVNjVDVl9HSEJCa2JJVXFHbzNOWWhLSnB6YmJlOHU2bi1mbnQxandyOXdUeFRPakZYMFNIRldPTTJySlF1eC1BeUFWZGVIcTdXbFhHQWItYW52YkhwMU5mV09uc1JKSUhscDM5OHdZRlB1VFRBeHBXdVZ4STRfVEgwTnRvQlA2UzBTY1FZU0h4WGdtRm42XzhvN05MZjhZTXhreHhhYjBTV3lHeE1SZjhWNWhmcUNibnJ5blZLUmZ6TGdZb053N0NTYVl5azhMeXVtQmc?oc=5",
           "source": "NJ.com",
-          "published": "Mon, 28 Dec 2026 15:09:00 GMT"
+          "published": "Mon, 28 Dec 2026 20:26:00 GMT"
         },
         {
           "title": "Here we go again: Another strong coastal storm arrives Sunday night - OCNJ Daily",
@@ -150,22 +156,16 @@
           "published": "Sun, 27 Dec 2026 18:40:31 GMT"
         },
         {
-          "title": "Ocean City Urges Residents Off Roads As Flooding, Power Outages Hit - Patch",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTdkaGY3Z0JBT1JpM1JuYjU4YVE0VGpNTTdwUlJhcUJEM280bm8zNHJRR2JzWFo5UFVZSWhpTUxvRk1vU1UyZ2NNOERZVDVDaDk4S2xTVUhxNWg4TnFROXFPY09EQ1hLV1hoWXJWeHBlMldOZTRWLVJRY2VjeGpwY2FSRHRHMWtZSS1ZQ2R1WmRkaU5EM25JUFFOcUJIREk?oc=5",
-          "source": "Patch",
-          "published": "Mon, 28 Dec 2026 16:29:37 GMT"
+          "title": "Early morning fire impacts five residential buildings in Ocean City - Press of Atlantic City",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFV3VU0tbkxOV3AydVlpZ0JTM0FuWDBTZm9RRmprdHExUWVjV3VkV21KUTM4cVc3bG9qSmYteFdEV0s0VGFKb3hILXQ3TDZfalJISlJuTXl1amxqZTZ6ZDYtU3psSmd3RkpUcmpYazN3SHM3MnpJenBVd2lkM3Q3UVJmSVhUR29kaHVoQ3ByUmRxM1lETWpj?oc=5",
+          "source": "Press of Atlantic City",
+          "published": "Sat, 26 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "Waves crashing, beachside buildings blowing in the wind in Atlantic City, New Jersey - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNblE4Y2dfbDROYVcwRFJ2ZzZRbDYtSkk0eXg5aTFaaXZQcWNwQVdGeVFhT2Jtc3RoTEt5T3k3V21NMUtNVjNSNlctak1mTDdpMWpXUHRqU1RCNm1oSUotV1ZrOUt5YzY5TUhVNC15Y0NvR1o3cW55cXp2MmdtS1JDbmVEWko4SUZrVFhfWHRVSi01eGY1ZUJNVndXWkV6TW1nclFiSGk0T0ZpYmU2ek5hYW1fZGpZQ0Z6LVhNcWU4T0h3bF9R?oc=5",
+          "title": "Atlantic City, New Jersey, braces for flooding as nor'easter storm arrives - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFFFdGFqQUx5ajBsM210RXNZcnVpcU5PTE82cFN1YjBfQndFdmdLaTN1ME11TlZUZjJmcEVRd3J0aTExajFRQURWUW5rWk9aYjVENTM4dURIMTBlaHlEMGN0UUx6QW5uSExQQmdGTzcyVG14MzdVekZoS3dYNnRrVmVQSmdSRURaQkxWWURTZXc2Y3lybXZZYXpGMklGb2R0eFhDYURCbkFFeFFKQm10aVY2ZXl2QQ?oc=5",
           "source": "CBS News",
-          "published": "Mon, 28 Dec 2026 18:39:00 GMT"
-        },
-        {
-          "title": "Live updates as nor'easter brings flooding, outages to NJ, Philly - NBC10 Philadelphia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmZkUmRKbnJfU1BmUkhTdVpyMFdtTnJkNHhwazRlUGFzdWpKTFc2ancwYnlrOU1uY0JzeTg5elQ5bGdkc2ltb2dwNFdQcTFqc095UmdnQkg0MnhIcVlJM3RsbGVHVUw1alQzS0l5aU9YX292eUpRSG1BVGlVQjdIS0ZCVl9UTkhGN2JTYlV2cndtV2tLY29wMzZyZzFTR1NubHVDeWViRm52anJ6ckRlVFpWREd2MUxxcWxiVFBMQW5OZ2dGcHpz0gHPAUFVX3lxTE1SV1poREZhSlBwdE1LTmxWanplQ3hTa2swM3lYei15ZGJ2YkptRlZ2cDBReFZxSEpKSlN2VExhZzJrNkt1MWJIWkcyNUVUT2FBRTRPQUJpS2VCdnhUWDJXZUREaHVHMXlBaUtUajdFVVV4OUgwX3FxMjcwYmhET214V3NvWlNzSGNGRDhjX1hINTZJckU5ZWxJQWZjYWpja2Izc1A3em55NlktSTVBNHZDdENERFRoWkxfajVtOUFyWTVNcVBaMXlHYzZsRnFRQQ?oc=5",
-          "source": "NBC10 Philadelphia",
-          "published": "Tue, 29 Dec 2026 01:34:52 GMT"
+          "published": "Mon, 28 Dec 2026 12:13:00 GMT"
         }
       ]
     },
@@ -195,7 +195,7 @@
           "title": "Climate Change | Pros, Cons, Debate, Arguments, Global Warming, & Environmental Activism - Britannica",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VeGdEOURQaFgzdkcwWjJzRTRGYmczdm52ZFRYMjBKVE9jWm9GM29BQ0lrdzhoZ2Q0NDBBaHhLVmFCdHRPSU1yM0Q5TGZsQ1FqUGVwczdXRVNvNU9jOTdwUDVSODFsUQ?oc=5",
           "source": "Britannica",
-          "published": "Fri, 30 Oct 2026 07:00:00 GMT"
+          "published": "Tue, 10 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "NASA, NOAA to Hold Joint Session at 23rd Symposium on Operational Environmental Satellite Systems - NASA Science (.gov)",
@@ -252,16 +252,16 @@
           "published": "Tue, 22 Dec 2026 18:16:19 GMT"
         },
         {
-          "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
-          "source": "STAT",
-          "published": "Tue, 22 Dec 2026 17:08:43 GMT"
-        },
-        {
           "title": "Reinstatement of Staff at CDC’s Office on Smoking and Health Is Great News for Public Health - Campaign for Tobacco-Free Kids",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWdSMzRVVDJib1Y4S3ZfYWltalRjV1pPOXcxb0tsQWpRd2pHOFZpSHJJLW9EREs4MFNObGhCa3hHMENWa2xKSlY2Vm5KV0dmRVh6NGFEcDRXWEpiOFZrOTdYT1VwdUxiQk83Mng2Rm1JcmdTRllNdzlTNFRzYTFncWt1OVE1X1JfQ2cwSnk5VEpVYmZsUmpTY01NYjFUZWtMa2l6clplMjRHY1o0UVExSHFESXNHb0VaelcycHBuclJ3QjJHQk0zUWdpZXlzZDlreGV5NGJKS1ljR0p6a0hTTHdPaw?oc=5",
           "source": "Campaign for Tobacco-Free Kids",
           "published": "Fri, 18 Dec 2026 14:43:00 GMT"
+        },
+        {
+          "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
+          "source": "STAT",
+          "published": "Tue, 22 Dec 2026 17:08:43 GMT"
         },
         {
           "title": "CDC director seeks to restore Americans’ faith in public health agencies post-COVID - Yahoo",
@@ -270,34 +270,34 @@
           "published": "Sun, 27 Dec 2026 02:56:00 GMT"
         },
         {
-          "title": "CDC warns of increasing spread of newer monkeypox subclade in US - Santa Clarita Valley Signal",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUNzZVpoVVhBbkNoVEhHalZQZkNkZGxTNmRpeExUcWlqZWxmenVnbllBazVUWGpwaEs4ZGhoVmxhUjBteEZMTTItZk04WEhxaEluZWxlQWdUbEdyNWoyWGZpZkg2RVJRU3BpdXU1VUQ2TzFvWXlEUk83elFuVGhPa3F3V0RtVTVDVDlxd2VhT044MWNuNkk4U2lWYw?oc=5",
-          "source": "Santa Clarita Valley Signal",
-          "published": "Mon, 28 Dec 2026 02:38:24 GMT"
+          "title": "Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting | HAN - Centers for Disease Control and Prevention | CDC (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbGo3cFJsRm0yWXhqMFU5UHlEWFdtdHBfUnNxaThEZmp5V1JjOGppelFFZHFJU0dNLTVaZnFoMm1ubTR5SWZHb0F1RDdmOWRKazN5aUVsaksyQ0RMUXc?oc=5",
+          "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "published": "Fri, 04 Dec 2026 08:00:00 GMT"
         }
       ]
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 29,
-    "largest_earthquake_magnitude": 5.6,
-    "largest_earthquake_place": "295 km E of Levuka, Fiji",
-    "local_nws_alert_count": 1,
-    "noaa_space_weather_notice_count": 64,
+    "earthquakes_24h_m25_count": 34,
+    "largest_earthquake_magnitude": 5.3,
+    "largest_earthquake_place": "86 km SSW of Acajutla, El Salvador",
+    "local_nws_alert_count": 0,
+    "noaa_space_weather_notice_count": 67,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 9.3,
-    "significant_wave_height_m": 1.78,
-    "wind_wave_height_m": 0.52
+    "ocean_surface_temperature_c": 9.1,
+    "significant_wave_height_m": 1.24,
+    "wind_wave_height_m": 0.5
   },
   "environmental_health": {
-    "us_aqi": 40,
-    "european_aqi": 21,
-    "pm2_5": 2.2,
-    "pm10": 3.0,
-    "ozone": 61.0,
-    "nitrogen_dioxide": 7.3,
+    "us_aqi": 27,
+    "european_aqi": 17,
+    "pm2_5": 1.7,
+    "pm10": 2.3,
+    "ozone": 52.0,
+    "nitrogen_dioxide": 5.0,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
