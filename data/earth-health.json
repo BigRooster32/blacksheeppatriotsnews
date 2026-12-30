@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:43:58Z",
+  "generated_at": "2026-12-30T07:57:41Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -11,6 +11,12 @@
       "status": "ok",
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
+        {
+          "title": "Remarks by Assistant Secretary-General at the Security Council on Threats to international peace and security (Cuba) [as delivered] - DPPA",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRHhTUnNZeFRwRTU3V1hlZ0Q4TTB6alZwQkVWWWhQYjk5TkZKaWZORUI2ZmJDVmhBekctRWZrN3BvV2o3SkpEeTBqMzNlNXRpNVo0R2J2UEFDaXlrV2I1TEdwUlA5NEJ2RkNNY0NzcEJxMEpVLTBKZHRVdmNfYVM2VlNTREw2OWJIQWd4ODgwejU2ZzYtcTc1aHVGT1YzVllrN3ZkUDdEeWJfR3ktLU03MnlmZGE5SXZRSnU0SXJjel9FNk1ZaElYOHhzbjFteTVkTjRodUJFV2t3S0hGMGwwVS1EMjJHZ0IzbWVYTkFvX2JhLWpZeVVrRFhpdzY4Sm5oZ3lCbQ?oc=5",
+          "source": "DPPA",
+          "published": "Tue, 29 Dec 2026 15:52:43 GMT"
+        },
         {
           "title": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5",
@@ -24,40 +30,34 @@
           "published": "Tue, 29 Dec 2026 15:33:49 GMT"
         },
         {
+          "title": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5",
+          "source": "The Washington Post",
+          "published": "Wed, 30 Dec 2026 02:12:21 GMT"
+        },
+        {
+          "title": "US and Cuban diplomats spar at United Nations over airstrikes - WTOP News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVi1DQkFhbkFPa0JuYjZWc1YxSEVfdlRZVzJsMDJ6WkVDVF9YV1dXWEgyU2sxYXZraURWNGgyNWZJVmhRenYxcHBWQUFoby1GbVZLdFdLYl9ObHV6bTU2clpGRTRZT1ZNWUVUcXluY1ZTd2tUZ3FOTU42TVVCNnBCcUlkeFF4cExPRG9KX3c4Q0N4T2c1UUhhR01lakdoU2JocmZwazExbmpkc3NHN0lfR0FkOXBTemU5Vm5zQnJTcTNLaE8xUzJZOV9B?oc=5",
+          "source": "WTOP News",
+          "published": "Wed, 30 Dec 2026 04:03:04 GMT"
+        },
+        {
+          "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba? - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1IT3U5aEdSVjVwYl8zb0h6QWkxeHV0ZkVodFFYX0hkWVpYZmJneFFmN0Qxd1FCWVA2SGtIdXJIZEhvR2VQMVlSbFVLa21jRnV6dDJUQlIxREhaNVEzdmdMNnd0bENUVzd4NFRWb3NqZFhoSUo3T2J0cjQ0ODloQjd1RFJ3WlluejczRjNCR00xelpPMWgxMXhlMVZNU3hyRzZSS1FvWDhsLWRkSEhkQ0VB0gG3AUFVX3lxTE9mdkYzdHlRRm9mcVlFcWxKRFBQZGVsdHRJSXNrRV9JYm1wb28wcTU1UDhieUV6Q0RHdHhSVzVHT1YxcDBDMTBRWlpVVEsySjZoZm1pZG1IWkhoajhDbFVOSVpPVnV2SlFhSXJxS1NfWHpDZ0RLdS1EOW0yNC1hMVFzWExRSzg3Z245YURiVkQ1QjZ2N3Z6anRGdDlRTUEwTjdxTkdxQ1RGazBfTkxJdWZRUnQ3M0E4NA?oc=5",
+          "source": "Al Jazeera",
+          "published": "Tue, 29 Dec 2026 23:47:29 GMT"
+        },
+        {
           "title": "News - National Guard delivers at home and abroad in America’s 250th year - DVIDS",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkFwdFdCWWxrOHZ2QmFKTWZrcDBBMmg5bDliWGs0MjBLWHQ3VGx0eTl5Y2xZaHhiYjYtSm1CejZmaUItSjhxSWo2WUFhTFNadlkwNnlZeDVTdGNnQ295VzBSRER6OUY3RWNXd0Q4TFJEWDZIRV9iRkdiNXh2dTFNbUdOakp1TWk2d2VPY3VMWGlEa016alVpdThsbTI?oc=5",
           "source": "DVIDS",
           "published": "Tue, 29 Dec 2026 15:57:00 GMT"
         },
         {
-          "title": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5",
-          "source": "The Washington Post",
-          "published": "Wed, 30 Dec 2026 00:19:14 GMT"
-        },
-        {
-          "title": "Trump says ‘we’re not finished’ after U.S. strikes Cuba - NPR",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BNU5DOEw2YURxSC1URmkwdG81eWw2T3dCQlFBREJfYnpIQ0hVNUVzT0hXTjIwUmp6VUtWQ3JVYS02ckNDcFlXUzk5bG5hbXVIRVhaVng5UEtqUW1jbjFBYlNBQ3paVUgxeEZ2LV9QUWhrMm8?oc=5",
+          "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting - NPR",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5",
           "source": "NPR",
-          "published": "Mon, 28 Dec 2026 08:20:42 GMT"
-        },
-        {
-          "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat - U.S. Department of War (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRaZnQzM0gzXzhaMXEtN2dIT0JPa1pLdDFsQm9NdUZubUVOZE1EVldKWml1VGdJaS1MT0tLODU0azJ3ZVFMQmw4TF8tMlBsWDNRRWRpelZQalpYMFRzNUVkWVJPNk81NGt4aWpONVQ0ZDI4Y1pxTDIxbGY0WWhqYzV0SS0ybEZBaVJBeDFBZ1BxeHVPdUtVSE1iaVVxbE5TUlpMLUw5V0QwN0VLQjZKMEN6RHdpdlBwZFdaZHcwalc?oc=5",
-          "source": "U.S. Department of War (.gov)",
-          "published": "Mon, 28 Dec 2026 17:54:34 GMT"
-        },
-        {
-          "title": "Cuban church leaders voice fear and hope after US strikes on Havana - National Catholic Reporter",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTlI5T3hybVdjUTYyRUNIbkVuRTltaXFaNnZGclU0MEE0UTBnLXB3MTlxRGdUSFpYd0d2dFRTSEd2MUV3YU10d0J2T1dZOHBYLWVFWFQ5SjVqY0t2eUtzd1JIZlRMTDJlYjhCblo1RWsxb2N3UTRaRTVxOEZMblhhdkJ2N2RJZ1phQTJES2JnLTBUdEdDU2RTSmpvbw?oc=5",
-          "source": "National Catholic Reporter",
-          "published": "Tue, 29 Dec 2026 17:24:30 GMT"
-        },
-        {
-          "title": "Trump’s Executive Order on Birthright Citizenship, Explained - American Civil Liberties Union",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVml6MlBWNjZETnJFQnhZclkwVTlpODd0UlpVbUpOTlYzUFNhSTJ4LTBVcFBPQmRyZ3JmLWhiakRqbFJFb1liN1JoQU5WZUxnQm5DUEhJbm9tb25FZGVwMW1xXy05TUF2ZmZldmliYXNVTkhraXA0bjJHVHNPbDkzZFU3emNpY3JYZGRMZ19RLWVBUWgtWXlLTGp3?oc=5",
-          "source": "American Civil Liberties Union",
-          "published": "Sat, 26 Dec 2026 20:06:52 GMT"
+          "published": "Tue, 29 Dec 2026 11:20:54 GMT"
         }
       ]
     },
@@ -84,12 +84,6 @@
           "published": "Tue, 29 Dec 2026 16:03:13 GMT"
         },
         {
-          "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-          "source": "Reuters",
-          "published": "Tue, 29 Dec 2026 20:31:34 GMT"
-        },
-        {
           "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation - NPR",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNjNSLW9xWll1VkdKSUZBLWlOUmN4bEo0SXJpNmMtN2RpVHFZdHVZUXFfZmotZjVsVGh5bU9BNlk5ek5va0hPTEJOeEtNamljZWg4RXIzc3NnUmkwTHlXcUo4ZV9pVFpVa0lvQ3BhbFd5N2Vvem9lVGpNaw?oc=5",
           "source": "NPR",
@@ -102,16 +96,22 @@
           "published": "Mon, 28 Dec 2026 19:25:07 GMT"
         },
         {
+          "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+          "source": "Reuters",
+          "published": "Tue, 29 Dec 2026 20:31:34 GMT"
+        },
+        {
           "title": "Trump Attacks Cuba, Sparking International Backlash | World News | U.S. News - U.S. News & World Report",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FJc01ya0d3X0JHTEpBTElGNGJyaVNHSzlvMEVVTC05N1RMdGxfc2tfTW5MTVRxR2ItYmY4SnZ5bEZwSTNJMjdkNzNRQ2RKQXhHLXNkdl8yeWh3MmwxLUVfZXFxd0xya0xrMWFvNVhaa1ZwaEwxVnptRVlZVU9wMFhxVEcxTmZwc1h3YnBTWUxDWnVuamdJaEtRREpnMzlhVXFRSEZVQQ?oc=5",
           "source": "U.S. News & World Report",
           "published": "Mon, 28 Dec 2026 21:19:06 GMT"
         },
         {
-          "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint - WQOW",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbk0xM0NHTFJDRE1xSVlEYy0xVTRsejkxTGNvS3ZUM1hrMlh3b1JqeVJyRzVyOG82MndoTWdiRlN5N1M2QTM2MWlDWTJwMUUyRXBlZTdFRW5GMzhQYmpJWFplUFdMcUV6TzA0VzY4T080Wi1sZTdmc04wTk9MU0ZkTkdXR0ZzTW9LXzBhYjN1SzVVZ3pWWWdQNi1DSDNieXVteHZDX2hPR2ZLUC1QSDNGVlRzTURiVVp0ZmFRY1JKVjZ1dXlueGRudlJKVFFuclN6WXYtRHdwVEpDTmZEdmNrWHMtUE9xZ2xZTkNrSjRwWDYtdHFrTmpV?oc=5",
-          "source": "WQOW",
-          "published": "Tue, 29 Dec 2026 22:30:00 GMT"
+          "title": "In 2026, covering the forces driving world news - The Christian Science Monitor",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXlqS25lRzREUkJoWTYyREZhY2lyRXZJNHRXa3duUDYtN0NQaTNIRHp1Rk5CTVJ0ZVhzNVV5QzNaa2VhSFJ5QlVCNXdYWk5zMTZ1V1UwNnY5MVU0X2RmS1REZThUSG1BSFB1aVhTNnhaeng0aFVIQU9xREtzTHNMSTRYTkxkY2pqS3JQSg?oc=5",
+          "source": "The Christian Science Monitor",
+          "published": "Mon, 28 Dec 2026 05:00:00 GMT"
         }
       ]
     },
@@ -119,42 +119,6 @@
       "status": "ok",
       "url": "https://news.google.com/rss/search?q=Ocean%20City%20New%20Jersey%20Atlantic%20City%20South%20Jersey%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
-        {
-          "title": "Nor'easter at Jersey Shore once again leaves behind damage, as elected officials seek consistent funding - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM19waHJTSThrR1hrY1JNMGtfd0JWSUVSUWZpeWZ4cWJSZUV6Ykc1NU1aYkdQb3pyV0RyeDZMQUNmeWU0aDI1WEtRaV9pSWthZUZHYjA5MkY4Q2hyOXJVSVd5MjRORFo3LU5wbWNZVG9xaWJTQXo4cXQ0WW5KZldCc0gyRk9paUw2c3JKRkkxOVNFSHhNZElSSU1qUQ?oc=5",
-          "source": "CBS News",
-          "published": "Wed, 30 Dec 2026 00:36:51 GMT"
-        },
-        {
-          "title": "New Jersey officials urge residents to prepare for potential flooding as the Philly region braces for another nor’easter - Inquirer.com",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3R5UkZEOVBSLTk2SlMyVFZ5dERvWU9pYUFtYlJnTmFEbEM0b1RrMXVaMy1PSEp2OThodkUzM0wxbVR3NkdHVUstbWVma2dockhTXzJneWowc19EbjdQX2x0blZHMzZQbnZNMkFtZUVzTm9GYXhMLVlJNkd0S0l1RmhIV1k?oc=5",
-          "source": "Inquirer.com",
-          "published": "Sun, 27 Dec 2026 22:03:10 GMT"
-        },
-        {
-          "title": "High winds, coastal flooding batter Jersey Shore as storms continue to take toll - 6abc Philadelphia",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1NBN08yd3NsdnZ6TEVhVk9YRTFoMnRTSXllZ2tHRDdvbzhZWjFWemxiMHVId0tGTXBOOVpxdjBFTzhwV3ZvakNRZElXX2R6cFB5ZWlDdnBmWjNxVWZVMzJKdzBCOEpLNXJVVU5lOXl2WGlubUF6WTExaEkxUXUzbmZSelZqU3NjQ0poSUFkRy1adUtuQVpYSWx6WWlPa1AzbzZGOUc4VGLSAa4BQVVfeXFMT3lLT1ZjV0s2a3lBMnppMjM3U2xnVlgyQjBrVm5RWnpacjFGeks2bmFfWEhLelVIbmR2MzVKWGxLR2ktdTZqR2NzOGVJTERQeTBiODJwazVnVnY3SnRNdDlDTXZ1Z0R2eTZTWTNxTzRYTVl6cFBEcHk2cjdfNVNQcHRpRjFUQmlMcFM1b0lFdVZ6eUJ1Rl9zbkxlbzBReDkzdlBqclMxM1lGMFhyZTRB?oc=5",
-          "source": "6abc Philadelphia",
-          "published": "Mon, 28 Dec 2026 21:38:57 GMT"
-        },
-        {
-          "title": "Here we go again: Another strong coastal storm arrives Sunday night - OCNJ Daily",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNU9tUW11U2dSUFBnNTJNNzZLRVhJdEJsMkNyTTRrSVhIcXdGZ0tnV3FBUl9RWXRnVzdlMFBmVXhhMGhkbm9aY1p3TXpDbmY4U0ZqWU1TcXlFV0hTR29uS0h3VDlUYkJxUDdjTlRNc3F2MDByemttUW5rTjhmSXJ4T3VRT3BwLUp3U3ROTExhXzdWUGUzY19pSkhLSFU4MFpBV1pmdw?oc=5",
-          "source": "OCNJ Daily",
-          "published": "Sun, 27 Dec 2026 18:40:31 GMT"
-        },
-        {
-          "title": "Ocean City Urges Residents Off Roads As Flooding, Power Outages Hit - Patch",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTdkaGY3Z0JBT1JpM1JuYjU4YVE0VGpNTTdwUlJhcUJEM280bm8zNHJRR2JzWFo5UFVZSWhpTUxvRk1vU1UyZ2NNOERZVDVDaDk4S2xTVUhxNWg4TnFROXFPY09EQ1hLV1hoWXJWeHBlMldOZTRWLVJRY2VjeGpwY2FSRHRHMWtZSS1ZQ2R1WmRkaU5EM25JUFFOcUJIREnSAboBQVVfeXFMUFoxU0RKNDlXMUFOZXJIWDdVLUVZRElFN29BSFhpXy05WWtZVzIwY1FDRDhuZXllV3h2dHZ0WGhaamppUkdQczJPdWF0WjZUZG9aLVVtYTF3TDNQZGdKNl9CaVRCa2FMYWswNlZCMVRpd0hqRGJjZDFEM0FMRkNiNnEtUzI4N2NxUEhmRTFhTko0ZlZRYWZra2dmVFdocWlEbkFad2xPbFpSdjNWRktlUlNJVExIcjk2WnhR?oc=5",
-          "source": "Patch",
-          "published": "Mon, 28 Dec 2026 16:29:37 GMT"
-        },
-        {
-          "title": "Early morning fire impacts five residential buildings in Ocean City - Press of Atlantic City",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbFV3VU0tbkxOV3AydVlpZ0JTM0FuWDBTZm9RRmprdHExUWVjV3VkV21KUTM4cVc3bG9qSmYteFdEV0s0VGFKb3hILXQ3TDZfalJISlJuTXl1amxqZTZ6ZDYtU3psSmd3RkpUcmpYazN3SHM3MnpJenBVd2lkM3Q3UVJmSVhUR29kaHVoQ3ByUmRxM1lETWpj?oc=5",
-          "source": "Press of Atlantic City",
-          "published": "Sat, 26 Dec 2026 15:00:00 GMT"
-        },
         {
           "title": "South Jersey Hosts New Year’s Eve Events in Atlantic City, Ocean City and More - 95.9 The RAT",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORklVanhnanM1RlJycVBrcExySkhaTDh3djI3MWNHYm80bXF5TEUzcTBnR0hyNTNHVWZtSS1WQV9XWTlWVXd0Tm9kRmpvZWlMdGFOam9PQW9aVzVPMXRfVFdNRVpieEVHS1lwNUVTLUI5RnIyb2xLUW9EM0V3UWYtWmsyREhZUHhmR29mMUIxV3I0elppQktlQ2t0cWhiaE9ybDB2VDFDUTM?oc=5",
@@ -166,6 +130,42 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEZwTlNaSWgxb2xlNG5hNWx4MWgyMFVVR01fMUlhMjJtNXA3UXFROXJldkFiOVZFQnVVY0tBSnNxcHVLbEdVYUVycDByQzBnbEZZVjFGbXRMZk5QeVV0UlV3VlhNNDVpT215WS1xT0ttLTlXX0NjemlqdjhzV1BuNHNlZmRBNWFiVFl3aDU3N1prMmtmOFlmWNIBngFBVV95cUxNSjN2a1FybnktV25qS1VXTWtvc3NaaVpXZkgya01YT3NZck1saUJnSDhhTUdBa0Y1b2NySXkwOU4yR21SMTQyRkVEMkx1MmpVYzNSZmREbWhXNmMxZHBEblIxaERNSnBUUlFTZndIMUU2aGJWMzZTdUNJcWRGSUk2SUE0RThMb3RTU0JPcFdVYUF6TThoZ1V0ejFjTnJSUQ?oc=5",
           "source": "FOX 29 Philadelphia",
           "published": "Mon, 28 Dec 2026 22:26:59 GMT"
+        },
+        {
+          "title": "4th storm floods South Jersey streets and eats away at already eroded beaches - Press of Atlantic City",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzRiRy1WYU5lN19aMEE2RzVJQWhnZ2NQbkpMN01YZmhPaTlNMk84Nms5OUxjc1dUNG84TnhNNFhZaGFqSDk2ZUxMQkp4bUpoSksxZlowWUdLQ1dXZjlaeXRPcnpBOWd4cE00V0Zud2JXaVpNSTJrLVdtZ21yeU11bDJENklOcGN6N0x4MjhjbG9tdTlsS2JPM2JiMkRHcmx0UWc?oc=5",
+          "source": "Press of Atlantic City",
+          "published": "Mon, 28 Dec 2026 20:30:00 GMT"
+        },
+        {
+          "title": "Ocean City’s Jan. 1 Plunge Is Free, but the 5K Now Costs $40 - https://deeparrival.com/",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXRLeFAwbUZKNFEtVW9rNzNHQ2REWjNTbXFNNG0ybGNVUF9NZTFab1ZTdGlIWUxWWkhYT3dOc1REVWVPUzlJSUdMVFlTZEdwcXdOd09DRHpCU2JVT3gzcHpBSmlQVzdKU1VjcWctejJvc2Z6S0l2VGNDd01BcE9rT2dTcldSN01Ec0VtcEI2bm5wWFU?oc=5",
+          "source": "https://deeparrival.com/",
+          "published": "Wed, 30 Dec 2026 00:32:13 GMT"
+        },
+        {
+          "title": "Here we go again: Another strong coastal storm arrives Sunday night - OCNJ Daily",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNU9tUW11U2dSUFBnNTJNNzZLRVhJdEJsMkNyTTRrSVhIcXdGZ0tnV3FBUl9RWXRnVzdlMFBmVXhhMGhkbm9aY1p3TXpDbmY4U0ZqWU1TcXlFV0hTR29uS0h3VDlUYkJxUDdjTlRNc3F2MDByemttUW5rTjhmSXJ4T3VRT3BwLUp3U3ROTExhXzdWUGUzY19pSkhLSFU4MFpBV1pmdw?oc=5",
+          "source": "OCNJ Daily",
+          "published": "Sun, 27 Dec 2026 18:40:31 GMT"
+        },
+        {
+          "title": "New Jersey Toll and Transit Fare Hikes in 2027 Make Commuting Costlier - WDHA FM",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajB3TVZzS1JWTENVU1NBaGtTVklXQlBTTVYyVzZFNUFIb2RtelJuV19tZS1Nb3FnSEFua0ZpOFd0dzBwNzNFWGFMUGJTV0RybnhTVjZJREtaX0w0TkRhYmRMdTB6YVFwdWZkUGVYQzFYLUN2bERJMXNkTllTNUhHdjNfb1Jadjh4VklHeDFMSElxemNxNU9Ia2lpVy1TalZiRUVN?oc=5",
+          "source": "WDHA FM",
+          "published": "Tue, 29 Dec 2026 21:25:15 GMT"
+        },
+        {
+          "title": "New Jersey officials urge residents to prepare for potential flooding as the Philly region braces for another nor’easter - Inquirer.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3R5UkZEOVBSLTk2SlMyVFZ5dERvWU9pYUFtYlJnTmFEbEM0b1RrMXVaMy1PSEp2OThodkUzM0wxbVR3NkdHVUstbWVma2dockhTXzJneWowc19EbjdQX2x0blZHMzZQbnZNMkFtZUVzTm9GYXhMLVlJNkd0S0l1RmhIV1k?oc=5",
+          "source": "Inquirer.com",
+          "published": "Sun, 27 Dec 2026 22:03:10 GMT"
+        },
+        {
+          "title": "Celebrate New Year's Eve at a variety of South Jersey events - Courier-Post",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeElwcm1JVG8wZ0JoWFVBb2gxbGtzaDFET2JHZ3gxRlNpcTNiTDZYay10UElvTWZFT3pEUmhpd0piZmYwVktWZmlnLXBaZlNSQ09FaXo5eWR2bWhFMEd6eFhsVlZ1WGExczJvVEJFOVBYM2pWU2wzRGZkZVNqR2VMdU9lQUtCa3piejVsRU14eklUSDZqbkZjU1FuMWpMOEkxWXZhbllhR0FPY2RzUXBNU0E0UzY5N0F3eGZNOUZ5WUVQZHJRUjJTTnJGYzliOWZtMnlTejFockx1dFU4aFoxWlZrYlQ5bW9FRDZSOVREOG9oTDRSR1FLWHhfa0lTQU9jVTdQcjl3R0ZnZm1IX1BNM3g5TkM4V1FmbFRNSm5R?oc=5",
+          "source": "Courier-Post",
+          "published": "Mon, 28 Dec 2026 09:50:00 GMT"
         }
       ]
     },
@@ -279,25 +279,25 @@
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 34,
+    "earthquakes_24h_m25_count": 37,
     "largest_earthquake_magnitude": 5.3,
     "largest_earthquake_place": "48 km E of ‘Ohonua, Tonga",
     "local_nws_alert_count": 0,
-    "noaa_space_weather_notice_count": 69,
+    "noaa_space_weather_notice_count": 71,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 9.2,
-    "significant_wave_height_m": 0.88,
-    "wind_wave_height_m": 0.0
+    "ocean_surface_temperature_c": 9.1,
+    "significant_wave_height_m": 0.8,
+    "wind_wave_height_m": 0.18
   },
   "environmental_health": {
-    "us_aqi": 26,
-    "european_aqi": 19,
-    "pm2_5": 4.7,
-    "pm10": 5.1,
-    "ozone": 52.0,
-    "nitrogen_dioxide": 8.8,
+    "us_aqi": 22,
+    "european_aqi": 22,
+    "pm2_5": 5.9,
+    "pm10": 6.6,
+    "ozone": 51.0,
+    "nitrogen_dioxide": 11.6,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
