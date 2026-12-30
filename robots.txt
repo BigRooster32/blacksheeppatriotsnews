@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bigrooster32.github.io/blacksheeppatriotsnews/sitemap.xml
