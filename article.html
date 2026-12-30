@@ -112,5 +112,30 @@ body{margin:0;background:#080d18;color:#eef3fb;font-family:Arial,sans-serif}
  }
 })();
 </script>
+
+<!-- BSPM GA4 engagement events -->
+<script>
+(function(){
+  if (window.__bspmGa4ClicksBound) return;
+  window.__bspmGa4ClicksBound = true;
+  document.addEventListener('click', function(event) {
+    const link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (!link || typeof window.gtag !== 'function') return;
+    const url = link.href || '';
+    const text = (link.innerText || link.getAttribute('aria-label') || link.title || '').trim().slice(0,120);
+    const lower = (url + ' ' + text).toLowerCase();
+    let eventName = 'bspm_outbound_click';
+    if (/amazon\\.|barnesandnoble|9798168321730|32 dollars|rooster code/.test(lower)) eventName = 'book_retailer_click';
+    else if (/buttondown|newsletter|subscribe|weekly brief/.test(lower)) eventName = 'newsletter_click';
+    else if (/spotify|youtube|youtu\\.be|\\.mp4|video studio|media/.test(lower)) eventName = 'media_click';
+    window.gtag('event', eventName, {
+      link_url: url,
+      link_text: text,
+      page_path: location.pathname + location.search,
+      transport_type: 'beacon'
+    });
+  }, {capture:true, passive:true});
+})();
+</script>
 </body>
 </html>
