@@ -73,6 +73,7 @@ footer{text-align:center;padding:24px;color:#c8d4ed;font-size:11px;letter-spacin
 <footer>BLACK SHEEP PATRIOT MEDIA • INDEPENDENTLY OWNED &amp; OPERATED • STURDY WE UP</footer>
 <script src="assets/new-year-flyby.js?v=1" defer></script>
 
+
 <!-- BSPM GA4 engagement events -->
 <script>
 (function(){
@@ -85,16 +86,12 @@ footer{text-align:center;padding:24px;color:#c8d4ed;font-size:11px;letter-spacin
     const text = (link.innerText || link.getAttribute('aria-label') || link.title || '').trim().slice(0,120);
     const lower = (url + ' ' + text).toLowerCase();
     let eventName = 'bspm_outbound_click';
-    if (/amazon\\.|barnesandnoble|9798168321730|32 dollars|rooster code/.test(lower)) eventName = 'book_retailer_click';
-    else if (/buttondown|newsletter|subscribe|weekly brief/.test(lower)) eventName = 'newsletter_click';
-    else if (/spotify|youtube|youtu\\.be|\\.mp4|video studio|media/.test(lower)) eventName = 'media_click';
-    window.gtag('event', eventName, {
-      link_url: url,
-      link_text: text,
-      page_path: location.pathname + location.search,
-      transport_type: 'beacon'
-    });
+    if (lower.includes('amazon.') || lower.includes('barnesandnoble') || lower.includes('9798168321730') || lower.includes('32 dollars') || lower.includes('rooster code')) eventName = 'book_retailer_click';
+    else if (lower.includes('buttondown') || lower.includes('newsletter') || lower.includes('subscribe') || lower.includes('weekly brief')) eventName = 'newsletter_click';
+    else if (lower.includes('spotify') || lower.includes('youtube') || lower.includes('youtu.be') || lower.includes('.mp4') || lower.includes('video studio') || lower.includes('media')) eventName = 'media_click';
+    window.gtag('event', eventName, {link_url:url, link_text:text, page_path:location.pathname + location.search, transport_type:'beacon'});
   }, {capture:true, passive:true});
 })();
 </script>
+
 </body></html>
