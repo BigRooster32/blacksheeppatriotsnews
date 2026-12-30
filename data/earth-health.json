@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:11:52Z",
+  "generated_at": "2026-12-30T22:10:29Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,16 +12,34 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Rep. Castro challenges Trump’s claim that Cuba posed a threat to U.S. national security - Texas Public Radio | TPR",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQzllbVB1OEZ0Z25xOEZrR21IUG44Y19VNFVkeVFLOVFyVGxENXVMQnZydjBiN0kxNlVWNnlHelJORkNqVTJ4aC1uc1pJMWJoMlpmdmJvbUctRDlkZV92X0lLa3RqX2ZKODM0SDRKY0w1NDY3ZURWSHpFWi16LUpzWXd1UmlwamlhN3NmaWdueTZvSnY1RklhemNEeV9LUVl5QTJRSmhXUmZ3N0hzTE5BWVFSS08xU2dSVE9KcEN5QThLTjB3WlAyVHR5WDM0cWo1?oc=5",
-          "source": "Texas Public Radio | TPR",
-          "published": "Tue, 29 Dec 2026 23:31:55 GMT"
+          "title": "Trump formally notifies Congress of U.S. military strikes in Cuba - NBC4 Washington",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalE1SWVYS2g0MDhMSUNuWkQxXzUyMlVfWTZmd2V6VXlKLW0xSV9LUWlaSjh0ay1SczZWcjhRbEZhQi12YUZNUVd0WlJyNktBcjBnRHpUajdtbHc2NXlTdU5ZZVlrVkVfZ3Z3bjg4MmQtS3lNeHdTRm8ySDBxeEV1TXUyeTZTalQ1WDVldnk2bDNfdWt3Q3Yzdk4xbnNQVlZzbllnOENISUlVaXdpSF92U2g5azUwcFnSAb8BQVVfeXFMTnh1OWNjYXdtZkJlbEpnRWVlT0w4R1FtZUNVeW54NWZsWElqcWpLaGxNYTlRa0RzaHNBTnVGSFkyMExYYnpwWllsUnRBQXZyeG9GTzhnbDhmT2M3UzdFX1FaTEFCZmd1Yzl5YVJxTWFSaWhZWjRRS1RMME13MEFYaTd2VEFfQ2pINjF0OUd4XzhQNUstQ292ZHJ0OVdlYlhBNWRtREJXMEJPakduNkowMkVtVmtrcHhsaTA3WGZ4MjA?oc=5",
+          "source": "NBC4 Washington",
+          "published": "Wed, 30 Dec 2026 20:57:40 GMT"
         },
         {
           "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
           "source": "The Washington Post",
-          "published": "Wed, 30 Dec 2026 16:02:05 GMT"
+          "published": "Wed, 30 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "title": "News - Arizona Army National Guard Soldiers Excel in Wildland Fire Training - DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVBpblZYcU9HZDBTcUN3UG1tV1Z3RmxmVDlMVEJ5WGhuQ0hLWVhLaTduVE5sUUdLblkzckxIdk1WN05ZVWIyaUlmMFNaVUdGWmdQY2otNFdOcnZUTVlCX3ZDQkdHUWtQcXlEb1JrMEliT3luMi1PWlhZTUJxU2JrMVptMjFzVDBVZlhNcVJUSThvdi1LblRFc0w1OEtRczNUMm03UQ?oc=5",
+          "source": "DVIDS",
+          "published": "Wed, 30 Dec 2026 18:22:00 GMT"
+        },
+        {
+          "title": "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "Wed, 30 Dec 2026 19:17:05 GMT"
+        },
+        {
+          "title": "Strikes raise questions on Cuba threat intelligence, draw UN criticism and fears - KOKI FOX 23",
+          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPTWgzVWVmM2xldjVCYkFmZWpfVFBOZ3hoa015U3AtVVF0VGFTS010dnkwM0JTTFlCTHlxODBGSkp5ODFxNjJYQ0NzcWd5YmtEQ1RpMXp4X01nOFIyUFlOT0FnUC1EMmpEWDBqcmp3Ui02OWU2WWhpMnppNnRWOVMxSzhCWG42eTB3cDc4eWdaSDZ1VGpOZlQtdDlzT1ZNV3pKc2IzSDFhREhIYl9CY2xLY0ZqOVI4WDN3cmZhVm85YXRVTGJiWEhSZXZ5NzU0T3E4WDhVY0I0R0JScUs0RmNzU192VV83eGt3THVEekd0czNNTGE3b1B3bXBUblFDRmZhRm5rNDc2NURqUllHSUlER3JpSVdyMlF4ZlpCOTRlVHYyczd2c0MxQmEtbWMycS1RSi1PTWZnUkJBUjQzWFNpUmtacXVRNVRJYlQ4OHVHRjhxSlNqX0JxNGtmZXVNTW5L?oc=5",
+          "source": "KOKI FOX 23",
+          "published": "Wed, 30 Dec 2026 19:41:29 GMT"
         },
         {
           "title": "Pope Leo XIV urges U.S.-Cuba dialogue following strikes - EWTN News",
@@ -30,34 +48,16 @@
           "published": "Wed, 30 Dec 2026 09:39:00 GMT"
         },
         {
-          "title": "VOTE: Should the United States help liberate Cuba? - The National Desk",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeHlaNURTYVhnaXlqYzZkNzJ4Njd5cWFKX0t1WUJzdjVyc0d3MHBFZXBsWnY3ZVdBb2kxTkxPRTdickVJZ3NqWW91Z2tXdVpHMVEtRnJtQkxDQ2F6NEktQkVzQUZGVXd2RXdUNDF5TmhGM24ydmFWNE5ETENRc2ZpQnRoMHhjdkczaFZoTmg4Ti1XY2NTTkVWWnRjdVY1NHJEZVJydzEtaXlrOUY1ZElYaWpPX25tSEtJMTAwNXM0Y3I2dDByZ0ZqS0kwSE8wbTl1bzNnNlVYSXJRdDV6X0xyTGJNc2NLSHVKRWhRZW5iYlNhY0lxdVFXcmZwQzhPUGw2NUZhcUk5OVQ4RzJmYlRUMnAzZ3dGYWUwZ2J2Um8xZFhUb001Vy1ETTZqblZ3WE45Z0hKZy0yNnFuUjZ5VExCWWZtSngzZ3ZId0JUWA?oc=5",
-          "source": "The National Desk",
-          "published": "Wed, 30 Dec 2026 14:15:58 GMT"
+          "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+          "source": "The New York Times",
+          "published": "Wed, 30 Dec 2026 07:37:31 GMT"
         },
         {
-          "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat - U.S. Department of War (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRaZnQzM0gzXzhaMXEtN2dIT0JPa1pLdDFsQm9NdUZubUVOZE1EVldKWml1VGdJaS1MT0tLODU0azJ3ZVFMQmw4TF8tMlBsWDNRRWRpelZQalpYMFRzNUVkWVJPNk81NGt4aWpONVQ0ZDI4Y1pxTDIxbGY0WWhqYzV0SS0ybEZBaVJBeDFBZ1BxeHVPdUtVSE1iaVVxbE5TUlpMLUw5V0QwN0VLQjZKMEN6RHdpdlBwZFdaZHcwalc?oc=5",
-          "source": "U.S. Department of War (.gov)",
-          "published": "Mon, 28 Dec 2026 17:54:34 GMT"
-        },
-        {
-          "title": "Trump says ‘we’re not finished’ after U.S. strikes Cuba - NPR",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BNU5DOEw2YURxSC1URmkwdG81eWw2T3dCQlFBREJfYnpIQ0hVNUVzT0hXTjIwUmp6VUtWQ3JVYS02ckNDcFlXUzk5bG5hbXVIRVhaVng5UEtqUW1jbjFBYlNBQ3paVUgxeEZ2LV9QUWhrMm8?oc=5",
-          "source": "NPR",
-          "published": "Mon, 28 Dec 2026 08:20:42 GMT"
-        },
-        {
-          "title": "What we know about the U.S. military strike on Cuba - PBS",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZE5kNVg5VnhJYVViM3hUR1BCcjBrcTFaaHpUZnliNU92TVdkX0dnQUU3MWNfUFNJU2E0WUo5YkpGOHJOU3A0RXVqOEI2UDgtanhfTFdORlk4OWlROExUY2hRQTdxNXF1VVNSd3E0VXQwVC03MDBmTnoxQVJGUHpTRVZ5RF9VSnRaR2k4Z2xB?oc=5",
-          "source": "PBS",
-          "published": "Mon, 28 Dec 2026 18:36:25 GMT"
-        },
-        {
-          "title": "Seattle Reign FC Acquires U.S. Women’s National Team Forward Michelle Cooper from Kansas City Current - Seattle Reign FC",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWxLcGlWU0tzNUROT2FyN3BvVXJUWnpORXBfRHp5XzdRbGZzTXJkWGhRaEpKMklFUm52Y1ZZWURXV1Nna3RrTmtKMm84UmdkaDAzY1UzYzdxS003bUFFdGxTRzIyRDFwdVQ5bVJyUi02R3VPejhBMk9VTFo1RWs5WlU3QnhDTUhJenZNSUdPZmFaeEhBa2NFQi1QdHhwd0hTMTc2MXJXRHRKZnJXVmdPRTF1NG1HQzFpSkhINlNUa09kMzdhdVE?oc=5",
-          "source": "Seattle Reign FC",
-          "published": "Tue, 29 Dec 2026 17:59:22 GMT"
+          "title": "Judge blocks Trump closure of NSF division funding 'woke' social sciences - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnBxUlp2aUF5dTBoUF95VWViVE1sYnNuSGJRdEZ5RW5BeWVlRTlUMUc2VVIzN1MwTEZfdFE3OTEyb2l2YjVMRlRKYnFHNTRKT0NjUllseUEzZGplX1BmSEhLZ0xVRFhDQjV4VlE4bGw2QThuLWhkcFdXdlFPbG1kYVA2MjZLTFFvSEZMSjFNMUE2QjNWRXBORTFtOXdTYnVLOThPQXhDRWtFOGNOblJlRk1MYm82Q2E1V1JjR05BbjZwUQ?oc=5",
+          "source": "Reuters",
+          "published": "Wed, 30 Dec 2026 17:10:21 GMT"
         }
       ]
     },
@@ -65,6 +65,12 @@
       "status": "ok",
       "url": "https://news.google.com/rss/search?q=world%20news%20international&hl=en-US&gl=US&ceid=US:en",
       "items": [
+        {
+          "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3Q2RmRtWkVPZExmTzJWTGlxQ1FNN2o0MXFuT3hkX0JOdGs2dnJfeV96aVBzWXk5Z01EZ0FUYnJTYWRyQmZmZ1BxVVI4TElhdFhHS1FRN1FvQ0dFWU04c2M0MElWNUJlUkhnbGd6Y3E3TjdvdVFhai1oYjhlcVBpRi1CeFh4NERVVEdTbnlaUnZXQQ?oc=5",
+          "source": "Time Magazine",
+          "published": "Wed, 30 Dec 2026 16:26:10 GMT"
+        },
         {
           "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
@@ -78,22 +84,10 @@
           "published": "Mon, 28 Dec 2026 15:00:24 GMT"
         },
         {
-          "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkl4Q0VOQkhfZVpTWlp1WERudS1fUngzbUpTck5FOFVJYVlGRkNIRHkyMDVfdmVrRkZEVFRMRF9yeTNHSWZFMGFERHFxNmd0N0czSGtwcXFWaVA1UDhmMTI1czl0cklfTkNpd3pVT0lFeTFjR284QWNDaDhVOXRZV1VadGdWTlZzSlJzUVZ1Q25rdHNCN3FjTW5xTnJfR1o2Qjd5RjFIdnFsSlNZeWk5VUZOZ2ZlVzJoQkNXaUUtOEptYWdkNUZWRUdn?oc=5",
-          "source": "Time Magazine",
-          "published": "Tue, 29 Dec 2026 17:03:07 GMT"
-        },
-        {
           "title": "World reacts to US military attack on Cuba - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0F0SGFSWlJhN0Fjd1llTlVjM2xaa0ZKRm9NWWtSdmRXNm9hSEpsT3pKbVJKLU1ESUFzWGl3QjAyeUVtUzVrVjFwWk5IQ3NxT2hvdTJFcDBRZWh6YllUUjc2bVV4ZDIxelRabVVOdVdxZnprSTZnUzVFVmtnNkRoYTUtQnBGYzNnd09wdtIBkgFBVV95cUxQNFhNZi1VWjVIUEE3X1lab2lFdFlTakpjcWR0SXVzX2JYZDZOdVNEcHE5Sk9UU3c3VG9sQndUVkthcmxQZUZfQy11VFZ6bkhYT2pLTTYtWERfT1FqZExKYmkwQ0dBQnBJMFlFTXdQLWoxbUJBMjFEUXljLXJnUHJPRjVTVmZKVjF3b0c5Vm4xOXN2dw?oc=5",
           "source": "Al Jazeera",
           "published": "Mon, 28 Dec 2026 19:25:07 GMT"
-        },
-        {
-          "title": "Here's why experts say the U.S. attack on Cuba violates international law - PBS",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1Rsdl9rakt0eXc2MC0tMlJ0YmJ0Y1c1RGJvSnR2Q0VmLU50a3ZYOWJBVThHd3R3cHdXaUdCZ21qR2xnV3VGVEhnSGRoc0pLTUpiMDk3V2xRWnhXTTlGOHJ0TE4xRUUwRUtPVkN2NEM5SEc3SWN3MFNtcnNjR3p3Snp4R0t5TVZSRzVaTGhaeWs0U1BabldlbUV5a0JXYkhhRXVRZS1MRlhFUQ?oc=5",
-          "source": "PBS",
-          "published": "Mon, 28 Dec 2026 15:51:17 GMT"
         },
         {
           "title": "Trump Attacks Cuba, Sparking International Backlash | World News | U.S. News - U.S. News & World Report",
@@ -102,16 +96,22 @@
           "published": "Mon, 28 Dec 2026 21:19:06 GMT"
         },
         {
+          "title": "Here's why experts say the U.S. attack on Cuba violates international law - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1Rsdl9rakt0eXc2MC0tMlJ0YmJ0Y1c1RGJvSnR2Q0VmLU50a3ZYOWJBVThHd3R3cHdXaUdCZ21qR2xnV3VGVEhnSGRoc0pLTUpiMDk3V2xRWnhXTTlGOHJ0TE4xRUUwRUtPVkN2NEM5SEc3SWN3MFNtcnNjR3p3Snp4R0t5TVZSRzVaTGhaeWs0U1BabldlbUV5a0JXYkhhRXVRZS1MRlhFUQ?oc=5",
+          "source": "PBS",
+          "published": "Mon, 28 Dec 2026 15:51:17 GMT"
+        },
+        {
           "title": "World Congress of the International Federation of Otorhinolaryngological Societies Reinforces International Miller School of Medicine Otolaryngology Leadership - University of Miami",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sZmdJUC1sazFJeGpiWkZqVjlGejZlcUprenczbWpVcDVieVRZVEljbUdVZDV5V0ppeHA2dWtSSVBiMjdGem12VG1SeUVMMVhxMEdRVlNzTkgyTThpNmVkZmpPQ051U1BnQkgzS2RKdUc0c19o?oc=5",
           "source": "University of Miami",
           "published": "Tue, 29 Dec 2026 14:44:14 GMT"
         },
         {
-          "title": "World reacts to US military strikes on Cuba - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-          "source": "Reuters",
-          "published": "Mon, 28 Dec 2026 14:22:16 GMT"
+          "title": "In 2026, covering the forces driving world news - The Christian Science Monitor",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXlqS25lRzREUkJoWTYyREZhY2lyRXZJNHRXa3duUDYtN0NQaTNIRHp1Rk5CTVJ0ZVhzNVV5QzNaa2VhSFJ5QlVCNXdYWk5zMTZ1V1UwNnY5MVU0X2RmS1REZThUSG1BSFB1aVhTNnhaeng0aFVIQU9xREtzTHNMSTRYTkxkY2pqS3JQSg?oc=5",
+          "source": "The Christian Science Monitor",
+          "published": "Mon, 28 Dec 2026 05:00:00 GMT"
         }
       ]
     },
@@ -126,16 +126,10 @@
           "published": "Mon, 28 Dec 2026 22:26:59 GMT"
         },
         {
-          "title": "South Jersey Hosts New Year’s Eve Events in Atlantic City, Ocean City and More - 95.9 The RAT",
+          "title": "South Jersey Hosts New Year’s Eve Events in Atlantic City, Ocean City and More - 95.9 The Rat",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORklVanhnanM1RlJycVBrcExySkhaTDh3djI3MWNHYm80bXF5TEUzcTBnR0hyNTNHVWZtSS1WQV9XWTlWVXd0Tm9kRmpvZWlMdGFOam9PQW9aVzVPMXRfVFdNRVpieEVHS1lwNUVTLUI5RnIyb2xLUW9EM0V3UWYtWmsyREhZUHhmR29mMUIxV3I0elppQktlQ2t0cWhiaE9ybDB2VDFDUTM?oc=5",
-          "source": "95.9 The RAT",
+          "source": "95.9 The Rat",
           "published": "Tue, 29 Dec 2026 20:26:34 GMT"
-        },
-        {
-          "title": "Don’t Laugh: New Jersey & Disney World Have Much In Common - WPG Talk Radio 95.5 FM",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMXJDZ1B5Vlk0cFRPUWRRSS1fMVJqeGo4eDItOXRWSTYyWHJVVkJud0wzUl9Wa3RMTkNWdW54ZUxWZEJvblNlaTZHekx4MTZpa1FpTmJHWF9ScUhrZ3N0RVdqazNGVjZMdEQyd3pVTE44UQ?oc=5",
-          "source": "WPG Talk Radio 95.5 FM",
-          "published": "Wed, 30 Dec 2026 13:17:43 GMT"
         },
         {
           "title": "4th storm floods South Jersey streets and eats away at already eroded beaches - Press of Atlantic City",
@@ -144,10 +138,10 @@
           "published": "Mon, 28 Dec 2026 20:30:00 GMT"
         },
         {
-          "title": "Ocean City’s Jan. 1 Plunge Is Free, but the 5K Now Costs $40 - https://deeparrival.com/",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXRLeFAwbUZKNFEtVW9rNzNHQ2REWjNTbXFNNG0ybGNVUF9NZTFab1ZTdGlIWUxWWkhYT3dOc1REVWVPUzlJSUdMVFlTZEdwcXdOd09DRHpCU2JVT3gzcHpBSmlQVzdKU1VjcWctejJvc2Z6S0l2VGNDd01BcE9rT2dTcldSN01Ec0VtcEI2bm5wWFU?oc=5",
-          "source": "https://deeparrival.com/",
-          "published": "Wed, 30 Dec 2026 00:32:13 GMT"
+          "title": "Don’t Laugh: New Jersey & Disney World Have Much In Common - WPG Talk Radio 95.5 FM",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMXJDZ1B5Vlk0cFRPUWRRSS1fMVJqeGo4eDItOXRWSTYyWHJVVkJud0wzUl9Wa3RMTkNWdW54ZUxWZEJvblNlaTZHekx4MTZpa1FpTmJHWF9ScUhrZ3N0RVdqazNGVjZMdEQyd3pVTE44UQ?oc=5",
+          "source": "WPG Talk Radio 95.5 FM",
+          "published": "Wed, 30 Dec 2026 13:17:43 GMT"
         },
         {
           "title": "Here we go again: Another strong coastal storm arrives Sunday night - OCNJ Daily",
@@ -160,6 +154,12 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3R5UkZEOVBSLTk2SlMyVFZ5dERvWU9pYUFtYlJnTmFEbEM0b1RrMXVaMy1PSEp2OThodkUzM0wxbVR3NkdHVUstbWVma2dockhTXzJneWowc19EbjdQX2x0blZHMzZQbnZNMkFtZUVzTm9GYXhMLVlJNkd0S0l1RmhIV1k?oc=5",
           "source": "Inquirer.com",
           "published": "Sun, 27 Dec 2026 22:03:10 GMT"
+        },
+        {
+          "title": "Ocean City’s Jan. 1 Plunge Is Free, but the 5K Now Costs $40 - https://deeparrival.com/",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXRLeFAwbUZKNFEtVW9rNzNHQ2REWjNTbXFNNG0ybGNVUF9NZTFab1ZTdGlIWUxWWkhYT3dOc1REVWVPUzlJSUdMVFlTZEdwcXdOd09DRHpCU2JVT3gzcHpBSmlQVzdKU1VjcWctejJvc2Z6S0l2VGNDd01BcE9rT2dTcldSN01Ec0VtcEI2bm5wWFU?oc=5",
+          "source": "https://deeparrival.com/",
+          "published": "Wed, 30 Dec 2026 00:32:13 GMT"
         },
         {
           "title": "Celebrate New Year's Eve at a variety of South Jersey events - Courier-Post",
@@ -252,6 +252,12 @@
           "published": "Tue, 22 Dec 2026 18:16:19 GMT"
         },
         {
+          "title": "Doctors say no cause for major concern after CDC issues mpox health advisory - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzRyZ1dHNXNaVkN1VEJBRi1HbWZZU2pERy1mX3lJcWJsZGNablQ1REhFMGtsR3BkU05XN2pGRFBEWW44eHM4WDdPU2NNbkhlS28tSW1fRW1fN2xNNHotdWNkcDhxWTJrR1l0M1JzYU5hWUdzQkYyR2NiT1dvNFVLN3p5RG9oYlVOSHJpWWlNUzZZTVhZWUZ2UGVpc9IBoAFBVV95cUxNeEl3UGRNN0xKSjRkaWNhQjVOcTNpWkZ4Ukg3TEFwcWRTYnJ5S0JnZnM1amlaYU5leWJjZUJJbUl0TzhSM2lzMlhiQnJSS3N5U3Y4VDJZQUdtZXBfQk53OEJYTG9ValJyeDlGRHVGeU9IeEVCOU9rUGhZNEszWkRhbzVzazVCeHpzeEtoUDB6WlRtWU1kUGFoMXhnczlZT0JB?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "Wed, 23 Dec 2026 21:22:41 GMT"
+        },
+        {
           "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
           "source": "STAT",
@@ -264,12 +270,6 @@
           "published": "Fri, 04 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "CDC warns of increasing spread of newer monkeypox subclade in US - Santa Clarita Valley Signal",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUNzZVpoVVhBbkNoVEhHalZQZkNkZGxTNmRpeExUcWlqZWxmenVnbllBazVUWGpwaEs4ZGhoVmxhUjBteEZMTTItZk04WEhxaEluZWxlQWdUbEdyNWoyWGZpZkg2RVJRU3BpdXU1VUQ2TzFvWXlEUk83elFuVGhPa3F3V0RtVTVDVDlxd2VhT044MWNuNkk4U2lWYw?oc=5",
-          "source": "Santa Clarita Valley Signal",
-          "published": "Mon, 28 Dec 2026 02:38:24 GMT"
-        },
-        {
           "title": "What Gives Me Hope About the Future of Public Health in the U.S. - Time Magazine",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcl82dHVJWk1BYkVLWWF6OGtiSEpmdFpFQjJpV2xPcEE4UU1NR0hiU1ZWc0xQdzE0TDhRLU5mVm1pRllfQTUtay03MFBieEVZX0Q0MWpUUk1vSkVrN211OE1zWnNoUzVhbEVsbTBJbDlidjZlYnBIc2VvaDJKNi03dTBOZTBZZw?oc=5",
           "source": "Time Magazine",
@@ -279,25 +279,25 @@
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 32,
+    "earthquakes_24h_m25_count": 62,
     "largest_earthquake_magnitude": 6,
     "largest_earthquake_place": "50 km WNW of San Antonio de los Cobres, Argentina",
     "local_nws_alert_count": 0,
-    "noaa_space_weather_notice_count": 72,
+    "noaa_space_weather_notice_count": 78,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 9.2,
-    "significant_wave_height_m": 0.76,
-    "wind_wave_height_m": 0.4
+    "ocean_surface_temperature_c": 9.1,
+    "significant_wave_height_m": 0.68,
+    "wind_wave_height_m": 0.24
   },
   "environmental_health": {
-    "us_aqi": 33,
-    "european_aqi": 23,
-    "pm2_5": 3.9,
-    "pm10": 4.7,
-    "ozone": 66.0,
-    "nitrogen_dioxide": 5.9,
+    "us_aqi": 43,
+    "european_aqi": 25,
+    "pm2_5": 5.7,
+    "pm10": 7.3,
+    "ozone": 70.0,
+    "nitrogen_dioxide": 6.4,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
