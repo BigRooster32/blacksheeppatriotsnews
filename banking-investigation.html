@@ -173,6 +173,7 @@ body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opac
 <p>National aggregates cannot identify the individual institutions responsible for a particular change. Consent orders may be entered without admission or denial. Suspected activity is not proof of criminal conduct. A regulatory order is not proof of insolvency. A named person should not be described as having committed a crime without a verified criminal disposition. Figures from the FDIC and Federal Reserve may differ because their reporting populations, definitions, adjustments, and dates are not identical. They are presented separately and should not be combined as though they represent one balance sheet.</p>
 <p>Black Sheep Patriot Media welcomes documented corrections and substantive responses from institutions or individuals discussed in this report.</p><p><strong>Research cutoff: December 21, 2026.</strong></p>
 </article></main>
+
 <!-- BSPM GA4 engagement events -->
 <script>
 (function(){
@@ -185,16 +186,12 @@ body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opac
     const text = (link.innerText || link.getAttribute('aria-label') || link.title || '').trim().slice(0,120);
     const lower = (url + ' ' + text).toLowerCase();
     let eventName = 'bspm_outbound_click';
-    if (/amazon\\.|barnesandnoble|9798168321730|32 dollars|rooster code/.test(lower)) eventName = 'book_retailer_click';
-    else if (/buttondown|newsletter|subscribe|weekly brief/.test(lower)) eventName = 'newsletter_click';
-    else if (/spotify|youtube|youtu\\.be|\\.mp4|video studio|media/.test(lower)) eventName = 'media_click';
-    window.gtag('event', eventName, {
-      link_url: url,
-      link_text: text,
-      page_path: location.pathname + location.search,
-      transport_type: 'beacon'
-    });
+    if (lower.includes('amazon.') || lower.includes('barnesandnoble') || lower.includes('9798168321730') || lower.includes('32 dollars') || lower.includes('rooster code')) eventName = 'book_retailer_click';
+    else if (lower.includes('buttondown') || lower.includes('newsletter') || lower.includes('subscribe') || lower.includes('weekly brief')) eventName = 'newsletter_click';
+    else if (lower.includes('spotify') || lower.includes('youtube') || lower.includes('youtu.be') || lower.includes('.mp4') || lower.includes('video studio') || lower.includes('media')) eventName = 'media_click';
+    window.gtag('event', eventName, {link_url:url, link_text:text, page_path:location.pathname + location.search, transport_type:'beacon'});
   }, {capture:true, passive:true});
 })();
 </script>
+
 </body></html>
