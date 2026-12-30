@@ -34,4 +34,29 @@
 <section class="panel"><h2>How to read this site</h2><h3>Live feeds and data boards</h3><p>Automated feeds are snapshots from external publishers and public data providers. Each feed's own timestamp and availability status matter. A successful page load does not mean every source has refreshed at the same moment.</p><h3>Investigations and analysis</h3><p>Investigative articles may combine public records, datasets, interviews, and analysis. Readers should consult the linked source board and the research cutoff stated in the article.</p><h3>Archives</h3><p>Historical briefings and seasonal features are retained for reference. Their original dates remain part of the record; archived information should not be treated as current guidance.</p></section>
 <section class="panel"><h2>Independence and mission</h2><p>Black Sheep Patriot Media is independently owned and operated. The editorial mission is to report with local roots, a wider lens, and accountability to readers. Our brand phrase is <strong>Sturdy We UP.</strong></p></section>
 <footer class="foot">Black Sheep Patriot Media • Editorial Standards • <a href="index.html">Home</a> • <a href="https://x.com/Bigrooster32" target="_blank" rel="noopener noreferrer">@Bigrooster32</a></footer>
-</main></body></html>
+</main>
+<!-- BSPM GA4 engagement events -->
+<script>
+(function(){
+  if (window.__bspmGa4ClicksBound) return;
+  window.__bspmGa4ClicksBound = true;
+  document.addEventListener('click', function(event) {
+    const link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+    if (!link || typeof window.gtag !== 'function') return;
+    const url = link.href || '';
+    const text = (link.innerText || link.getAttribute('aria-label') || link.title || '').trim().slice(0,120);
+    const lower = (url + ' ' + text).toLowerCase();
+    let eventName = 'bspm_outbound_click';
+    if (/amazon\\.|barnesandnoble|9798168321730|32 dollars|rooster code/.test(lower)) eventName = 'book_retailer_click';
+    else if (/buttondown|newsletter|subscribe|weekly brief/.test(lower)) eventName = 'newsletter_click';
+    else if (/spotify|youtube|youtu\\.be|\\.mp4|video studio|media/.test(lower)) eventName = 'media_click';
+    window.gtag('event', eventName, {
+      link_url: url,
+      link_text: text,
+      page_path: location.pathname + location.search,
+      transport_type: 'beacon'
+    });
+  }, {capture:true, passive:true});
+})();
+</script>
+</body></html>
