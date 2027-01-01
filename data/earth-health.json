@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:29:45Z",
+  "generated_at": "2027-01-01T23:44:29Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,10 +12,22 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes - PBS",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5",
+          "source": "PBS",
+          "published": "Fri, 01 Jan 2027 18:18:36 GMT"
+        },
+        {
           "title": "Rep. Castro challenges Trump’s claim that Cuba posed a threat to U.S. national security - Houston Public Media",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNME1DRy10VGtPQXNYT3FES09kUU9GWVJ0Z1BxVHlERmtucTNicjZsUmx4N2U5VnFESTRSTk5fQUIyMDJEOWJKN2oycWZ1Z3pSQS1acjI3TWtRNFJ2ZFg5SFZjNk9XV0M5LU8wbU1OX0FwYTdZZmVLVmlLV0h2UHNNWTJGbUVjZENhNzFVRkdCWG5hSDI3QVIyUzlSVlY1ZjhVaUJacXk2ZlJPSkpYM1RKNWFtdnF3QXNUSi1fa3VnUENuUUFYZjRqUklVaGVKeEpNV0lLR3BWdG5fbm5COFZGSXhBa3pTYmxtdmp3TjlTSy1PdW_SAfsBQVVfeXFMTmh5a1NEaDljZjBYQmxjOXppa1pDbk05aHZYUldPQnkxWnlhaDN1OWtoQV95cmtJQThsam84ZG9JQlhIYWo4ME95MkJfekdvR2tLS2ZUaHBORVRoMWZEckFxNVdoY21yZk9sQW5YdjFvUXpzY01aTDNlaEg4akhYU0pBc0s3ajhOMzJmbndKcUlfRHR1SmlsNGpJNnBYRHNPUjFpMHVEaTVuWkdSSG9LZWtqbm1RVGdET2VzT2V0Q0hQUFI1akRabWtocExLanVHVGhkY3RpU21aUkNwaDVLYjBIU3BxUV9RUk5VWlVRMW9JS2VBZmNEcHNpTzg?oc=5",
           "source": "Houston Public Media",
           "published": "Wed, 30 Dec 2026 14:17:09 GMT"
+        },
+        {
+          "title": "Intelligence letter details Cuba's drone push, ties to US adversaries - KOKH",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONlQyc2wza0hhZVB4bXkyNWdkYzFyV0c5dDJLbER5VHpYV29aeTVCM3hIYXluU3pjVFpXWF9RWU84OW5GS2NjWkh5SmVYaEo2WHpJVzlNU0dITHMtVjRIdXUzVnRseHJ0NzN6MFp4aW95bnYtVDdIMUNXX2FSLXB5Y2NfYkZyT3pMTHlDU2JFazVjQlNEZ0Etd29jQWJXZ1laVGZxRnhnZw?oc=5",
+          "source": "KOKH",
+          "published": "Fri, 01 Jan 2027 22:07:30 GMT"
         },
         {
           "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography - National Security Agency (NSA) (.gov)",
@@ -24,40 +36,28 @@
           "published": "Wed, 30 Dec 2026 22:03:05 GMT"
         },
         {
-          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress - PBS",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5",
-          "source": "PBS",
-          "published": "Thu, 31 Dec 2026 00:47:30 GMT"
-        },
-        {
-          "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-          "source": "Reuters",
-          "published": "Fri, 01 Jan 2027 02:16:00 GMT"
-        },
-        {
           "title": "Ocmulgee Mounds National Historical Park Becomes America’s Newest National Park | U.S. Department of the Interior - U.S. Department of the Interior (.gov)",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0RSaEdKT2Y2NkFiRVlMUDBtSFQyazZJbW96elFvd3NiLW5qR25raEFoUlFtU29TT29tdE9INklNRmg2UTc2dEJnTFFSZjNVbjZnTGk0RDVyZU1VV1UwYmpQZEtuRGZUS21CZVJmWkVMeG5rUU1fYVVTeXpwSlNEYTZaVnFLbFJYSnJSREk4Q3BPUUlObWt2cWl2Y3hLUWk0LU9mNWpiOUI3cWJlZnpuaWxn?oc=5",
           "source": "U.S. Department of the Interior (.gov)",
           "published": "Wed, 30 Dec 2026 22:12:02 GMT"
         },
         {
-          "title": "National Guard Delivers at Home and Abroad in America’s 250th Year - National Guard.mil",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVYxTWduWVVwMmVBTEVFOExWWWxqLUo3MF85RFJJYmdKVGplQXJ3VlRNZXFtNTlqZERIcmU1NWZ3aUV5MTh4cUdkUTV1RmstQk5wcGRSUzFNeFo5NGZaYUQwLXdhVVBaTGdZeGxoZ1Q2cGxsRk5haUNvTHdKMEdOckt1OGZQM1lCWXFlSWF3ejdVYWdOVEFzZzMtM2FVSTJMNV9SUWlLMk9ZdjRwR3BHeXhueDdEMXI1UTdjbk9BTFAtTnBsN25vYVpR?oc=5",
-          "source": "National Guard.mil",
-          "published": "Thu, 31 Dec 2026 14:30:05 GMT"
-        },
-        {
-          "title": "Status of the North Rim - National Park Service (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00RWdLUG0ybmQtUkZXdllWczd0dXhQWU5lemRWQkhFV3VDaHVmZEQ2cVYyaHpwQWNEM0ZRSDNWWlBtTGo0RXF1R0txNmRfWXVGczAyUXNB?oc=5",
-          "source": "National Park Service (.gov)",
-          "published": "Tue, 29 Dec 2026 08:00:00 GMT"
+          "title": "U.S. National Parks Are Cutting Fee-free Days in Half in 2027—Here Are the 5 Dates to Know - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNejlUdHZxY1U4MjFDcDJDTW9Fa2I0Q0tiZVFYRFdXQ1AxVzVSVVlIZWRmZHBhUy1kWmhUeGp6Tk8tT09NdEluMzVSVUd5bmxidk9JTldPcU9uN1pMSVFOcTRtSTBkRTdKa00wbm53NkpDS0p0dkxXMjFxZGhYZ0gyWGpkV05xTDR1bUE?oc=5",
+          "source": "Yahoo",
+          "published": "Fri, 01 Jan 2027 13:04:00 GMT"
         },
         {
           "title": "Trump signs legislation to ban Chinese cars from US market - BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PU3NQcWVpbVF0a3E2RkFWZjF2M1hqX1BNYlczRi0wejdwWFhZMEs3cUFVSFBRQmNqSnItbWtMN3l3MDkxNC1rblJTVFZDcVlDTlRRYXhkZFJvV2M?oc=5",
           "source": "BBC",
           "published": "Thu, 31 Dec 2026 07:20:23 GMT"
+        },
+        {
+          "title": "Status of the North Rim - National Park Service (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00RWdLUG0ybmQtUkZXdllWczd0dXhQWU5lemRWQkhFV3VDaHVmZEQ2cVYyaHpwQWNEM0ZRSDNWWlBtTGo0RXF1R0txNmRfWXVGczAyUXNB?oc=5",
+          "source": "National Park Service (.gov)",
+          "published": "Tue, 29 Dec 2026 08:00:00 GMT"
         }
       ]
     },
@@ -66,22 +66,16 @@
       "url": "https://news.google.com/rss/search?q=world%20news%20international&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Ten stories of hope in a world in crisis - EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcldIelZpcVgxb25SY1g0MWlSd2tBTTVCWTJxbU43VmpkUlBSeWVkWUR6MDc0SGk5WElFc1JJS0NMTXdfRVg4OThNcTg1bXFSc1lYT3VoZEVVWjgycEx3Yk5NdWl5ZG82WnlkenI3SXRObm9UQ0txMmQ4MnFTYm90NG5YWGt5UGRhUU51S1l1OU9iSzRyc3BESVZTQW1CZ9IBsgFBVV95cUxQV0xmQ1ZQODN6c0hqREtJX3BZbFZmWnZIdU9GUDRYZ3ZvMzEwTkZ3ZDlDb2lFNXY1aGN5NmViVlN6MFpzSDU0TnVjY29COGxxYV9LOGM1djVsbEdnTFpzdUdFMnpINTFnX25Xd0dTbWNNVWwtN2NuSWVUU2hwcWdGNWlHYWZNRTVGWUlDb2J3Z3ZYa0NibmExd0NUWmdHRFJyY2tVeFlySThNXzE1aWhCbUt3?oc=5",
-          "source": "EL PAÍS English",
-          "published": "Fri, 01 Jan 2027 14:04:58 GMT"
-        },
-        {
           "title": "WADA announces that the 2027 World Anti-Doping Code and International Standards, including the Prohibited List, are now in force - World Anti Doping Agency",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmdKc3gwcWM1djJwUFV4QzZzelByTnpIX3d3ZEVMcEtUUERKMkxuMmJwYlFsdTF6NEJFWVo5bTZmN1RHX2NtakQtZzc2NEpqYU5udWxTWG5fNWN2bm9Vdkl5aWdkMmVVdm9OOTZhazd0NFFWVC1YOTlzb2lOLVVXZXhuLUNLQ0NSblVtNTh4d09zcll3VDY5QjhMVDRseC1LUVRqencxV2UxVGJPUDVDRWNaZkozMzdBMkx0NFVoQWRPUQ?oc=5",
           "source": "World Anti Doping Agency",
           "published": "Fri, 01 Jan 2027 15:02:34 GMT"
         },
         {
-          "title": "Trump Attacks Cuba, Sparking International Backlash | World News | U.S. News - U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FJc01ya0d3X0JHTEpBTElGNGJyaVNHSzlvMEVVTC05N1RMdGxfc2tfTW5MTVRxR2ItYmY4SnZ5bEZwSTNJMjdkNzNRQ2RKQXhHLXNkdl8yeWh3MmwxLUVfZXFxd0xya0xrMWFvNVhaa1ZwaEwxVnptRVlZVU9wMFhxVEcxTmZwc1h3YnBTWUxDWnVuamdJaEtRREpnMzlhVXFRSEZVQQ?oc=5",
-          "source": "U.S. News & World Report",
-          "published": "Mon, 28 Dec 2026 21:19:06 GMT"
+          "title": "Ten stories of hope in a world in crisis - EL PAÍS English",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcldIelZpcVgxb25SY1g0MWlSd2tBTTVCWTJxbU43VmpkUlBSeWVkWUR6MDc0SGk5WElFc1JJS0NMTXdfRVg4OThNcTg1bXFSc1lYT3VoZEVVWjgycEx3Yk5NdWl5ZG82WnlkenI3SXRObm9UQ0txMmQ4MnFTYm90NG5YWGt5UGRhUU51S1l1OU9iSzRyc3BESVZTQW1CZ9IBsgFBVV95cUxQV0xmQ1ZQODN6c0hqREtJX3BZbFZmWnZIdU9GUDRYZ3ZvMzEwTkZ3ZDlDb2lFNXY1aGN5NmViVlN6MFpzSDU0TnVjY29COGxxYV9LOGM1djVsbEdnTFpzdUdFMnpINTFnX25Xd0dTbWNNVWwtN2NuSWVUU2hwcWdGNWlHYWZNRTVGWUlDb2J3Z3ZYa0NibmExd0NUWmdHRFJyY2tVeFlySThNXzE1aWhCbUt3?oc=5",
+          "source": "EL PAÍS English",
+          "published": "Fri, 01 Jan 2027 14:04:58 GMT"
         },
         {
           "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation - NPR",
@@ -96,10 +90,16 @@
           "published": "Mon, 28 Dec 2026 19:25:07 GMT"
         },
         {
-          "title": "World Congress of the International Federation of Otorhinolaryngological Societies Reinforces International Miller School of Medicine Otolaryngology Leadership - University of Miami",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sZmdJUC1sazFJeGpiWkZqVjlGejZlcUprenczbWpVcDVieVRZVEljbUdVZDV5V0ppeHA2dWtSSVBiMjdGem12VG1SeUVMMVhxMEdRVlNzTkgyTThpNmVkZmpPQ051U1BnQkgzS2RKdUc0c19o?oc=5",
-          "source": "University of Miami",
-          "published": "Tue, 29 Dec 2026 14:44:14 GMT"
+          "title": "A ‘whirlwind’ December: Team Summit athletes sweep world cups, break records and qualify for international tournaments - SummitDaily.com",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzZ1MFhXd255Z2dkNk5vOGhvNW9GVmVabmhodTROYTdXYW83Zml3U3o0d1FEZ0dueTFuMDF1eFdnS2RFcmNOUkM5a0RzY201WGI2QmU5RnQ4YXZjS3lCMnloaG9HZl93SXk4ZW85QzM0NzNpMDk2clN5RnIzNmhsMmE2MndHTDJTSDY5YlBvZGUyaUpNa1hGa0pnTEpsZHJKbUR4dERFcWVHWU05bDZ5TmhUM216Q3VOM3VPMTNCUEd4NWxaRmFncmdpQk00N1NCWlZiNTNpdjd1MF9POHNfenhn?oc=5",
+          "source": "SummitDaily.com",
+          "published": "Fri, 01 Jan 2027 18:59:07 GMT"
+        },
+        {
+          "title": "Trump Attacks Cuba, Sparking International Backlash | World News | U.S. News - U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FJc01ya0d3X0JHTEpBTElGNGJyaVNHSzlvMEVVTC05N1RMdGxfc2tfTW5MTVRxR2ItYmY4SnZ5bEZwSTNJMjdkNzNRQ2RKQXhHLXNkdl8yeWh3MmwxLUVfZXFxd0xya0xrMWFvNVhaa1ZwaEwxVnptRVlZVU9wMFhxVEcxTmZwc1h3YnBTWUxDWnVuamdJaEtRREpnMzlhVXFRSEZVQQ?oc=5",
+          "source": "U.S. News & World Report",
+          "published": "Mon, 28 Dec 2026 21:19:06 GMT"
         },
         {
           "title": "What in the World? - Foreign Policy",
@@ -108,10 +108,10 @@
           "published": "Thu, 31 Dec 2026 13:01:34 GMT"
         },
         {
-          "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
-          "source": "BBC",
-          "published": "Wed, 30 Dec 2026 07:34:28 GMT"
+          "title": "In 2026, covering the forces driving world news - The Christian Science Monitor",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXlqS25lRzREUkJoWTYyREZhY2lyRXZJNHRXa3duUDYtN0NQaTNIRHp1Rk5CTVJ0ZVhzNVV5QzNaa2VhSFJ5QlVCNXdYWk5zMTZ1V1UwNnY5MVU0X2RmS1REZThUSG1BSFB1aVhTNnhaeng0aFVIQU9xREtzTHNMSTRYTkxkY2pqS3JQSg?oc=5",
+          "source": "The Christian Science Monitor",
+          "published": "Mon, 28 Dec 2026 05:00:00 GMT"
         }
       ]
     },
@@ -124,6 +124,12 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEZwTlNaSWgxb2xlNG5hNWx4MWgyMFVVR01fMUlhMjJtNXA3UXFROXJldkFiOVZFQnVVY0tBSnNxcHVLbEdVYUVycDByQzBnbEZZVjFGbXRMZk5QeVV0UlV3VlhNNDVpT215WS1xT0ttLTlXX0NjemlqdjhzV1BuNHNlZmRBNWFiVFl3aDU3N1prMmtmOFlmWNIBngFBVV95cUxNSjN2a1FybnktV25qS1VXTWtvc3NaaVpXZkgya01YT3NZck1saUJnSDhhTUdBa0Y1b2NySXkwOU4yR21SMTQyRkVEMkx1MmpVYzNSZmREbWhXNmMxZHBEblIxaERNSnBUUlFTZndIMUU2aGJWMzZTdUNJcWRGSUk2SUE0RThMb3RTU0JPcFdVYUF6TThoZ1V0ejFjTnJSUQ?oc=5",
           "source": "FOX 29 Philadelphia",
           "published": "Mon, 28 Dec 2026 22:26:59 GMT"
+        },
+        {
+          "title": "It’s 2027. The ocean is freezing. And these N.J. residents can’t wait to jump in. - NJ.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYllGUzJZSzZnWDFaV24xTzUyUFAtUmFreHE1NlFrTFlLcGZSYloxVGlucGZzNk5rc2JHZHgwUGRFZGtmcTd2Y0dpSnc2SVRnUWJkNVhfQUI5Vi1waG9reFpjak9iVmtkTkMxVTA1QTRtLU91MFNmYlZOLWhTaHp5cW51VXZKTVZpSlVqeEttNVRDclE4cWdOd1YwVmZQYTRsY2xRbVBFOTdTTW91Sml6U9IBxAFBVV95cUxOVWpiUlhOdUFzbjZidEU0VWVWV194MTJWeTZlUUlyZTkyRmJqZGs4VVF6QlpxdElWMjNwcjJnVWVTUjhlQ0pTM1R2UkZEazZhTzRPZnozSVZIWjlJaDZTR1hwT01CUHdxSHlKM2V4cE1mTkpFR2Z2M0Y2VWVkQVBQcWRYbnRhek9SenBXXzRJazV3WkxZZndZSHZQLWtJaGo4a29lVDJMeWdoSmxXUFBLQXhrQkpla3hua2RxNHN6U2Rkdk1o?oc=5",
+          "source": "NJ.com",
+          "published": "Fri, 01 Jan 2027 11:31:00 GMT"
         },
         {
           "title": "When is your town holding its 2027 reorganization meeting? - Press of Atlantic City",
@@ -144,10 +150,10 @@
           "published": "Thu, 31 Dec 2026 15:13:03 GMT"
         },
         {
-          "title": "4th storm floods South Jersey streets and eats away at already eroded beaches - Press of Atlantic City",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzRiRy1WYU5lN19aMEE2RzVJQWhnZ2NQbkpMN01YZmhPaTlNMk84Nms5OUxjc1dUNG84TnhNNFhZaGFqSDk2ZUxMQkp4bUpoSksxZlowWUdLQ1dXZjlaeXRPcnpBOWd4cE00V0Zud2JXaVpNSTJrLVdtZ21yeU11bDJENklOcGN6N0x4MjhjbG9tdTlsS2JPM2JiMkRHcmx0UWc?oc=5",
+          "title": "A year to remember: South Jersey's biggest sports moments of 2026: Must Win - Press of Atlantic City",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2hFdlFfNWdyTG9EZ2Z4X19FWlQ1cHU0VDBkNTExUXVzNFJLTkRRX1NoLTNWVnJFaHAxSTFOWTFnSXFIbHo3UkFkU1cxc29teU81WWxabzlTYVZCYlowTnFrZnhRc3hMWEc1WmhaLTFxQjJjVTRnaTM5clVhb1JwbktBU1RSVmpySjczUk90YjRxUQ?oc=5",
           "source": "Press of Atlantic City",
-          "published": "Mon, 28 Dec 2026 20:30:00 GMT"
+          "published": "Thu, 31 Dec 2026 12:00:00 GMT"
         },
         {
           "title": "Biggest Great White Pings Off Ocean City NJ Beach - 97.3 ESPN",
@@ -156,16 +162,10 @@
           "published": "Sat, 07 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Things to do in N.J. this New Year’s weekend: 47 events, including a blueberry drop - NJ.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbGxZNDNtUUduODNmbXVHeV9IWXZBd2diTlB4NUZLUFliUnV0OGFDbTlPUTZHUWtGbEdSb1FlN2Z4VG4tdlNPQ19oMGFnaUc3YUJBX2RKTnZYdmFrU2ZWU2kyd3ppNTc4V0ZBdjJxTHYyczI5MlhQemd0NjFKX3g4Yk01SmtyRk5tX2doTV9LSlRTYmVCUE1JeTVkQXZ0YS1uNkpSSFJrZW9jQVZSdkt5U21xNDROUDdNLUZXQ2hJcEFMZw?oc=5",
-          "source": "NJ.com",
-          "published": "Thu, 31 Dec 2026 16:10:00 GMT"
-        },
-        {
-          "title": "Atlantic City residents deal with flooding as nor’easter hits New Jersey coast - FOX 29 Philadelphia",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42RWkwZDd1eFQ5aWJEdHRQcWQtaC1lTTA5UGlNX0k3WGdVaFJUQXo2eVcwcFBjWkdDMk1NZTh2TDRqcl9nNWFVUWRPb2tBV1VvalJ1M2hldi1OaEtZ0gFiQVVfeXFMUDZvdWE1b0szSTJHMGtMY1d6RUd2YmtMSWNoZF94d1lCa0xoTG81UWVPY0xpelJMakhrX1dGQWY3OWM1ZldUUGFxWWpRbVRkalp3NXN3MDZIaHd1dUxmc2NCdnc?oc=5",
-          "source": "FOX 29 Philadelphia",
-          "published": "Tue, 29 Dec 2026 03:12:51 GMT"
+          "title": "Nor’easter hits Philadelphia region: N.J. and Del. see high waves, coastal flooding - WHYY",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkM2QTlUbmIzX2wwZElvVXBBeVkzbW54dXYyVF9COXdTR2dXdmV6UUUzSHpUQTRYMVNHakxoT1Ftb1hKSXp3czJoSDZVbHkyR21KSGQzVGpBTG0xdkhmamEteG9fSHk2dFFLX0ZoUjlpTXJiN01idmFFTFZaRi1aNUdUNGFPTUZndUlTdDBPankyellRQkdmblF3TGxZUmdOYUZKa0xR?oc=5",
+          "source": "WHYY",
+          "published": "Sat, 26 Sep 2026 07:00:00 GMT"
         }
       ]
     },
@@ -270,34 +270,34 @@
           "published": "Thu, 10 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0N6dEFvbXYzU3pDOGJpUGJERHAtd05HNDFNeEZsaVB3S3hwN1Z3QTlrWU0wd08wRWVMNVJpMlJQbjlydmd1ejRVaDd4ZGtVRlRMR096SmEtZ21aMlhPLV9kWGRGY1QwLWp4UmtoUVZrR3B2SGREVjF2LWJrUU9QSmQ1a1l3RVhTNFZvOVBUbkQ?oc=5",
-          "source": "STAT",
-          "published": "Tue, 22 Dec 2026 08:00:00 GMT"
+          "title": "United States | Latest CDC public health entry ban updates - BAL Immigration Law",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclJEd3NSMEl6aUFya09Ndmg3U3lTeFJiTHVMRWV1Mi1RNTRhZGFhRmh6R2RLUVZIaEh6cE5BV3d0VGZjYjZUY0h3TV9BMEZyZFRCeFpfU0d6bmFzWjk2X1BuQzdlMTNJSFM3Vnk1Yl9jdHEtcjRwZmFSLTN2UWZ0bDB5dWowOERHeE1KNTRETlhFMThXSlpBMGh3?oc=5",
+          "source": "BAL Immigration Law",
+          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
         }
       ]
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 37,
-    "largest_earthquake_magnitude": 5.1,
-    "largest_earthquake_place": "Macquarie Island region",
+    "earthquakes_24h_m25_count": 44,
+    "largest_earthquake_magnitude": 5.4,
+    "largest_earthquake_place": "80 km WNW of Kirakira, Solomon Islands",
     "local_nws_alert_count": 0,
-    "noaa_space_weather_notice_count": 82,
+    "noaa_space_weather_notice_count": 84,
     "mauna_loa_co2_ppm": 429.18,
     "mauna_loa_co2_year": 2026,
     "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 8.6,
+    "ocean_surface_temperature_c": 8.5,
     "significant_wave_height_m": 0.58,
     "wind_wave_height_m": 0.0
   },
   "environmental_health": {
-    "us_aqi": 52,
-    "european_aqi": 42,
-    "pm2_5": 13.1,
-    "pm10": 16.1,
-    "ozone": 45.0,
-    "nitrogen_dioxide": 28.5,
+    "us_aqi": 50,
+    "european_aqi": 41,
+    "pm2_5": 6.7,
+    "pm10": 8.8,
+    "ozone": 47.0,
+    "nitrogen_dioxide": 26.8,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
