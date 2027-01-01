@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:50:24Z",
+  "generated_at": "2027-01-01T00:44:23Z",
   "timezone": "UTC",
   "location": {
     "name": "Ocean City, New Jersey",
@@ -12,22 +12,16 @@
       "url": "https://news.google.com/rss/search?q=United%20States%20national%20news&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+          "source": "Reuters",
+          "published": "Thu, 31 Dec 2026 23:15:25 GMT"
+        },
+        {
           "title": "Rep. Castro challenges Trump’s claim that Cuba posed a threat to U.S. national security - Houston Public Media",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNME1DRy10VGtPQXNYT3FES09kUU9GWVJ0Z1BxVHlERmtucTNicjZsUmx4N2U5VnFESTRSTk5fQUIyMDJEOWJKN2oycWZ1Z3pSQS1acjI3TWtRNFJ2ZFg5SFZjNk9XV0M5LU8wbU1OX0FwYTdZZmVLVmlLV0h2UHNNWTJGbUVjZENhNzFVRkdCWG5hSDI3QVIyUzlSVlY1ZjhVaUJacXk2ZlJPSkpYM1RKNWFtdnF3QXNUSi1fa3VnUENuUUFYZjRqUklVaGVKeEpNV0lLR3BWdG5fbm5COFZGSXhBa3pTYmxtdmp3TjlTSy1PdW_SAfsBQVVfeXFMTmh5a1NEaDljZjBYQmxjOXppa1pDbk05aHZYUldPQnkxWnlhaDN1OWtoQV95cmtJQThsam84ZG9JQlhIYWo4ME95MkJfekdvR2tLS2ZUaHBORVRoMWZEckFxNVdoY21yZk9sQW5YdjFvUXpzY01aTDNlaEg4akhYU0pBc0s3ajhOMzJmbndKcUlfRHR1SmlsNGpJNnBYRHNPUjFpMHVEaTVuWkdSSG9LZWtqbm1RVGdET2VzT2V0Q0hQUFI1akRabWtocExLanVHVGhkY3RpU21aUkNwaDVLYjBIU3BxUV9RUk5VWlVRMW9JS2VBZmNEcHNpTzg?oc=5",
           "source": "Houston Public Media",
           "published": "Wed, 30 Dec 2026 14:17:09 GMT"
-        },
-        {
-          "title": "Trump bans U.S. money transfers to Somalia with executive order - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUXNYcE5RTTk2SmdnakozMGROR0w4Qk9zZk5wTXFXUTJjRG9rWTlHVk1zRk41VlNmdjdPc01reEdIY3pHbDZ0X0RKejFsRXgzblVVb3NfbnpRM3pDQnJhcnpVR1MxSWd2Q05rSzVnRWgyOVk1bjVjdXdlTkdJR3BpbWFtOHQxQ1NBZU9NczliT2taWGJfekNjYWxpZlA?oc=5",
-          "source": "CBS News",
-          "published": "Thu, 31 Dec 2026 18:29:32 GMT"
-        },
-        {
-          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress - PBS",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5",
-          "source": "PBS",
-          "published": "Thu, 31 Dec 2026 00:47:30 GMT"
         },
         {
           "title": "Trump bans money transfers from U.S. to Somalia, threatening vital lifeline - MPR News",
@@ -36,28 +30,34 @@
           "published": "Thu, 31 Dec 2026 13:37:00 GMT"
         },
         {
-          "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-          "source": "Reuters",
-          "published": "Thu, 31 Dec 2026 10:10:04 GMT"
-        },
-        {
           "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography - National Security Agency (NSA) (.gov)",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOXzFDRGFXQ1cyRnkwRVlwcVZneE5iUzJ3ZXlEcjZQUTB3eTBOZHJOSmczSUlsQ05oWVZlRGtaZDZVaFFyNjFMVmdVNjZrSG1WRVRPX2xhVElQR3o1Ti03X01UMEE5SjBRUXdSU2JnOFpZdkZScXUwRU9XRDJpMXdmdlJJdU1ob2dwYkVYd2NzSmVMaFR3S0J1X0RweFdLZ0pvTHJVN3A2TThvclhUUFBQWHlDMFc3LXdaNkcweWJZQVh2dGN1U2NNR09acHpuQ09jY3dnSElpYzQ2MTFaOTVvUTRBcGRJZw?oc=5",
           "source": "National Security Agency (NSA) (.gov)",
           "published": "Wed, 30 Dec 2026 22:03:05 GMT"
         },
         {
-          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVJ4VWl1TXZfZEVDV1dsblR4Z2lmaU5nWWxXdDIxbFpRMFRCdjkyWG8yb0Fuelp6dkRHMW1lQkE4YkwtZlNrV01DNkNYYVZQRWRMLXo4Nk10V3lhV2xOaEhkb1Q2Ti0tNlhsMWk1WkVqRm5SRGV4SGdqTDlLMjROalM2WUs5clRTcmRhUEJWbTTSAZYBQVVfeXFMTkhLMURQOWVDbXdWVEZxX284NnB1b0J2WGRtWFJfWktqQkZ5NndmUDhKNHQ1c2VWcU44RjJyMjNDQTBtMUlsaGJIMFR2Q2xRUFlFeUMybERpdldBeEpkc19IRVVwRFZqRW1NTk9FdGF2eUNUTHdhZUtDZm41XzkwcGMwQXhqX0lEUmFkN0ZTbXBfbHZzNVhn?oc=5",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "published": "Thu, 31 Dec 2026 13:36:41 GMT"
+          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress - PBS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5",
+          "source": "PBS",
+          "published": "Thu, 31 Dec 2026 00:47:30 GMT"
+        },
+        {
+          "title": "Trump bans U.S. money transfers to Somalia with executive order - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUXNYcE5RTTk2SmdnakozMGROR0w4Qk9zZk5wTXFXUTJjRG9rWTlHVk1zRk41VlNmdjdPc01reEdIY3pHbDZ0X0RKejFsRXgzblVVb3NfbnpRM3pDQnJhcnpVR1MxSWd2Q05rSzVnRWgyOVk1bjVjdXdlTkdJR3BpbWFtOHQxQ1NBZU9NczliT2taWGJfekNjYWxpZlA?oc=5",
+          "source": "CBS News",
+          "published": "Thu, 31 Dec 2026 11:53:00 GMT"
         },
         {
           "title": "Trump signs legislation to ban Chinese cars from US market - BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PU3NQcWVpbVF0a3E2RkFWZjF2M1hqX1BNYlczRi0wejdwWFhZMEs3cUFVSFBRQmNqSnItbWtMN3l3MDkxNC1rblJTVFZDcVlDTlRRYXhkZFJvV2M?oc=5",
           "source": "BBC",
           "published": "Thu, 31 Dec 2026 07:20:23 GMT"
+        },
+        {
+          "title": "Trump signs order banning money transfers to Somalia from the U.S. - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPalAyb0RSM2w3RUlBMWtQb2ZzY0oycmYzWDl6bXRhZ1RoVlI5WlIyX1Utd2YzRl85OTRfY29iSEdFWkZaeDVoZzc0SENqZnlWVkNHcWQzeWlpNDJ2TTFDODYwZVRjS2dlTUJFdGVMdngtRERYY3hRVldNdGcxNmFod3VKRGYxM3dBdHhST1dyMG9rNnlGa3psb1g5ODJjTTZFNXlsSFVfWHVZc1Jw?oc=5",
+          "source": "NBC News",
+          "published": "Thu, 31 Dec 2026 04:29:00 GMT"
         }
       ]
     },
@@ -72,6 +72,12 @@
           "published": "Thu, 31 Dec 2026 13:01:34 GMT"
         },
         {
+          "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - WXOW",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLUp2Y01RcVBWc1VGd1VGUUs0MzNKTUZQckRQb0RJSUE4OFFjTm9zLVQ3a1ZleFM4cWdQbVY4aUZyNTBYUmFQV2ZQRGxTNGdLd0JDZFJDU25VTWVYeFUyUmRLclJjQVhwRHJyNldyRE01d3ppTm1YVEN3SU5UVjZyRzBpbjRjb0wyejM0TVpIOVYtLXlmbDJZTnNOanp5UWVGVS0tYnRuZ21acVd4Y1JSUDEtaTdxZlZ5SEo5dDZxeTJ0YUdJLUVieWpNZGd6T2E4YXkwWUFYdk80RnhvVXo0VzFkVTJ3X2NDbWJTZWZwaWpGaWVJMi1lS3Y0aVFtelFVY0FZ?oc=5",
+          "source": "WXOW",
+          "published": "Thu, 31 Dec 2026 21:00:00 GMT"
+        },
+        {
           "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation - NPR",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqNjNSLW9xWll1VkdKSUZBLWlOUmN4bEo0SXJpNmMtN2RpVHFZdHVZUXFfZmotZjVsVGh5bU9BNlk5ek5va0hPTEJOeEtNamljZWg4RXIzc3NnUmkwTHlXcUo4ZV9pVFpVa0lvQ3BhbFd5N2Vvem9lVGpNaw?oc=5",
           "source": "NPR",
@@ -84,16 +90,10 @@
           "published": "Mon, 28 Dec 2026 19:25:07 GMT"
         },
         {
-          "title": "In 2026, covering the forces driving world news - The Christian Science Monitor",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXlqS25lRzREUkJoWTYyREZhY2lyRXZJNHRXa3duUDYtN0NQaTNIRHp1Rk5CTVJ0ZVhzNVV5QzNaa2VhSFJ5QlVCNXdYWk5zMTZ1V1UwNnY5MVU0X2RmS1REZThUSG1BSFB1aVhTNnhaeng0aFVIQU9xREtzTHNMSTRYTkxkY2pqS3JQSg?oc=5",
-          "source": "The Christian Science Monitor",
-          "published": "Mon, 28 Dec 2026 05:00:00 GMT"
-        },
-        {
-          "title": "The world rings in 2027, in photos - WINK News",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWmZTUzV0UTdmRHFjaF9UVDNGWXRWakxwQ2NBaEM2QTBMLUVpbEdwWDFOMGstSEZ6VHoyTDUzTkhQSVg2U2o3Qlh1WGtER0VUOXlzRFI3RkZPVDJYUDRueEJ5c3dUeS0xV1k4TFFMMVhwUmdYVjZta0ZxcEFpMHRqWERES05lb2JRc0Z0eDBLN2JnNlpIUm43VEY5UGZMVS1FdldmdjZTcGtHRWZuYUZ2RWJDUXZxdVk3VUlqZWZLTlJVcjRSclE?oc=5",
-          "source": "WINK News",
-          "published": "Thu, 31 Dec 2026 15:21:19 GMT"
+          "title": "Trump Attacks Cuba, Sparking International Backlash | World News | U.S. News - U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FJc01ya0d3X0JHTEpBTElGNGJyaVNHSzlvMEVVTC05N1RMdGxfc2tfTW5MTVRxR2ItYmY4SnZ5bEZwSTNJMjdkNzNRQ2RKQXhHLXNkdl8yeWh3MmwxLUVfZXFxd0xya0xrMWFvNVhaa1ZwaEwxVnptRVlZVU9wMFhxVEcxTmZwc1h3YnBTWUxDWnVuamdJaEtRREpnMzlhVXFRSEZVQQ?oc=5",
+          "source": "U.S. News & World Report",
+          "published": "Mon, 28 Dec 2026 21:19:06 GMT"
         },
         {
           "title": "World Congress of the International Federation of Otorhinolaryngological Societies Reinforces International Miller School of Medicine Otolaryngology Leadership - University of Miami",
@@ -102,16 +102,16 @@
           "published": "Tue, 29 Dec 2026 14:44:14 GMT"
         },
         {
-          "title": "Trump Attacks Cuba, Sparking International Backlash | World News | U.S. News - U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0FJc01ya0d3X0JHTEpBTElGNGJyaVNHSzlvMEVVTC05N1RMdGxfc2tfTW5MTVRxR2ItYmY4SnZ5bEZwSTNJMjdkNzNRQ2RKQXhHLXNkdl8yeWh3MmwxLUVfZXFxd0xya0xrMWFvNVhaa1ZwaEwxVnptRVlZVU9wMFhxVEcxTmZwc1h3YnBTWUxDWnVuamdJaEtRREpnMzlhVXFRSEZVQQ?oc=5",
-          "source": "U.S. News & World Report",
-          "published": "Mon, 28 Dec 2026 21:19:06 GMT"
+          "title": "In 2026, covering the forces driving world news - The Christian Science Monitor",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXlqS25lRzREUkJoWTYyREZhY2lyRXZJNHRXa3duUDYtN0NQaTNIRHp1Rk5CTVJ0ZVhzNVV5QzNaa2VhSFJ5QlVCNXdYWk5zMTZ1V1UwNnY5MVU0X2RmS1REZThUSG1BSFB1aVhTNnhaeng0aFVIQU9xREtzTHNMSTRYTkxkY2pqS3JQSg?oc=5",
+          "source": "The Christian Science Monitor",
+          "published": "Mon, 28 Dec 2026 05:00:00 GMT"
         },
         {
-          "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3Q2RmRtWkVPZExmTzJWTGlxQ1FNN2o0MXFuT3hkX0JOdGs2dnJfeV96aVBzWXk5Z01EZ0FUYnJTYWRyQmZmZ1BxVVI4TElhdFhHS1FRN1FvQ0dFWU04c2M0MElWNUJlUkhnbGd6Y3E3TjdvdVFhai1oYjhlcVBpRi1CeFh4NERVVEdTbnlaUnZXQQ?oc=5",
-          "source": "Time Magazine",
-          "published": "Wed, 30 Dec 2026 16:26:10 GMT"
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
+          "source": "BBC",
+          "published": "Wed, 30 Dec 2026 07:34:28 GMT"
         }
       ]
     },
@@ -132,10 +132,16 @@
           "published": "Tue, 29 Dec 2026 20:26:34 GMT"
         },
         {
-          "title": "A year to remember: South Jersey's biggest sports moments of 2026: Must Win - Press of Atlantic City",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2hFdlFfNWdyTG9EZ2Z4X19FWlQ1cHU0VDBkNTExUXVzNFJLTkRRX1NoLTNWVnJFaHAxSTFOWTFnSXFIbHo3UkFkU1cxc29teU81WWxabzlTYVZCYlowTnFrZnhRc3hMWEc1WmhaLTFxQjJjVTRnaTM5clVhb1JwbktBU1RSVmpySjczUk90YjRxUQ?oc=5",
+          "title": "4th storm floods South Jersey streets and eats away at already eroded beaches - Press of Atlantic City",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzRiRy1WYU5lN19aMEE2RzVJQWhnZ2NQbkpMN01YZmhPaTlNMk84Nms5OUxjc1dUNG84TnhNNFhZaGFqSDk2ZUxMQkp4bUpoSksxZlowWUdLQ1dXZjlaeXRPcnpBOWd4cE00V0Zud2JXaVpNSTJrLVdtZ21yeU11bDJENklOcGN6N0x4MjhjbG9tdTlsS2JPM2JiMkRHcmx0UWc?oc=5",
           "source": "Press of Atlantic City",
-          "published": "Thu, 31 Dec 2026 12:00:00 GMT"
+          "published": "Mon, 28 Dec 2026 20:30:00 GMT"
+        },
+        {
+          "title": "Find fireworks in South Jersey, Philadelphia for NYE 2027 - Courier-Post",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT2tpVFZNMWhJMExGTUw2bmVnbE9aN0FaWm96RlFtdzhpdU1yYWg0WnFPMUp2V29uRmhyZkpNX2czSFNlV2FIbjlwWFhYdGxfUWg2eElLS3B3SmdWTG9SS1dFZEFxNnlxVHdZSk5lUV9LRjY2WFpOUnNDSmpjeURTRjZqWFd4OGU3SFRqdHBvZUJkblFmLUwtRFlOaHZLU2NjOUxCNGlwYkY2ak5acXNhcE56cHZ0eWFRdF9GNjJKNlZ5bTAzRUxER2RCdFZ6bzlncm9BeFJxVUFFckMta1g1dE9hZVdQR2FKLWZpUU9fRUZBOFFVNkUwOA?oc=5",
+          "source": "Courier-Post",
+          "published": "Thu, 31 Dec 2026 15:13:03 GMT"
         },
         {
           "title": "Don’t Laugh: New Jersey & Disney World Have Much In Common - WPG Talk Radio 95.5 FM",
@@ -148,12 +154,6 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXRLeFAwbUZKNFEtVW9rNzNHQ2REWjNTbXFNNG0ybGNVUF9NZTFab1ZTdGlIWUxWWkhYT3dOc1REVWVPUzlJSUdMVFlTZEdwcXdOd09DRHpCU2JVT3gzcHpBSmlQVzdKU1VjcWctejJvc2Z6S0l2VGNDd01BcE9rT2dTcldSN01Ec0VtcEI2bm5wWFU?oc=5",
           "source": "https://deeparrival.com/",
           "published": "Wed, 30 Dec 2026 00:32:13 GMT"
-        },
-        {
-          "title": "Celebrate New Year's Eve at a variety of South Jersey events - Courier-Post",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeElwcm1JVG8wZ0JoWFVBb2gxbGtzaDFET2JHZ3gxRlNpcTNiTDZYay10UElvTWZFT3pEUmhpd0piZmYwVktWZmlnLXBaZlNSQ09FaXo5eWR2bWhFMEd6eFhsVlZ1WGExczJvVEJFOVBYM2pWU2wzRGZkZVNqR2VMdU9lQUtCa3piejVsRU14eklUSDZqbkZjU1FuMWpMOEkxWXZhbllhR0FPY2RzUXBNU0E0UzY5N0F3eGZNOUZ5WUVQZHJRUjJTTnJGYzliOWZtMnlTejFockx1dFU4aFoxWlZrYlQ5bW9FRDZSOVREOG9oTDRSR1FLWHhfa0lTQU9jVTdQcjl3R0ZnZm1IX1BNM3g5TkM4V1FmbFRNSm5R?oc=5",
-          "source": "Courier-Post",
-          "published": "Mon, 28 Dec 2026 09:52:21 GMT"
         },
         {
           "title": "Biggest Great White Pings Off Ocean City NJ Beach - 97.3 ESPN",
@@ -195,7 +195,7 @@
           "title": "Climate Change | Pros, Cons, Debate, Arguments, Global Warming, & Environmental Activism - Britannica",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VeGdEOURQaFgzdkcwWjJzRTRGYmczdm52ZFRYMjBKVE9jWm9GM29BQ0lrdzhoZ2Q0NDBBaHhLVmFCdHRPSU1yM0Q5TGZsQ1FqUGVwczdXRVNvNU9jOTdwUDVSODFsUQ?oc=5",
           "source": "Britannica",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT"
+          "published": "Thu, 01 Jan 1970 00:00:00 GMT"
         },
         {
           "title": "NASA reveals Earth's ozone hole has grown to a size not seen in a decade - Science Daily",
@@ -213,13 +213,13 @@
           "title": "Climate change: global temperature - NOAA (.gov)",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3dtUGlTaEg5T01NQS00dzNvQmVVTUUtTkpYclRfYjNzbDc5aEhIV3JpbVMzSE5RWEVVVVBUeHZ4ZkFkalYzRm1XdEM1czI2UnRLUUtQWXA2c1VMdWw0VElXYVdmMGwydFlaQnFmQlZ5d0RsTTNEMjBRRkJDTFdiTDJaQTdXR0Y2TlJydGlXVmJPMlgwU1UwSw?oc=5",
           "source": "NOAA (.gov)",
-          "published": "Thu, 29 May 2025 07:00:00 GMT"
+          "published": "Thu, 01 Jan 1970 00:00:00 GMT"
         },
         {
-          "title": "THE WEEK OF OCT 26, 2026 - AIP.ORG",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WQ1F3NC1JWXpXMUF4YnQxdmhrel9QQ2JiX05MalUwdWVwOFU4UXZ5eVRoZUZFN25OUWZZSEk5dWpKaFZaZEV4N0FUNDhMSTRSel9BeFpRMHA3RUdKOTFoSTNSR3BwS0ZHdXg1QUV0ckRpYm9XUkE?oc=5",
-          "source": "AIP.ORG",
-          "published": "Mon, 26 Oct 2026 07:00:00 GMT"
+          "title": "A History of Environmental Satellite Systems - NOAA (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGN2VWlueWYxNU9TTHVnSmpQUzd1bnkwZll0aXNTUWcxT2paaHU4LW1kOHdBVGhyY21UYXJVNnRXc2U4cWthUEkzOUw3Q0xaSnlJSm44VTg3SHFvbjFEbUFWZmVkY0xENFdHZHFUZVBlVzJoRUxpdVNRU3JsRG1BdVVQbmdmV3J3WkZPQjh1dTQtM0gxNFRFOA?oc=5",
+          "source": "NOAA (.gov)",
+          "published": "Tue, 16 Sep 2025 07:00:00 GMT"
         }
       ]
     },
@@ -246,15 +246,21 @@
           "published": "Wed, 30 Dec 2026 16:32:04 GMT"
         },
         {
+          "title": "Measles cases surging toward 10,000, CDC says. The real number is likely much higher. - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRU9neVZUNnBZT250VVdRNlF1SWpSY1R5YVQtNmk0cjdoeG9LamNDUmgyR1ZiWXBJYkNrY2xnSC1BeEVidnM0Rm9DNVlETGR5V1NjZUhjRWgtWGVvTHYxYXczNWpSNWtNeFlFY1FYd2NQc0Mzai1xRkpBQnVvZERkdUd3RnA0LTJXX09rbGxMN3VKeDJhZFROMXZuOVdjU3drOEtVX1MzWQ?oc=5",
+          "source": "NBC News",
+          "published": "Wed, 30 Dec 2026 14:44:05 GMT"
+        },
+        {
           "title": "Reinstatement of Staff at CDC’s Office on Smoking and Health Is Great News for Public Health - Campaign for Tobacco-Free Kids",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWdSMzRVVDJib1Y4S3ZfYWltalRjV1pPOXcxb0tsQWpRd2pHOFZpSHJJLW9EREs4MFNObGhCa3hHMENWa2xKSlY2Vm5KV0dmRVh6NGFEcDRXWEpiOFZrOTdYT1VwdUxiQk83Mng2Rm1JcmdTRllNdzlTNFRzYTFncWt1OVE1X1JfQ2cwSnk5VEpVYmZsUmpTY01NYjFUZWtMa2l6clplMjRHY1o0UVExSHFESXNHb0VaelcycHBuclJ3QjJHQk0zUWdpZXlzZDlreGV5NGJKS1ljR0p6a0hTTHdPaw?oc=5",
           "source": "Campaign for Tobacco-Free Kids",
           "published": "Fri, 18 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "CDC issues health alert for mpox as different strain gains foothold in the U.S. - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTFsSlhscG5NOG9neFdIdkRXWUotR25wZFZXdl83QXJGeERSclprNkpsaWJvdC14QlZ2RHNlS1R2b1dKcnU0d3lDbzY5dTFrLWNUX3BsNDlBazhUQkFDTnV0SVFZUS02VF9zR1Z5d1ctWndWdlowY3NCanBjbGlTREdHM1V1ZzZBeVZ5Zk5wb2NYZVdWaWtKSFMwT2JUZEZDOW1hQ2o5anZkRFd3d2t5S19tZF90bW5s?oc=5",
-          "source": "NBC News",
+          "title": "CDC releases a measles-response plan short on specifics - PBS",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVdiT21KU1RXMUM4bjBwdW5STXl5aEtUYVRpQmQ4YTN4cU1ldl9YcFE4a29WZ1RoS25jUDRTMXViaWtQUXZRNTRXQ2V0X1ZPOXZyWkNRM3dST01XaFoxRDFfalpKZ2JCNmU1bm5xWnZFQVRPVmxCQnR2M2MzcV8yYXJQcVBzLWQwNkstaVlOckZEYTQwcFE?oc=5",
+          "source": "PBS",
           "published": "Tue, 22 Dec 2026 08:00:00 GMT"
         },
         {
@@ -262,12 +268,6 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbVdLRVhrbmZaQmw3M29rRkxva1JndlVlQXJwNVBNQlV4enNwZkpqN3RuWVNhWXVIR0NqTmRQVFJpaE9nMEpnSUJyd1k4YjRpRDIzMVJaeXdfYXU5V1phM19RdnJwaXZiLVNpLTFiZFJxNG9sM0Rwd29LYkR1WUthbGxMUC1PbWNfZEp0cXdXcw?oc=5",
           "source": "Yahoo",
           "published": "Wed, 30 Dec 2026 16:25:34 GMT"
-        },
-        {
-          "title": "CDC releases a measles-response plan short on specifics - PBS",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVdiT21KU1RXMUM4bjBwdW5STXl5aEtUYVRpQmQ4YTN4cU1ldl9YcFE4a29WZ1RoS25jUDRTMXViaWtQUXZRNTRXQ2V0X1ZPOXZyWkNRM3dST01XaFoxRDFfalpKZ2JCNmU1bm5xWnZFQVRPVmxCQnR2M2MzcV8yYXJQcVBzLWQwNkstaVlOckZEYTQwcFE?oc=5",
-          "source": "PBS",
-          "published": "Tue, 22 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "CDC releases plan to eliminate measles again — but says it will take years - STAT",
@@ -279,25 +279,25 @@
     }
   },
   "earth": {
-    "earthquakes_24h_m25_count": 54,
+    "earthquakes_24h_m25_count": 56,
     "largest_earthquake_magnitude": 6,
     "largest_earthquake_place": "144 km S of Boyolangu, Indonesia",
     "local_nws_alert_count": 0,
-    "noaa_space_weather_notice_count": 81,
-    "mauna_loa_co2_ppm": 429.18,
-    "mauna_loa_co2_year": 2026,
-    "mauna_loa_co2_month": 11,
-    "ocean_surface_temperature_c": 8.7,
-    "significant_wave_height_m": 0.48,
+    "noaa_space_weather_notice_count": 82,
+    "mauna_loa_co2_ppm": null,
+    "mauna_loa_co2_year": null,
+    "mauna_loa_co2_month": null,
+    "ocean_surface_temperature_c": 8.6,
+    "significant_wave_height_m": 0.52,
     "wind_wave_height_m": 0.02
   },
   "environmental_health": {
-    "us_aqi": 34,
-    "european_aqi": 23,
-    "pm2_5": 5.7,
-    "pm10": 6.8,
-    "ozone": 66.0,
-    "nitrogen_dioxide": 9.5,
+    "us_aqi": 30,
+    "european_aqi": 30,
+    "pm2_5": 6.6,
+    "pm10": 7.5,
+    "ozone": 49.0,
+    "nitrogen_dioxide": 17.7,
     "units": {
       "time": "iso8601",
       "interval": "seconds",
@@ -331,7 +331,7 @@
       "url": "https://marine-api.open-meteo.com/v1/marine?latitude=39.2776&longitude=-74.5746&current=wave_height,wind_wave_height,sea_surface_temperature&timezone=America%2FNew_York"
     },
     "noaa_co2": {
-      "status": "ok",
+      "status": "unavailable",
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt"
     },
     "who_health_updates": {
